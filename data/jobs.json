@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:36:40.966Z",
+  "updatedAt": "2026-11-30T05:53:43.469Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -7,7 +7,7 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 0
+      "count": 22
     },
     "freeJobAlert": {
       "ok": true,
@@ -19,14 +19,85 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 19
+      "count": 18
     },
     "googleNews": {
       "ok": true,
-      "count": 322
+      "count": 228
     }
   },
   "jobs": [
+    {
+      "source": "LinkedIn",
+      "title": "Assistant/ Associate Professor - Marketing",
+      "org": "Jaipuria Institute of Management",
+      "url": "https://www.linkedin.com/jobs/view/4493401647",
+      "region": "Rajasthan",
+      "location": "Jaipur, Rajasthan, India",
+      "postedAt": "2026-11-25",
+      "lastDate": null,
+      "summary": "Jaipur, Rajasthan, India",
+      "details": "Location: Jaipuria Institute of Management, Jaipur Overview: Jaipuria Institute of Management, Jaipur is inviting applications for hiring- Assistant Professor/Associate Professor/Professor- in Marketing. The ideal candidate should possess a PhD from an institution ranked within the Top 100 in NIRF rankings and demonstrate strong research potential in the field. Key Responsibilities: Conducting high-quality teaching in Marketing courses. Contributing to curriculum development and enhancement activities in collaboration with departmental colleagues. Engaging in continuous professional development and staying abreast of advancements in Marketing courses. Required Qualifications: PhD in Marketing from a Top 100 NIRF-ranked institution. Demonstrated research potential with a strong publication record in reputable journals and conferences. Ability to teach a range of courses related to Marketing. Excellent communication skills and a commitment to academic excellence. Preferred Qualifications: Ability to integrate practical applications and real-world examples into teaching Prior teaching experience in an institute, university, or college is required. Requirements- Applicants should have a Ph.D. in Marketing, a strong research focus (i.e., published papers or papers in advanced stages in top-tier journals), and strong teaching performance. Research Accomplishments: A track record of substantial research contributions, evidenced by published articles in reputable journals and conference presentations.",
+      "applyUrl": null,
+      "applyEmail": null,
+      "subjectMatch": true,
+      "preferred": false,
+      "matchScore": 52,
+      "matchReasons": [
+        {
+          "ok": true,
+          "text": "Management area (marketing): partly your field"
+        },
+        {
+          "ok": true,
+          "text": "Assistant or Associate: you fit the Assistant level"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "94eaf45cc64c",
+      "firstSeen": "2026-11-30",
+      "openings": null,
+      "institution": {
+        "name": "Jaipuria Institute of Management",
+        "website": "https://www.jaipuria.ac.in",
+        "type": "Private",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/jaipuria-institute-of-management-reviews/assistant-professor",
+          "scope": "Assistant Professors",
+          "count": 9,
+          "overall": 4.9,
+          "culture": 4.8,
+          "workLife": 4.7,
+          "jobSecurity": 4.9,
+          "salary": 4.9,
+          "careerGrowth": 1.6,
+          "skillDevelopment": 4.8,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "They like people taking initiative",
+            "good culture and food nearby location",
+            "It's a very ethical organization which gives ample platform to grow and upskill."
+          ],
+          "dislikes": [
+            "Office politics is too much to handle",
+            "There's nothing I dislike about it. One area which it could explore is faculty exchange in foreign universities.",
+            "Student quality may be improved and more academic rigor would make it a better B School."
+          ]
+        }
+      },
+      "seats": null,
+      "notices": []
+    },
     {
       "source": "LinkedIn",
       "title": "MMLT Assistant Professor",
@@ -3366,73 +3437,6 @@
             "Because of the poor leadership",
             "Work environment is bad, very poor infrastructure, poor management, to much of work load (personally i did 26 hrs a weak, which is way above ugc norms).",
             "Their management behaviour some time is not good."
-          ]
-        }
-      },
-      "seats": null,
-      "notices": []
-    },
-    {
-      "source": "FacultyPlus",
-      "title": "Gautam Buddha University, Greater Noida Wanted Assistant Professor , Associate Professor and Professor",
-      "org": "Gautam Buddha University, Greater Noida Wanted Assistant Professor , Associate Professor and Professor",
-      "url": "https://www.facultyplus.com/gautam-buddha-university-greater-noida-wanted-assistant-professor-associate-professor-and-professor/",
-      "region": "UP-NCR",
-      "postedAt": "2026-10-15",
-      "lastDate": null,
-      "summary": "Faculty Recruitment 2026 notification announced by Gautam Buddha University, Greater Noida, Uttar Pradesh - Assistant Professor , Associate Professor and Professor Jobs. Eligible candidates may apply by Postal Date Posted: 15th October 2026 Hiring Organization: Gautam Buddha University Organization ",
-      "subjectMatch": false,
-      "preferred": true,
-      "matchScore": 72,
-      "matchReasons": [
-        {
-          "ok": null,
-          "text": "Subject not stated: check the ad"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": true,
-          "text": "Delhi NCR"
-        },
-        {
-          "ok": true,
-          "text": "Government institution: UGC pay scale"
-        }
-      ],
-      "id": "851de597867c",
-      "firstSeen": "2026-11-15",
-      "openings": null,
-      "institution": {
-        "name": "Gautam Buddha University",
-        "website": "https://www.gbu.ac.in",
-        "type": "Government",
-        "note": null,
-        "reviews": {
-          "source": "AmbitionBox",
-          "url": "https://www.ambitionbox.com/reviews/gautam-buddha-university-reviews/assistant-professor",
-          "scope": "Assistant Professors",
-          "count": 12,
-          "overall": 2.3,
-          "culture": 2.1,
-          "workLife": 3,
-          "jobSecurity": 1.9,
-          "salary": 1.7,
-          "careerGrowth": 1.2,
-          "skillDevelopment": 1.9,
-          "praised": [],
-          "criticised": [],
-          "likes": [
-            "Work life balance was the best part but politics done by seniors make this place very uncomfortable for newcomers.",
-            "It is a government university and very big campus , amazing labs and playing ground of all sports",
-            "It's good but some time it look like some people do partial ity in intake of faculty"
-          ],
-          "dislikes": [
-            "Learning new skills and there is no promotion.",
-            "Everything , poor system , worst engineering college I have seen so far, salary poor and that too never on time. Poor quality of students in engineering, no proper labs",
-            "Poor work culture and environment. Permanent employees treat contractual ones as their bonded labour. No dignity of work."
           ]
         }
       },

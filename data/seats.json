@@ -349,12 +349,6 @@
     "notices": [],
     "lastDate": null
   },
-  "851de597867c": {
-    "checkedAt": "2026-11-29T01:12:53.527Z",
-    "seats": null,
-    "notices": [],
-    "lastDate": null
-  },
   "44d816f23668": {
     "checkedAt": "2026-11-23T19:45:27.434Z",
     "seats": null,
@@ -495,6 +489,12 @@
   },
   "8cc5e7442c88": {
     "checkedAt": "2026-11-29T01:10:51.361Z",
+    "seats": null,
+    "notices": [],
+    "lastDate": null
+  },
+  "94eaf45cc64c": {
+    "checkedAt": "2026-11-30T05:53:42.038Z",
     "seats": null,
     "notices": [],
     "lastDate": null

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T05:53:43.469Z",
+  "updatedAt": "2026-11-30T20:56:10.330Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -7,11 +7,11 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 22
+      "count": 3
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 43
+      "count": 37
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,14 +19,58 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 18
+      "count": 21
     },
     "googleNews": {
       "ok": true,
-      "count": 228
+      "count": 353
     }
   },
   "jobs": [
+    {
+      "source": "FreeJobAlert",
+      "title": "IIIT-Delhi: Assistant Professor – 3 Posts",
+      "org": "IIIT-Delhi",
+      "url": "https://www.freejobalert.com/articles/iiit-delhi-assistant-professor-recruitment-2027-3086068",
+      "region": "Delhi",
+      "sourceState": "delhi",
+      "postedAt": "2026-11-30",
+      "lastDate": "2027-01-15",
+      "qualification": "M.Phil/Ph.D",
+      "advtNo": "–",
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 72,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        }
+      ],
+      "id": "e41f35f89417",
+      "firstSeen": "2026-11-30",
+      "openings": 3,
+      "institution": null,
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://www.iiitd.ac.in/sites/default/files/docs/positions/2026/Fac%20Rec%20Ad%20SSH(Eco)%20Nov%202026.pdf",
+          "inApp": false
+        }
+      ]
+    },
     {
       "source": "LinkedIn",
       "title": "Assistant/ Associate Professor - Marketing",
@@ -97,6 +141,155 @@
       },
       "seats": null,
       "notices": []
+    },
+    {
+      "source": "FacultyPlus",
+      "title": "Faculty Recruitment 2026 at IIMT University, Greater Noida",
+      "org": "Faculty Recruitment 2026 at IIMT University, Greater Noida",
+      "url": "https://www.facultyplus.com/faculty-recruitment-2026-at-iimt-university-greater-noida/",
+      "region": "UP-NCR",
+      "postedAt": "2026-11-20",
+      "lastDate": null,
+      "summary": "IIMT University, Greater Noida Campus has invited eligible candidates to a walk-in interview for the posts of Junior Research Fellow (JRF) and Under Graduate Fellows. There is 1 JRF post and 2 Under Graduate Fellow posts on an AI-enabled smart plantar pressure measurement research project sponsored ",
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 70,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Well-regarded institution"
+        }
+      ],
+      "id": "16f063a8d929",
+      "firstSeen": "2026-11-30",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": []
+    },
+    {
+      "source": "Official site",
+      "title": "Notice- Regarding Submission of Deficient Documents for the post of Assistant Professor in the School of Heritage Research & Management (SHRM) in Archaeology/ Conservation and Museology discipline und",
+      "org": "Ambedkar University Delhi",
+      "url": "https://aud.delhi.gov.in/sites/default/files/2026-11/shrm-shortfall.pdf",
+      "region": "Delhi",
+      "postedAt": null,
+      "lastDate": "2026-12-07",
+      "official": true,
+      "subjectMatch": true,
+      "preferred": true,
+      "matchScore": 88,
+      "matchReasons": [
+        {
+          "ok": true,
+          "text": "Management / business: close to your field"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "a0142c0f372d",
+      "firstSeen": "2026-11-30",
+      "openings": null,
+      "institution": {
+        "name": "Ambedkar University Delhi",
+        "website": "https://aud.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://aud.delhi.gov.in/sites/default/files/2026-11/shrm-shortfall.pdf",
+          "inApp": true
+        }
+      ]
+    },
+    {
+      "source": "Official site",
+      "title": "Advertisement Guest Faculty",
+      "org": "Mohanlal Sukhadia University",
+      "url": "https://mlsu.ac.in/jobs.php?action=show_News&cat=600",
+      "region": "Rajasthan",
+      "postedAt": null,
+      "lastDate": null,
+      "official": true,
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 38,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": true,
+          "text": "Well-regarded institution"
+        },
+        {
+          "ok": false,
+          "text": "Guest post: a step down from your permanent job"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "62f2fb97c3dc",
+      "firstSeen": "2026-11-30",
+      "openings": null,
+      "institution": {
+        "name": "Mohanlal Sukhadia University",
+        "website": "https://mlsu.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://mlsu.ac.in/Pdfnew/graduate.pdf",
+          "inApp": true
+        },
+        {
+          "url": "https://mlsu.ac.in/Pdfnew/BCI.pdf",
+          "inApp": true
+        }
+      ]
     },
     {
       "source": "LinkedIn",
@@ -612,7 +805,7 @@
       "region": "UP-NCR",
       "postedAt": "2026-11-16",
       "lastDate": null,
-      "query": "UPESSC assistant professor",
+      "query": "\"assistant professor\" recruitment Haryana",
       "subjectMatch": false,
       "preferred": true,
       "matchScore": 64,

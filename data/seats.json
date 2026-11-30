@@ -350,7 +350,7 @@
     "lastDate": null
   },
   "44d816f23668": {
-    "checkedAt": "2026-11-23T19:45:27.434Z",
+    "checkedAt": "2026-11-30T20:56:08.595Z",
     "seats": null,
     "notices": [],
     "lastDate": null
@@ -497,6 +497,49 @@
     "checkedAt": "2026-11-30T05:53:42.038Z",
     "seats": null,
     "notices": [],
+    "lastDate": null
+  },
+  "e41f35f89417": {
+    "checkedAt": "2026-11-30T20:54:45.429Z",
+    "seats": null,
+    "notices": [
+      {
+        "url": "https://www.iiitd.ac.in/sites/default/files/docs/positions/2026/Fac%20Rec%20Ad%20SSH(Eco)%20Nov%202026.pdf",
+        "inApp": false
+      }
+    ],
+    "lastDate": null
+  },
+  "16f063a8d929": {
+    "checkedAt": "2026-11-30T20:54:47.363Z",
+    "seats": null,
+    "notices": [],
+    "lastDate": null
+  },
+  "a0142c0f372d": {
+    "checkedAt": "2026-11-30T20:54:48.857Z",
+    "seats": null,
+    "notices": [
+      {
+        "url": "https://aud.delhi.gov.in/sites/default/files/2026-11/shrm-shortfall.pdf",
+        "inApp": true
+      }
+    ],
+    "lastDate": "2026-12-07"
+  },
+  "62f2fb97c3dc": {
+    "checkedAt": "2026-11-30T20:55:43.822Z",
+    "seats": null,
+    "notices": [
+      {
+        "url": "https://mlsu.ac.in/Pdfnew/graduate.pdf",
+        "inApp": true
+      },
+      {
+        "url": "https://mlsu.ac.in/Pdfnew/BCI.pdf",
+        "inApp": true
+      }
+    ],
     "lastDate": null
   }
 }

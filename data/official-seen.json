@@ -111,11 +111,13 @@
   "https://mlsu.ac.in/jobs.php?action=show_News&cat=594",
   "https://mlsu.ac.in/jobs.php?action=show_News&cat=593",
   "https://mlsu.ac.in/jobs.php?action=show_News&cat=592",
-  "https://mlsu.ac.in/jobs.php?action=show_News&cat=590"
+  "https://mlsu.ac.in/jobs.php?action=show_News&cat=590",
+  "https://mlsu.ac.in/jobs.php?action=show_News&cat=600"
  ],
  "https://faculty.iimu.ac.in/faculty-recruitment/": [
   "https://faculty.iimu.ac.in/adjunct-faculty/",
-  "https://faculty.iimu.ac.in/professors-of-practice/"
+  "https://faculty.iimu.ac.in/professors-of-practice/",
+  "https://faculty.iimu.ac.in/special-recruitment-drive/"
  ],
  "https://www.lbsim.ac.in/careers/faculty-positions": [
   "https://www.lbsim.ac.in/careers/faculty-positions",
@@ -437,7 +439,8 @@
   "https://aud.delhi.gov.in/sites/default/files/2026-11/public_notice_dated_19.11.2026_medical_officer.pdf",
   "https://aud.delhi.gov.in/sites/default/files/2026-11/icmr_project_position_interview_schedule_01_dec_2026.pdf",
   "https://aud.delhi.gov.in/sites/default/files/2026-11/public_notice_dated_12.11.2026_last_date_for_online_application_and_receipt_of_hardcopies_1.pdf",
-  "https://aud.delhi.gov.in/sites/default/files/2026-11/scce_result.pdf"
+  "https://aud.delhi.gov.in/sites/default/files/2026-11/scce_result.pdf",
+  "https://aud.delhi.gov.in/sites/default/files/2026-11/shrm-shortfall.pdf"
  ],
  "https://www.imi.edu/delhi/careers-imi": [],
  "https://iihmr.edu.in/career": [

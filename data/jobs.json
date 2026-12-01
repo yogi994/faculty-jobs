@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-30T20:56:10.330Z",
+  "updatedAt": "2026-12-01T13:53:12.414Z",
   "sourceStatus": {
     "delhiUniversity": {
-      "ok": false,
-      "error": "https://rec.uod.ac.in/: HTTP 403; curl: curl: (22) The requested URL returned error: 403"
-    },
-    "watchlist": {
       "ok": true,
       "count": 3
     },
+    "watchlist": {
+      "ok": true,
+      "count": 26
+    },
     "freeJobAlert": {
       "ok": true,
-      "count": 37
+      "count": 42
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,22 +19,147 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 21
+      "count": 23
     },
     "googleNews": {
       "ok": true,
-      "count": 353
+      "count": 386
     }
   },
   "jobs": [
     {
       "source": "FreeJobAlert",
-      "title": "IIIT-Delhi: Assistant Professor – 3 Posts",
-      "org": "IIIT-Delhi",
+      "title": "MLSU: Visiting Faculty – 1 Posts",
+      "org": "MLSU",
+      "url": "https://www.freejobalert.com/articles/mlsu-visiting-faculty-recruitment-2026-walkin-3086140",
+      "region": "Rajasthan",
+      "sourceState": "rajasthan",
+      "postedAt": "2026-12-01",
+      "lastDate": "2026-12-08",
+      "qualification": "Post Graduate, Diploma",
+      "advtNo": "Visual Arts/UCSSH/MLSU/2026/8871",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 31,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": false,
+          "text": "Visiting post: a step down from your permanent job"
+        }
+      ],
+      "id": "7367ba243962",
+      "firstSeen": "2026-12-01",
+      "openings": 1,
+      "institution": {
+        "name": "Mohanlal Sukhadia University",
+        "website": "https://mlsu.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://mlsu.ac.in/jobs_data/1218_ilovepdf_merged%20(3).pdf",
+          "inApp": true
+        }
+      ]
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor",
+      "org": "Faculty Of Computer Science And Applications VGU Jaipur",
+      "url": "https://www.linkedin.com/jobs/view/4496728322",
+      "region": "Rajasthan",
+      "location": "Jaipur, Rajasthan, India",
+      "postedAt": "2026-12-01",
+      "lastDate": null,
+      "summary": "Jaipur, Rajasthan, India",
+      "details": "Department Pharmacy Location Jaipur Experience 0-8 Type Full Time Job Description Regulatory Alignment: Pharmacy Council of India Specializations: 1) Pharmacognosy 2) Pharmacy Practice 3) Pharmacology 4) Pharmaceutics 5) Pharmaceutical Analysis 6) Quality Assurance 7) Regulatory Affairs 8) Pharmaceutical Biotechnology Qualifications: B.Pharm and M.Pharm/Pharm.D in relevant specialization Registered Pharmacist Ph.D. preferred Experience: With Ph.D.: No minimum experience required Without Ph.D.: Minimum 2–3 years teaching/research/industry experience Responsibilities: Deliver lectures and supervise pharmaceutical labs Ensure compliance with PCI norms Guide research and formulation development Maintain laboratory equipment and documentation Apply Now Assistant Professor Pharmacy Apply for This Position → 🔍 Check Application Status 📍 Jaipur, Rajasthan ✉ careers@vgu.ac.in 📞 1800 3131 415 ← All Openings",
+      "applyUrl": null,
+      "applyEmail": "careers@vgu.ac.in",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 30,
+      "matchReasons": [
+        {
+          "ok": false,
+          "text": "Ad is for another subject (pharma)"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "f0faa1a4e5ad",
+      "firstSeen": "2026-12-01",
+      "openings": null,
+      "institution": {
+        "name": "Vivekananda Global University",
+        "website": "https://www.vgu.ac.in",
+        "type": "Private",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/vivekananda-global-university-reviews/assistant-professor",
+          "scope": "Assistant Professors",
+          "count": 25,
+          "overall": 2.9,
+          "culture": 2.5,
+          "workLife": 3.1,
+          "jobSecurity": 2.6,
+          "salary": 3.2,
+          "careerGrowth": 2.8,
+          "skillDevelopment": 2.8,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "Students from all cultural and religious background",
+            "I like in VGU stuff are very supportive",
+            "I learn many things to do work such as university."
+          ],
+          "dislikes": [
+            "Because of the poor leadership",
+            "Work environment is bad, very poor infrastructure, poor management, to much of work load (personally i did 26 hrs a weak, which is way above ugc norms).",
+            "Their management behaviour some time is not good."
+          ]
+        }
+      },
+      "seats": null,
+      "notices": []
+    },
+    {
+      "source": "FreeJobAlert",
+      "title": "IIIT Delhi: Assistant Professor – 3 Posts",
+      "org": "IIIT Delhi",
       "url": "https://www.freejobalert.com/articles/iiit-delhi-assistant-professor-recruitment-2027-3086068",
       "region": "Delhi",
       "sourceState": "delhi",
-      "postedAt": "2026-11-30",
+      "postedAt": "2026-12-01",
       "lastDate": "2027-01-15",
       "qualification": "M.Phil/Ph.D",
       "advtNo": "–",
@@ -62,14 +187,39 @@
       "id": "e41f35f89417",
       "firstSeen": "2026-11-30",
       "openings": 3,
-      "institution": null,
-      "seats": null,
-      "notices": [
-        {
-          "url": "https://www.iiitd.ac.in/sites/default/files/docs/positions/2026/Fac%20Rec%20Ad%20SSH(Eco)%20Nov%202026.pdf",
-          "inApp": false
+      "institution": {
+        "name": "IIT Delhi",
+        "website": "https://home.iitd.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/iit-delhi-reviews",
+          "scope": "all staff",
+          "count": 167,
+          "overall": 4,
+          "culture": 3.8,
+          "workLife": 3.9,
+          "jobSecurity": 3.3,
+          "salary": 3.6,
+          "careerGrowth": 3.3,
+          "skillDevelopment": 3.8,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "Infra market is a good company. This company takes good care of its employees, pays on time and is also very concerned about health.",
+            "IIT DELHI'S CULTURE IS VERY IMPORTANT AND YOU ARE AWARE OF THE SIKSHA👍",
+            "The work culture is good. Peers are supportive and there is a work life balance."
+          ],
+          "dislikes": [
+            "Mujhe har chiz pasand hai",
+            "Campus has nothing much inside other than academic buildings and hostels and playgrounds.",
+            "The atmosphere is very good and working atmosphere."
+          ]
         }
-      ]
+      },
+      "seats": null,
+      "notices": []
     },
     {
       "source": "LinkedIn",
@@ -2431,7 +2581,7 @@
       "region": "Delhi",
       "postedAt": "2026-11-25",
       "lastDate": null,
-      "query": "\"assistant professor\" management recruitment Delhi",
+      "query": "\"assistant professor\" commerce recruitment",
       "subjectMatch": false,
       "preferred": true,
       "matchScore": 72,
@@ -2852,84 +3002,6 @@
       },
       "seats": null,
       "notices": []
-    },
-    {
-      "source": "FreeJobAlert",
-      "title": "SVSU: Skill Assistant Professor – 1 Posts",
-      "org": "SVSU",
-      "url": "https://www.freejobalert.com/articles/svsu-skill-assistant-professor-on-contract-recruitment-2026-3079353",
-      "region": "Haryana",
-      "sourceState": "haryana",
-      "postedAt": "2026-11-06",
-      "lastDate": "2026-11-27",
-      "qualification": "M.Phil/Ph.D, Graduate, Post Graduate",
-      "advtNo": "SVSU/2026/Estt./Cont./058",
-      "subjectMatch": false,
-      "preferred": false,
-      "matchScore": 40,
-      "matchReasons": [
-        {
-          "ok": null,
-          "text": "Subject not stated: check the ad"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": null,
-          "text": "Haryana, outside core NCR"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        },
-        {
-          "ok": false,
-          "text": "Skill assistant post: a step down from your permanent job"
-        }
-      ],
-      "id": "91199ae0b4df",
-      "firstSeen": "2026-11-15",
-      "openings": 1,
-      "institution": {
-        "name": "Shri Vishwakarma Skill University",
-        "website": "https://svsu.ac.in",
-        "type": "Government",
-        "note": null,
-        "reviews": {
-          "source": "AmbitionBox",
-          "url": "https://www.ambitionbox.com/reviews/shri-vishwakarma-skill-university-reviews",
-          "scope": "all staff",
-          "count": 19,
-          "overall": 3.8,
-          "culture": 3.3,
-          "workLife": 3.8,
-          "jobSecurity": 3.2,
-          "salary": 3.6,
-          "careerGrowth": 3.3,
-          "skillDevelopment": 3.7,
-          "praised": [],
-          "criticised": [],
-          "likes": [
-            "All work process are online platform.",
-            "Great leadership as VC of the university",
-            "It has been an excellent experience."
-          ],
-          "dislikes": [
-            "Salary doesn't come on time. Accounts take lot of months in payments. The staff are not aligned to leadership. Lot of work pressure for working ppl so balance is missing.",
-            "The top leadership is excellent with lot of innovation but the support staff number is less. Therefore the work load is quite high. Coping is not easy and at times taxing.",
-            "Totally bureaucratic, no role clarify, Management is not concerned about the well being of employees and students so started offline classes. Delayed remuneration, no feedback from or to the employee"
-          ]
-        }
-      },
-      "seats": null,
-      "notices": [
-        {
-          "url": "https://svsu.ac.in/wp-content/uploads/2026/11/Skill-Assistant%20Professor-History-Advertisement.pdf",
-          "inApp": false
-        }
-      ]
     },
     {
       "source": "LinkedIn",

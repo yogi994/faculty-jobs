@@ -230,17 +230,6 @@
     "notices": [],
     "lastDate": null
   },
-  "91199ae0b4df": {
-    "checkedAt": "2026-11-29T01:11:35.903Z",
-    "seats": null,
-    "notices": [
-      {
-        "url": "https://svsu.ac.in/wp-content/uploads/2026/11/Skill-Assistant%20Professor-History-Advertisement.pdf",
-        "inApp": false
-      }
-    ],
-    "lastDate": null
-  },
   "e9303617cf0e": {
     "checkedAt": "2026-11-29T01:11:35.293Z",
     "seats": null,
@@ -540,6 +529,23 @@
         "inApp": true
       }
     ],
+    "lastDate": null
+  },
+  "7367ba243962": {
+    "checkedAt": "2026-12-01T13:53:10.416Z",
+    "seats": null,
+    "notices": [
+      {
+        "url": "https://mlsu.ac.in/jobs_data/1218_ilovepdf_merged%20(3).pdf",
+        "inApp": true
+      }
+    ],
+    "lastDate": null
+  },
+  "f0faa1a4e5ad": {
+    "checkedAt": "2026-12-01T13:53:11.114Z",
+    "seats": null,
+    "notices": [],
     "lastDate": null
   }
 }

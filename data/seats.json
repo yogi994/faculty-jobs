@@ -92,17 +92,6 @@
     "notices": [],
     "lastDate": null
   },
-  "61f5c9ec7d99": {
-    "checkedAt": "2026-11-29T01:10:54.935Z",
-    "seats": null,
-    "notices": [
-      {
-        "url": "https://aud.delhi.gov.in/sites/default/files/2026-11/public_notice_dated_12.11.2026_last_date_for_online_application_and_receipt_of_hardcopies.pdf",
-        "inApp": true
-      }
-    ],
-    "lastDate": "2026-11-28"
-  },
   "13789a99a98e": {
     "checkedAt": "2026-11-29T01:11:06.737Z",
     "seats": null,
@@ -321,23 +310,6 @@
     "notices": [],
     "lastDate": null
   },
-  "a192e7540c06": {
-    "checkedAt": "2026-11-29T01:12:46.138Z",
-    "seats": null,
-    "notices": [
-      {
-        "url": "https://www.facultyplus.com/wp-content/uploads/2026/10/Faculty-and-Non-Teaching.pdf",
-        "inApp": true
-      }
-    ],
-    "lastDate": null
-  },
-  "4c2e8234436d": {
-    "checkedAt": "2026-11-29T01:12:53.527Z",
-    "seats": null,
-    "notices": [],
-    "lastDate": null
-  },
   "44d816f23668": {
     "checkedAt": "2026-11-30T20:56:08.595Z",
     "seats": null,
@@ -345,7 +317,7 @@
     "lastDate": null
   },
   "2dfdb5706e37": {
-    "checkedAt": "2026-11-24T19:17:41.717Z",
+    "checkedAt": "2026-12-02T13:41:45.878Z",
     "seats": {
       "subjects": [
         {
@@ -366,13 +338,13 @@
     "lastDate": null
   },
   "e5286432f0fc": {
-    "checkedAt": "2026-11-24T19:17:44.849Z",
+    "checkedAt": "2026-12-02T13:41:49.417Z",
     "seats": null,
     "notices": [],
     "lastDate": null
   },
   "8a2931011c1d": {
-    "checkedAt": "2026-11-25T03:19:22.416Z",
+    "checkedAt": "2026-12-02T13:41:45.878Z",
     "seats": null,
     "notices": [],
     "lastDate": null
@@ -547,5 +519,22 @@
     "seats": null,
     "notices": [],
     "lastDate": null
+  },
+  "bfcdaf05abeb": {
+    "checkedAt": "2026-12-02T13:41:43.443Z",
+    "seats": null,
+    "notices": [],
+    "lastDate": null
+  },
+  "8180c94a3556": {
+    "checkedAt": "2026-12-02T13:41:43.443Z",
+    "seats": null,
+    "notices": [
+      {
+        "url": "https://svsu.ac.in/wp-content/uploads/2026/11/Advertisement_merged.pdf",
+        "inApp": true
+      }
+    ],
+    "lastDate": "2026-12-11"
   }
 }

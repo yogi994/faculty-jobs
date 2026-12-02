@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T13:53:12.414Z",
+  "updatedAt": "2026-12-02T13:41:50.766Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": true,
@@ -7,11 +7,11 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 26
+      "count": 3
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 42
+      "count": 44
     },
     "facultyFeeds": {
       "ok": true,
@@ -23,10 +23,159 @@
     },
     "googleNews": {
       "ok": true,
-      "count": 386
+      "count": 391
     }
   },
   "jobs": [
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor- Defence Technology",
+      "org": "Amity University, Noida",
+      "url": "https://www.linkedin.com/jobs/view/4495150495",
+      "region": "UP-NCR",
+      "location": "Noida, Uttar Pradesh, India",
+      "postedAt": "2026-12-02",
+      "lastDate": null,
+      "summary": "Noida, Uttar Pradesh, India",
+      "details": "Amity Institute of Defence Technology (AIDT), Amity University Uttar Pradesh, Noida, invites applications from highly motivated and qualified academicians with a strong academic and technical background in the following areas: Position: Assistant Professor Areas of Specialization / Subject Expertise: Combat Vehicle Dynamics Combat Vehicle Engineering Testing and Evaluation of Weapon Systems Engines for Combat Vehicles Essential Qualification: B.Tech/BE + M.Tech/ME/MS + Ph.D (Mandatory) in its relevant discipline from a premier Institution. Strong subject knowledge, research and technical expertise in the above-mentioned areas. Ability to undertake teaching, research, project guidance and other academic responsibilities. Candidates with relevant teaching, research experience, publications and a strong academic background in Defence Technology and Combat Vehicle Engineering will be preferred. How to Apply: Interested candidates may submit their updated CV to nareshs@amity.edu mentioning the subject line: “Application for Assistant Professor- Defence Technology ” Location: Amity University Uttar Pradesh, Sector-125, Noida- 201313. Contact Person: Naresh Kumar | GM-HR, Amity University, Noida | 0120-4392792",
+      "applyUrl": null,
+      "applyEmail": "nareshs@amity.edu",
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 54,
+      "matchReasons": [
+        {
+          "ok": false,
+          "text": "Ad is for another subject (engineering)"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Well-regarded institution"
+        }
+      ],
+      "id": "bfcdaf05abeb",
+      "firstSeen": "2026-12-02",
+      "openings": null,
+      "institution": {
+        "name": "Amity University",
+        "website": "https://www.amity.edu",
+        "type": "Private",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/amity-university-reviews/assistant-professor",
+          "scope": "Assistant Professors",
+          "count": 273,
+          "overall": 3.3,
+          "culture": 3.2,
+          "workLife": 3.5,
+          "jobSecurity": 3.9,
+          "salary": 2.8,
+          "careerGrowth": 2.7,
+          "skillDevelopment": 3.1,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "good work life balance, no pressure",
+            "Supportive peer group of other departments and well groomed students",
+            "Departmental staff is good. Students are very cooperative and interactive. Salary, even though in peanuts, comes on time."
+          ],
+          "dislikes": [
+            "very negative, lazy work culture",
+            "Rigid work culture and slow promotion and yet lack transparency",
+            "Not adequate number of leaves and too long working hours"
+          ]
+        }
+      },
+      "seats": null,
+      "notices": []
+    },
+    {
+      "source": "FreeJobAlert",
+      "title": "SVSU: Skill Assistant Professor – 10 Posts",
+      "org": "SVSU",
+      "url": "https://www.freejobalert.com/articles/svsu-skill-assistant-professor-recruitment-2026-3083225",
+      "region": "Haryana",
+      "sourceState": "haryana",
+      "postedAt": "2026-11-20",
+      "lastDate": "2026-12-11",
+      "qualification": "B.Tech/B.E, M.Phil/Ph.D, M.E/M.Tech, MCA",
+      "advtNo": "SVSU/2026/Estt./T-60",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 24,
+      "matchReasons": [
+        {
+          "ok": false,
+          "text": "Ad is for another subject (mca)"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": null,
+          "text": "Haryana, outside core NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": false,
+          "text": "Skill assistant post: a step down from your permanent job"
+        }
+      ],
+      "id": "8180c94a3556",
+      "firstSeen": "2026-12-02",
+      "openings": 10,
+      "institution": {
+        "name": "Shri Vishwakarma Skill University",
+        "website": "https://svsu.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/shri-vishwakarma-skill-university-reviews",
+          "scope": "all staff",
+          "count": 19,
+          "overall": 3.8,
+          "culture": 3.3,
+          "workLife": 3.8,
+          "jobSecurity": 3.2,
+          "salary": 3.6,
+          "careerGrowth": 3.3,
+          "skillDevelopment": 3.7,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "All work process are online platform.",
+            "Great leadership as VC of the university",
+            "It has been an excellent experience."
+          ],
+          "dislikes": [
+            "Salary doesn't come on time. Accounts take lot of months in payments. The staff are not aligned to leadership. Lot of work pressure for working ppl so balance is missing.",
+            "The top leadership is excellent with lot of innovation but the support staff number is less. Therefore the work load is quite high. Coping is not easy and at times taxing.",
+            "Totally bureaucratic, no role clarify, Management is not concerned about the well being of employees and students so started offline classes. Delayed remuneration, no feedback from or to the employee"
+          ]
+        }
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://svsu.ac.in/wp-content/uploads/2026/11/Advertisement_merged.pdf",
+          "inApp": true
+        }
+      ]
+    },
     {
       "source": "FreeJobAlert",
       "title": "MLSU: Visiting Faculty – 1 Posts",
@@ -1112,7 +1261,7 @@
       "region": "Delhi",
       "postedAt": "2026-11-19",
       "lastDate": null,
-      "query": "\"assistant professor\" recruitment Rajasthan",
+      "query": "\"assistant professor\" recruitment Haryana",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,
@@ -1770,99 +1919,6 @@
       "notices": []
     },
     {
-      "source": "Official site",
-      "title": "Public Notice: Last date for online Application and Receipt of Hard Copies of Recruitment for Teaching Posts (On Regular Basis)",
-      "org": "Ambedkar University Delhi",
-      "url": "https://aud.delhi.gov.in/sites/default/files/2026-11/public_notice_dated_12.11.2026_last_date_for_online_application_and_receipt_of_hardcopies.pdf",
-      "region": "Delhi",
-      "postedAt": null,
-      "lastDate": "2026-11-28",
-      "official": true,
-      "subjectMatch": false,
-      "preferred": true,
-      "matchScore": 72,
-      "matchReasons": [
-        {
-          "ok": null,
-          "text": "Subject not stated: check the ad"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": true,
-          "text": "Delhi NCR"
-        },
-        {
-          "ok": true,
-          "text": "Government institution: UGC pay scale"
-        },
-        {
-          "ok": null,
-          "text": "Scored from the title only"
-        }
-      ],
-      "id": "61f5c9ec7d99",
-      "firstSeen": "2026-11-18",
-      "openings": null,
-      "institution": {
-        "name": "Ambedkar University Delhi",
-        "website": "https://aud.ac.in",
-        "type": "Government",
-        "note": null,
-        "reviews": null
-      },
-      "seats": null,
-      "notices": [
-        {
-          "url": "https://aud.delhi.gov.in/sites/default/files/2026-11/public_notice_dated_12.11.2026_last_date_for_online_application_and_receipt_of_hardcopies.pdf",
-          "inApp": true
-        }
-      ]
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Consultant – Assistant Professor",
-      "org": "Public Health Career",
-      "url": "https://www.linkedin.com/jobs/view/4491159243",
-      "region": "Delhi",
-      "location": "Delhi, Delhi, India",
-      "postedAt": "2026-11-17",
-      "lastDate": null,
-      "summary": "Delhi, Delhi, India",
-      "details": "Position Code : PHFI-CNST-2692 Position Title : Consultant – Assistant Professor No. of Positions : 1 Location : Delhi/NCR Duration of Position : 1 year initially Brief On The Organization The Public Health Foundation of India (PHFI) is working towards building a healthier India. It is helping to address the limited institutional and systems capacity in India by strengthening education and training, advancing research and technology and facilitating policy and practice in the area of Public Health. PHFI is headquartered in New Delhi with national presence through its constituent units of regional Indian Institutes of Public Health (IIPHs) and Centers of Applied Research in core public health themes. The Foundation, established in 2006 as a public private initiative, is governed by an independent board comprising of senior government officials, eminent Indian and International academic and leaders, civil society representatives and corporate leaders. For more information, please visit the website www.phfi.org . About Institute The Indian Institute of Public Health-Delhi (IIPH-Delhi) is a joint initiative of Government of NCT of Delhi and Public Health Foundation of India. IIPH-Delhi commenced its operations in November 2008 with the launch of the Post Graduate Diploma in Health Economics, Health Care Financing and Health Policy Program targeted at mid-career health professionals. Since then, IIPH-Delhi has expanded its activities and offers on campus programs, eLearning programs and short-term training programs; conducts policy relevant public health research; and undertakes advocacy in public health. IIPH-Delhi is a vibrant hub of public health education, training, research, practice and advocacy in Delhi-NCR. It is currently housed within PHFI headquarters in Gurugram. PHFI is expanding pool faculty to join the Indian Institute of Public Health Delhi. Therefore, inviting applications from candidates who are exceptionally bright, motivated and committed towards a dedicated teaching career in public health. Responsibilities Some of the key area of responsibilities would be teaching, training, research, mentoring postgraduate and PhD students and contribute in institutional development and will include mainly, the following: Academics Lead and undertake teaching for on-campus and eLearning programs. Assess and monitor student performance across modules for on-campus and eLearning programs. Mentor students and guide student dissertations and internship activi",
-      "applyUrl": "https://www.phfi.org",
-      "applyEmail": "recruit@phfi.org",
-      "subjectMatch": false,
-      "preferred": false,
-      "matchScore": 65,
-      "matchReasons": [
-        {
-          "ok": null,
-          "text": "Adjacent subject (operations)"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": true,
-          "text": "Delhi NCR"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        }
-      ],
-      "id": "3fe51b104105",
-      "firstSeen": "2026-11-17",
-      "openings": null,
-      "institution": null,
-      "seats": null,
-      "notices": []
-    },
-    {
       "source": "LinkedIn",
       "title": "Assistant Professor / Associate Professor – Data Mining & Big Data",
       "org": "Rishihood University",
@@ -1930,6 +1986,47 @@
           ]
         }
       },
+      "seats": null,
+      "notices": []
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Consultant – Assistant Professor",
+      "org": "Public Health Career",
+      "url": "https://www.linkedin.com/jobs/view/4491159243",
+      "region": "Delhi",
+      "location": "Delhi, Delhi, India",
+      "postedAt": "2026-11-17",
+      "lastDate": null,
+      "summary": "Delhi, Delhi, India",
+      "details": "Position Code : PHFI-CNST-2692 Position Title : Consultant – Assistant Professor No. of Positions : 1 Location : Delhi/NCR Duration of Position : 1 year initially Brief On The Organization The Public Health Foundation of India (PHFI) is working towards building a healthier India. It is helping to address the limited institutional and systems capacity in India by strengthening education and training, advancing research and technology and facilitating policy and practice in the area of Public Health. PHFI is headquartered in New Delhi with national presence through its constituent units of regional Indian Institutes of Public Health (IIPHs) and Centers of Applied Research in core public health themes. The Foundation, established in 2006 as a public private initiative, is governed by an independent board comprising of senior government officials, eminent Indian and International academic and leaders, civil society representatives and corporate leaders. For more information, please visit the website www.phfi.org . About Institute The Indian Institute of Public Health-Delhi (IIPH-Delhi) is a joint initiative of Government of NCT of Delhi and Public Health Foundation of India. IIPH-Delhi commenced its operations in November 2008 with the launch of the Post Graduate Diploma in Health Economics, Health Care Financing and Health Policy Program targeted at mid-career health professionals. Since then, IIPH-Delhi has expanded its activities and offers on campus programs, eLearning programs and short-term training programs; conducts policy relevant public health research; and undertakes advocacy in public health. IIPH-Delhi is a vibrant hub of public health education, training, research, practice and advocacy in Delhi-NCR. It is currently housed within PHFI headquarters in Gurugram. PHFI is expanding pool faculty to join the Indian Institute of Public Health Delhi. Therefore, inviting applications from candidates who are exceptionally bright, motivated and committed towards a dedicated teaching career in public health. Responsibilities Some of the key area of responsibilities would be teaching, training, research, mentoring postgraduate and PhD students and contribute in institutional development and will include mainly, the following: Academics Lead and undertake teaching for on-campus and eLearning programs. Assess and monitor student performance across modules for on-campus and eLearning programs. Mentor students and guide student dissertations and internship activi",
+      "applyUrl": "https://www.phfi.org",
+      "applyEmail": "recruit@phfi.org",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 65,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Adjacent subject (operations)"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "3fe51b104105",
+      "firstSeen": "2026-11-17",
+      "openings": null,
+      "institution": null,
       "seats": null,
       "notices": []
     },
@@ -2581,7 +2678,7 @@
       "region": "Delhi",
       "postedAt": "2026-11-25",
       "lastDate": null,
-      "query": "\"assistant professor\" commerce recruitment",
+      "query": "\"assistant professor\" management recruitment Delhi",
       "subjectMatch": false,
       "preferred": true,
       "matchScore": 72,
@@ -3592,119 +3689,6 @@
       "firstSeen": "2026-11-15",
       "openings": null,
       "institution": null,
-      "seats": null,
-      "notices": []
-    },
-    {
-      "source": "FacultyPlus",
-      "title": "Faculty Vacancy at Prabhudhan Degree College, Churu",
-      "org": "Faculty Vacancy at Prabhudhan Degree College, Churu",
-      "url": "https://www.facultyplus.com/faculty-recruitment-at-prabhudhan-degree-college-churu/",
-      "region": "Rajasthan",
-      "postedAt": "2026-10-17",
-      "lastDate": null,
-      "summary": "Prabhudhan Degree College in Churu District, Rajasthan has announced a Faculty Vacancy in Computer Science, Management (MBA), and English. The college is also hiring for non-teaching posts in Sports, Marketing, Library, and Admission Counselling. Candidates with a postgraduate degree in the relevant",
-      "subjectMatch": true,
-      "preferred": false,
-      "matchScore": 58,
-      "matchReasons": [
-        {
-          "ok": true,
-          "text": "Ad asks for management / business"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": false,
-          "text": "Rajasthan: you want to move to NCR"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        }
-      ],
-      "id": "a192e7540c06",
-      "firstSeen": "2026-11-15",
-      "openings": null,
-      "institution": null,
-      "seats": null,
-      "notices": [
-        {
-          "url": "https://www.facultyplus.com/wp-content/uploads/2026/10/Faculty-and-Non-Teaching.pdf",
-          "inApp": true
-        }
-      ]
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Assistant Professor",
-      "org": "Faculty Of Computer Science And Applications VGU Jaipur",
-      "url": "https://www.linkedin.com/jobs/view/4480865133",
-      "region": "Rajasthan",
-      "location": "Jaipur, Rajasthan, India",
-      "postedAt": "2026-10-17",
-      "lastDate": null,
-      "summary": "Jaipur, Rajasthan, India",
-      "details": "Department Department of Development Studies Location Jaipur Experience 3-5 Years Type Full Time Job Description Requirement Profile Qualification: Ph.D, Net (Mandatory) Specialization: History Experience: 3-5 Years Skills: Curriculum Design and outcome-Based Education (OBEC), ict-Enabled Teaching and learning, Digital Humanities, Heritage an Cultural Resource Studies Brief Job Description The Assistant Professor of History is responsible for delivering high-quality teaching, conducting scholarly research, and contributing to the academic development of the department. The role includes preparing and delivering lectures, assessing student performance, mentoring students, developing curriculum, engaging in research and publications, participating in departmental committees, and supporting institutional activities. The incumbent is expected to uphold academic integrity, foster critical thinking, and contribute to a collaborative and inclusive learning environment.. The appointment will enhance research productivity, strengthen archival and heritage studies, improve student mentoring, and support accreditation and quality assurance initiatives. Apply Now Assistant Professor Department of Development Studies Apply for This Position → 🔍 Check Application Status 📍 Jaipur, Rajasthan ✉ careers@vgu.ac.in 📞 1800 3131 415 ← All Openings",
-      "applyUrl": null,
-      "applyEmail": "careers@vgu.ac.in",
-      "subjectMatch": false,
-      "preferred": false,
-      "matchScore": 30,
-      "matchReasons": [
-        {
-          "ok": false,
-          "text": "Ad is for another subject (design)"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": false,
-          "text": "Rajasthan: you want to move to NCR"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        }
-      ],
-      "id": "4c2e8234436d",
-      "firstSeen": "2026-11-15",
-      "openings": null,
-      "institution": {
-        "name": "Vivekananda Global University",
-        "website": "https://www.vgu.ac.in",
-        "type": "Private",
-        "note": null,
-        "reviews": {
-          "source": "AmbitionBox",
-          "url": "https://www.ambitionbox.com/reviews/vivekananda-global-university-reviews/assistant-professor",
-          "scope": "Assistant Professors",
-          "count": 25,
-          "overall": 2.9,
-          "culture": 2.5,
-          "workLife": 3.1,
-          "jobSecurity": 2.6,
-          "salary": 3.2,
-          "careerGrowth": 2.8,
-          "skillDevelopment": 2.8,
-          "praised": [],
-          "criticised": [],
-          "likes": [
-            "Students from all cultural and religious background",
-            "I like in VGU stuff are very supportive",
-            "I learn many things to do work such as university."
-          ],
-          "dislikes": [
-            "Because of the poor leadership",
-            "Work environment is bad, very poor infrastructure, poor management, to much of work load (personally i did 26 hrs a weak, which is way above ugc norms).",
-            "Their management behaviour some time is not good."
-          ]
-        }
-      },
       "seats": null,
       "notices": []
     }

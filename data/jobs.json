@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:41:50.766Z",
+  "updatedAt": "2026-12-03T17:56:46.332Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 44
+      "count": 51
     },
     "facultyFeeds": {
       "ok": true,
@@ -23,10 +23,149 @@
     },
     "googleNews": {
       "ok": true,
-      "count": 391
+      "count": 494
     }
   },
   "jobs": [
+    {
+      "source": "FacultyTick",
+      "title": "Mohanlal Sukhadia UNniversity Udaipur A walk in interview to engage visiting faculty for temporary Job Vacancy 2026",
+      "org": "Mohanlal Sukhadia UNniversity Udaipur A walk in interview to engage visiting faculty for temporary Job Vacancy 2026",
+      "url": "https://facultytick.com/2026/12/03/mohanlal-sukhadia-unniversity-udaipur-a-walk-in-interview-to-engage-visiting-faculty-for-temporary-job-vacancy-2026/",
+      "region": "Rajasthan",
+      "postedAt": "2026-12-03",
+      "lastDate": null,
+      "summary": "Discover an exciting opportunity at Mohanlal Sukhadia University for visiting faculty positions in the Department of Visual Arts. Engage in the Skill Development Centre's innovative programs and share your expertise in art disciplines. Find out how to apply and join this vibrant educational communit",
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 38,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": true,
+          "text": "Well-regarded institution"
+        },
+        {
+          "ok": false,
+          "text": "Visiting post: a step down from your permanent job"
+        }
+      ],
+      "id": "84c55fc7b529",
+      "firstSeen": "2026-12-03",
+      "openings": null,
+      "institution": {
+        "name": "Mohanlal Sukhadia University",
+        "website": "https://mlsu.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://mlsu.ac.in/jobs_data/1218_ilovepdf_merged%20(4).pdf",
+          "inApp": true
+        }
+      ]
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor",
+      "org": "SGT UNIVERSITY",
+      "url": "https://www.linkedin.com/jobs/view/4498112659",
+      "region": "Haryana",
+      "location": "Gurugram, Haryana, India",
+      "postedAt": "2026-12-03",
+      "lastDate": null,
+      "summary": "Gurugram, Haryana, India",
+      "details": "",
+      "applyUrl": null,
+      "applyEmail": null,
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 67,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Gurugram: your first choice"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "1f8494addfda",
+      "firstSeen": "2026-12-03",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": []
+    },
+    {
+      "source": "FacultyPlus",
+      "title": "Teaching Vacancies at Prabhudhan College, Bhorugram, Churu, Rajasthan",
+      "org": "Teaching Vacancies at Prabhudhan College, Bhorugram, Churu, Rajasthan",
+      "url": "https://www.facultyplus.com/teaching-vacancies-at-prabhudhan-college-bhorugram-churu-rajasthan/",
+      "region": "Rajasthan",
+      "postedAt": "2026-11-16",
+      "lastDate": null,
+      "summary": "Prabhudhan College, Bhorugram, Churu, Rajasthan has announced Teaching Vacancies for faculty positions in Computer Science (for BCA/MCA classes), Management (for BBA/MBA classes) and Communication English / Soft Skill Trainer. The college is also hiring non-teaching staff, including a Sports Incharg",
+      "subjectMatch": true,
+      "preferred": false,
+      "matchScore": 30,
+      "matchReasons": [
+        {
+          "ok": false,
+          "text": "Ad is for another subject (computer)"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "7d971bfc297b",
+      "firstSeen": "2026-12-03",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://www.facultyplus.com/wp-content/uploads/2026/11/Ad-Vacancy.pdf",
+          "inApp": true
+        }
+      ]
+    },
     {
       "source": "LinkedIn",
       "title": "Assistant Professor- Defence Technology",
@@ -1054,7 +1193,7 @@
       "matchReasons": [
         {
           "ok": true,
-          "text": "Seats in your subject: Commerce 5"
+          "text": "Seats in your subject: Commerce 21"
         },
         {
           "ok": true,
@@ -1077,22 +1216,22 @@
         "subjects": [
           {
             "subject": "Commerce",
-            "posts": 5,
+            "posts": 21,
             "categories": {
-              "BC-B": 1,
-              "OSC": 1,
-              "DSC": 1,
-              "EWS": 2
+              "BC-B": 3,
+              "OSC": 6,
+              "DSC": 3,
+              "EWS": 9
             }
           }
         ],
         "totals": null,
-        "ocr": false
+        "ocr": true
       },
       "notices": [
         {
           "url": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Nov/4_11-25-2026_13-19-23_advertisement%20of%20cra%20college.pdf",
-          "inApp": false
+          "inApp": true
         }
       ]
     },

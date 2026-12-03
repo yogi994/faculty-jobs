@@ -350,33 +350,33 @@
     "lastDate": null
   },
   "49eb5e2ff2b0": {
-    "checkedAt": "2026-11-25T13:49:03.882Z",
+    "checkedAt": "2026-12-03T17:56:25.137Z",
     "seats": {
       "subjects": [
         {
           "subject": "Commerce",
-          "posts": 5,
+          "posts": 21,
           "categories": {
-            "BC-B": 1,
-            "OSC": 1,
-            "DSC": 1,
-            "EWS": 2
+            "BC-B": 3,
+            "OSC": 6,
+            "DSC": 3,
+            "EWS": 9
           }
         }
       ],
       "totals": null,
-      "ocr": false
+      "ocr": true
     },
     "notices": [
       {
         "url": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Nov/4_11-25-2026_13-19-23_advertisement%20of%20cra%20college.pdf",
-        "inApp": false
+        "inApp": true
       }
     ],
-    "lastDate": null
+    "lastDate": "2026-12-12"
   },
   "6ce47e7f07f4": {
-    "checkedAt": "2026-11-25T13:50:04.121Z",
+    "checkedAt": "2026-12-03T17:56:42.545Z",
     "seats": null,
     "notices": [
       {
@@ -391,7 +391,7 @@
     "lastDate": null
   },
   "e0c29c697f15": {
-    "checkedAt": "2026-11-26T07:00:00.382Z",
+    "checkedAt": "2026-12-03T17:56:24.719Z",
     "seats": null,
     "notices": [],
     "lastDate": null
@@ -536,5 +536,33 @@
       }
     ],
     "lastDate": "2026-12-11"
+  },
+  "84c55fc7b529": {
+    "checkedAt": "2026-12-03T17:56:20.996Z",
+    "seats": null,
+    "notices": [
+      {
+        "url": "https://mlsu.ac.in/jobs_data/1218_ilovepdf_merged%20(4).pdf",
+        "inApp": true
+      }
+    ],
+    "lastDate": null
+  },
+  "1f8494addfda": {
+    "checkedAt": "2026-12-03T17:56:22.285Z",
+    "seats": null,
+    "notices": [],
+    "lastDate": null
+  },
+  "7d971bfc297b": {
+    "checkedAt": "2026-12-03T17:56:22.285Z",
+    "seats": null,
+    "notices": [
+      {
+        "url": "https://www.facultyplus.com/wp-content/uploads/2026/11/Ad-Vacancy.pdf",
+        "inApp": true
+      }
+    ],
+    "lastDate": null
   }
 }

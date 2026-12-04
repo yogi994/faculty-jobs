@@ -41,27 +41,6 @@
     "notices": [],
     "lastDate": null
   },
-  "8ea675293362": {
-    "checkedAt": "2026-11-29T01:10:52.945Z",
-    "seats": {
-      "subjects": [],
-      "totals": {
-        "UR": 3,
-        "ST": 2,
-        "SC": 2,
-        "EWS": 2,
-        "OBC": 3
-      },
-      "ocr": false
-    },
-    "notices": [
-      {
-        "url": "https://aud.delhi.gov.in/sites/default/files/2026-11/advt._for_walk-in-interview_guest_faculty_svs_2026.pdf",
-        "inApp": true
-      }
-    ],
-    "lastDate": null
-  },
   "b277733f7fd8": {
     "checkedAt": "2026-11-29T01:10:54.935Z",
     "seats": null,
@@ -316,27 +295,6 @@
     "notices": [],
     "lastDate": null
   },
-  "2dfdb5706e37": {
-    "checkedAt": "2026-12-02T13:41:45.878Z",
-    "seats": {
-      "subjects": [
-        {
-          "subject": "Management",
-          "posts": 3,
-          "categories": null
-        }
-      ],
-      "totals": null,
-      "ocr": false
-    },
-    "notices": [
-      {
-        "url": "https://iiidem.eci.gov.in/uploads/vacancy/vpdf/1791962213091.pdf",
-        "inApp": true
-      }
-    ],
-    "lastDate": null
-  },
   "e5286432f0fc": {
     "checkedAt": "2026-12-02T13:41:49.417Z",
     "seats": null,
@@ -397,13 +355,13 @@
     "lastDate": null
   },
   "8e64f83565c3": {
-    "checkedAt": "2026-11-26T18:03:54.416Z",
+    "checkedAt": "2026-12-04T10:15:52.372Z",
     "seats": null,
     "notices": [],
     "lastDate": null
   },
   "e42f7db1caf1": {
-    "checkedAt": "2026-11-27T02:37:37.108Z",
+    "checkedAt": "2026-12-04T10:15:52.372Z",
     "seats": null,
     "notices": [],
     "lastDate": null
@@ -563,6 +521,12 @@
         "inApp": true
       }
     ],
+    "lastDate": null
+  },
+  "c3a5fe61430a": {
+    "checkedAt": "2026-12-04T10:15:52.371Z",
+    "seats": null,
+    "notices": [],
     "lastDate": null
   }
 }

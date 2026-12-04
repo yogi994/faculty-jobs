@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T17:56:46.332Z",
+  "updatedAt": "2026-12-04T10:15:53.940Z",
   "sourceStatus": {
     "delhiUniversity": {
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "error": "https://rec.uod.ac.in/: HTTP 403; curl: curl: (22) The requested URL returned error: 403"
     },
     "watchlist": {
       "ok": true,
-      "count": 3
+      "count": 0
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 51
+      "count": 53
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,14 +19,106 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 23
+      "count": 22
     },
     "googleNews": {
       "ok": true,
-      "count": 494
+      "count": 366
     }
   },
   "jobs": [
+    {
+      "source": "Google News",
+      "title": "UPESSC directed to clarify reservation migration process in assistant professor recruitment drive",
+      "org": "India Today",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPR281ejFQS2tTdTh2Nnd0MWh4akVwUWVIOHZ3RGUydkhLTlRxRV9VQjVTVVJpeGh1a25UTktFNUdQT2xodFlmUlZ1RTc2NU1Sc1M5elNZRUhNTG9VZzd2N001eWlmMmQ1VE5FV0NkZGI3RFN0U0hESm5MaXF6ZWhlSG11cXFqMnVLTXB0NlV0VFZqTDFlN3dzSUpoMTBhWVVXR3hyWDlhTFg5TDVDUDN4cTQ5cG9uRVgtYXB0T1RKQVJYRnNVNE0wdVVhVzl3VktzQS11dnpPTnNlZWxfTjNMSEYxNDA?oc=5",
+      "region": "UP-NCR",
+      "postedAt": "2026-12-04",
+      "lastDate": null,
+      "query": "UPESSC assistant professor",
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 64,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": null,
+          "text": "UP-NCR, outside core NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "c3a5fe61430a",
+      "firstSeen": "2026-12-04",
+      "openings": null,
+      "institution": {
+        "name": "UP Education Service Selection Commission",
+        "website": "https://upessc.up.gov.in",
+        "type": "Government",
+        "note": "Recruits for government and aided colleges in UP; working conditions depend on the college you are posted to.",
+        "reviews": null
+      },
+      "seats": null,
+      "notices": []
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor",
+      "org": "SGT UNIVERSITY",
+      "url": "https://www.linkedin.com/jobs/view/4498112659",
+      "region": "Haryana",
+      "location": "Gurugram, Haryana, India",
+      "postedAt": "2026-12-03",
+      "lastDate": null,
+      "summary": "Gurugram, Haryana, India",
+      "details": "",
+      "applyUrl": null,
+      "applyEmail": null,
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 67,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Gurugram: your first choice"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "1f8494addfda",
+      "firstSeen": "2026-12-03",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": []
+    },
     {
       "source": "FacultyTick",
       "title": "Mohanlal Sukhadia UNniversity Udaipur A walk in interview to engage visiting faculty for temporary Job Vacancy 2026",
@@ -78,51 +170,6 @@
           "inApp": true
         }
       ]
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Assistant Professor",
-      "org": "SGT UNIVERSITY",
-      "url": "https://www.linkedin.com/jobs/view/4498112659",
-      "region": "Haryana",
-      "location": "Gurugram, Haryana, India",
-      "postedAt": "2026-12-03",
-      "lastDate": null,
-      "summary": "Gurugram, Haryana, India",
-      "details": "",
-      "applyUrl": null,
-      "applyEmail": null,
-      "subjectMatch": false,
-      "preferred": false,
-      "matchScore": 67,
-      "matchReasons": [
-        {
-          "ok": null,
-          "text": "Subject not stated: check the ad"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": true,
-          "text": "Gurugram: your first choice"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        },
-        {
-          "ok": null,
-          "text": "Scored from the title only"
-        }
-      ],
-      "id": "1f8494addfda",
-      "firstSeen": "2026-12-03",
-      "openings": null,
-      "institution": null,
-      "seats": null,
-      "notices": []
     },
     {
       "source": "FacultyPlus",
@@ -1243,7 +1290,7 @@
       "region": "UP-NCR",
       "postedAt": "2026-11-16",
       "lastDate": null,
-      "query": "\"assistant professor\" recruitment Haryana",
+      "query": "UPESSC assistant professor",
       "subjectMatch": false,
       "preferred": true,
       "matchScore": 64,
@@ -1335,60 +1382,6 @@
         {
           "url": "https://snu.edu.in/site/assets/files/4259/parents_handbook_a5_040724.pdf?v=2",
           "inApp": false
-        }
-      ]
-    },
-    {
-      "source": "FreeJobAlert",
-      "title": "IIIDEM: Assistant Professor and Professor cum Dean – 6 Posts",
-      "org": "IIIDEM",
-      "url": "https://www.freejobalert.com/articles/iiidem-recruitment-2026-apply-online-for-6-assistant-professor-and-professor-cum-dean-posts-3084212",
-      "region": "Delhi",
-      "sourceState": "delhi",
-      "postedAt": "2026-11-24",
-      "lastDate": "2026-11-30",
-      "qualification": "Other",
-      "advtNo": "–",
-      "subjectMatch": true,
-      "preferred": false,
-      "matchScore": 79,
-      "matchReasons": [
-        {
-          "ok": true,
-          "text": "Seats in your subject: Management 3"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": true,
-          "text": "Delhi NCR"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        }
-      ],
-      "id": "2dfdb5706e37",
-      "firstSeen": "2026-11-24",
-      "openings": 6,
-      "institution": null,
-      "seats": {
-        "subjects": [
-          {
-            "subject": "Management",
-            "posts": 3,
-            "categories": null
-          }
-        ],
-        "totals": null,
-        "ocr": false
-      },
-      "notices": [
-        {
-          "url": "https://iiidem.eci.gov.in/uploads/vacancy/vpdf/1791962213091.pdf",
-          "inApp": true
         }
       ]
     },
@@ -1757,70 +1750,6 @@
       "institution": null,
       "seats": null,
       "notices": []
-    },
-    {
-      "source": "FreeJobAlert",
-      "title": "AUD: Guest Faculty – 12 Posts",
-      "org": "AUD",
-      "url": "https://www.freejobalert.com/articles/aud-guest-faculty-recruitment-2026-3082342",
-      "region": "Delhi",
-      "sourceState": "delhi",
-      "postedAt": "2026-11-18",
-      "lastDate": "2026-11-30",
-      "qualification": "M.Phil/Ph.D, Post Graduate",
-      "advtNo": "AUD/Acad./2026/SVS",
-      "subjectMatch": false,
-      "preferred": true,
-      "matchScore": 55,
-      "matchReasons": [
-        {
-          "ok": null,
-          "text": "Subject not stated: check the ad"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": true,
-          "text": "Delhi NCR"
-        },
-        {
-          "ok": true,
-          "text": "Well-regarded institution"
-        },
-        {
-          "ok": false,
-          "text": "Guest post: a step down from your permanent job"
-        }
-      ],
-      "id": "8ea675293362",
-      "firstSeen": "2026-11-18",
-      "openings": 12,
-      "institution": {
-        "name": "Ambedkar University Delhi",
-        "website": "https://aud.ac.in",
-        "type": "Government",
-        "note": null,
-        "reviews": null
-      },
-      "seats": {
-        "subjects": [],
-        "totals": {
-          "UR": 3,
-          "ST": 2,
-          "SC": 2,
-          "EWS": 2,
-          "OBC": 3
-        },
-        "ocr": false
-      },
-      "notices": [
-        {
-          "url": "https://aud.delhi.gov.in/sites/default/files/2026-11/advt._for_walk-in-interview_guest_faculty_svs_2026.pdf",
-          "inApp": true
-        }
-      ]
     },
     {
       "source": "LinkedIn",

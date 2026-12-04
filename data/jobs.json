@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:15:53.940Z",
+  "updatedAt": "2026-12-04T20:24:36.992Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -7,7 +7,7 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "freeJobAlert": {
       "ok": true,
@@ -19,14 +19,62 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 22
+      "count": 20
     },
     "googleNews": {
       "ok": true,
-      "count": 366
+      "count": 343
     }
   },
   "jobs": [
+    {
+      "source": "FreeJobAlert",
+      "title": "SKNAU: Guest Faculty – 1 Posts",
+      "org": "SKNAU",
+      "url": "https://www.freejobalert.com/articles/sknau-guest-faculty-recruitment-2026-3087744",
+      "region": "Rajasthan",
+      "sourceState": "rajasthan",
+      "postedAt": "2026-12-04",
+      "lastDate": "2026-12-10",
+      "qualification": "M.Phil/Ph.D, Post Graduate",
+      "advtNo": "F./Estt./COA/KTP/2026/870",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 31,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": false,
+          "text": "Guest post: a step down from your permanent job"
+        }
+      ],
+      "id": "2bc0f46a85d9",
+      "firstSeen": "2026-12-04",
+      "openings": 1,
+      "institution": null,
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://www.sknau.ac.in/uploads/tenders/8/1796381050_doc.pdf",
+          "inApp": true
+        }
+      ]
+    },
     {
       "source": "Google News",
       "title": "UPESSC directed to clarify reservation migration process in assistant professor recruitment drive",
@@ -75,6 +123,62 @@
       "notices": []
     },
     {
+      "source": "Official site",
+      "title": "Assistant Professor",
+      "org": "Shiv Nadar University",
+      "url": "https://snu.edu.in/careers/faculty/assistant-professor-12",
+      "region": "UP-NCR",
+      "postedAt": null,
+      "lastDate": null,
+      "official": true,
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 62,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": null,
+          "text": "UP-NCR, outside core NCR"
+        },
+        {
+          "ok": true,
+          "text": "Well-regarded institution"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "542ffa1016b2",
+      "firstSeen": "2026-12-04",
+      "openings": null,
+      "institution": {
+        "name": "Shiv Nadar University",
+        "website": "https://snu.edu.in",
+        "type": "Private",
+        "note": null,
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://snu.edu.in/site/assets/files/24802/student_handbook_2026_final_1.pdf",
+          "inApp": true
+        },
+        {
+          "url": "https://snu.edu.in/site/assets/files/4259/parents_handbook_a5_040724.pdf?v=2",
+          "inApp": false
+        }
+      ]
+    },
+    {
       "source": "LinkedIn",
       "title": "Assistant Professor",
       "org": "SGT UNIVERSITY",
@@ -84,16 +188,16 @@
       "postedAt": "2026-12-03",
       "lastDate": null,
       "summary": "Gurugram, Haryana, India",
-      "details": "",
+      "details": "Job Description – Assistant Professor / Associate Professor Department: Centre for Academic Excellence and Professional Studies (CEAPS) Location: SGT University, Gurugram Experience: 7–8 years or above Qualification: PhD Mandatory Job Purpose The position will be responsible for facilitating academic quality initiatives across non-medical faculties, with a strong emphasis on pedagogy, faculty development, academic reviews, mentoring and continuous improvement in teaching-learning practices. The incumbent will work closely with Deans, HODs, faculty members and academic leadership to strengthen academic standards, enhance teaching effectiveness and promote a culture of academic excellence across the University. Key Roles & Responsibilities Facilitate academic quality initiatives, classroom pedagogy assessments and continuous improvement practices across non-medical faculties. Plan, design and conduct Faculty Development Programmes (FDPs), workshops and training sessions for faculty members. Identify faculty training needs and develop training modules on teaching methodologies, pedagogy, mentoring, research and academic practices. Mentor faculty members and facilitate the adoption of innovative teaching-learning methodologies to improve classroom engagement and student learning outcomes. Possess a sound understanding of credit-based systems, curriculum design, development, structuring and implementation. Facilitate training on Outcome-Based Education (OBE), Bloom's Taxonomy, CO-PO mapping, assessment methodologies and curriculum delivery. Oversee student feedback mechanisms, analyse feedback and prepare academic quality reports with actionable recommendations. Facilitate academic reviews and monitor the effectiveness of teaching-learning practices across faculties. Promote the implementation of academic policies, university guidelines and quality assurance practices. Facilitate academic collaborations, institutional branding initiatives and extension activities. Coordinate with Deans, HODs and academic leadership to monitor faculty development and academic quality initiatives. Educational Qualifications Bachelor's and Master's degrees along with a PhD in a relevant non-medical discipline. Academic background in Basic Sciences, Engineering or Management, Psychology, Behavioral Sciences, HR & OB. Candidates eligible for appointment at the Assistant Professor, Associate Professor, as per applicable UGC and regulatory norms. Desired Experience & Competencies 7–8 ",
       "applyUrl": null,
       "applyEmail": null,
       "subjectMatch": false,
       "preferred": false,
-      "matchScore": 67,
+      "matchScore": 51,
       "matchReasons": [
         {
-          "ok": null,
-          "text": "Subject not stated: check the ad"
+          "ok": false,
+          "text": "Ad is for another subject (design)"
         },
         {
           "ok": true,
@@ -106,10 +210,6 @@
         {
           "ok": null,
           "text": "Private institution: check the pay beats your current salary"
-        },
-        {
-          "ok": null,
-          "text": "Scored from the title only"
         }
       ],
       "id": "1f8494addfda",

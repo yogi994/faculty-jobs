@@ -367,19 +367,19 @@
     "lastDate": null
   },
   "0e3a6cbf365a": {
-    "checkedAt": "2026-11-27T13:26:35.806Z",
+    "checkedAt": "2026-12-04T20:24:19.942Z",
     "seats": null,
     "notices": [],
     "lastDate": null
   },
   "ba05c1fbbe5e": {
-    "checkedAt": "2026-11-27T13:26:36.355Z",
+    "checkedAt": "2026-12-04T20:24:21.616Z",
     "seats": null,
     "notices": [],
     "lastDate": null
   },
   "85303753ba0e": {
-    "checkedAt": "2026-11-27T13:26:36.356Z",
+    "checkedAt": "2026-12-04T20:24:21.616Z",
     "seats": null,
     "notices": [
       {
@@ -390,7 +390,7 @@
     "lastDate": null
   },
   "9e8abbfcf16d": {
-    "checkedAt": "2026-11-27T13:26:48.616Z",
+    "checkedAt": "2026-12-04T20:24:33.869Z",
     "seats": null,
     "notices": [
       {
@@ -527,6 +527,32 @@
     "checkedAt": "2026-12-04T10:15:52.371Z",
     "seats": null,
     "notices": [],
+    "lastDate": null
+  },
+  "2bc0f46a85d9": {
+    "checkedAt": "2026-12-04T20:24:13.080Z",
+    "seats": null,
+    "notices": [
+      {
+        "url": "https://www.sknau.ac.in/uploads/tenders/8/1796381050_doc.pdf",
+        "inApp": true
+      }
+    ],
+    "lastDate": null
+  },
+  "542ffa1016b2": {
+    "checkedAt": "2026-12-04T20:24:17.574Z",
+    "seats": null,
+    "notices": [
+      {
+        "url": "https://snu.edu.in/site/assets/files/24802/student_handbook_2026_final_1.pdf",
+        "inApp": true
+      },
+      {
+        "url": "https://snu.edu.in/site/assets/files/4259/parents_handbook_a5_040724.pdf?v=2",
+        "inApp": false
+      }
+    ],
     "lastDate": null
   }
 }

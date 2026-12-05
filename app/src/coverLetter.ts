@@ -160,6 +160,14 @@ export async function generateCoverLetter(opts: {
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 // Renders the approved letter as an A4 PDF named after the institution.
+// The letter as an email body: from the salutation on. The date, address
+// block and subject line belong to a printed letter; in an email the subject
+// line already says it.
+export function letterAsEmail(letter: string): string {
+  const i = letter.search(/^(Respected|Dear)\b.*$/m);
+  return (i > 0 ? letter.slice(i) : letter).trim();
+}
+
 export async function letterPdf(letter: string, job: Job): Promise<{ uri: string; name: string }> {
   const paras = letter
     .split(/\n\s*\n/)

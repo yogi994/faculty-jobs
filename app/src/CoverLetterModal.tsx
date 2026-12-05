@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
-import { ActivityIndicator, KeyboardAvoidingView, Linking, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { ActivityIndicator, Switch, KeyboardAvoidingView, Linking, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Job } from './config';
-import { CoverLetter, CoverLetterError, generateCoverLetter, letterPdf, loadLetters, saveLetter } from './coverLetter';
+import { CoverLetter, CoverLetterError, generateCoverLetter, letterAsEmail, letterPdf, loadLetters, saveLetter } from './coverLetter';
 import { composeEmail, EmailResult, isWeb } from './platform';
 import { contactFor, loadApiKey, Resume, resumeFile } from './resumes';
 import { ruleCoverLetter } from './ruleLetter';
@@ -29,6 +29,8 @@ export function CoverLetterModal({
   const [to, setTo] = useState('');
   const [subject, setSubject] = useState('');
   const [emailBody, setEmailBody] = useState('');
+  // The letter goes in the email itself; a PDF copy only if the ad asks for one.
+  const [attachPdf, setAttachPdf] = useState(false);
   const [letter, setLetter] = useState('');
   const [usedNotice, setUsedNotice] = useState<boolean | null>(null);
   const [hasKey, setHasKey] = useState(true);
@@ -110,7 +112,7 @@ export function CoverLetterModal({
     }
   };
 
-  // Approve: make the letter PDF and open a pre-filled email with both attachments.
+  // Approve: open a pre-filled email with the letter as its text and the resume attached.
   const approve = async () => {
     if (!resume) return;
     setError(null);
@@ -118,12 +120,12 @@ export function CoverLetterModal({
       await saveLetter(draft());
       setProgress('Preparing the email…');
       setStage('working');
-      const pdf = await letterPdf(letter, job);
+      const cv = { uri: await resumeFile(resume), name: resume.fileName };
       const result = await composeEmail({
         to: to.trim() ? to.split(/[,;\s]+/).filter(Boolean) : [],
         subject,
-        body: emailBody,
-        attachments: [pdf, { uri: await resumeFile(resume), name: resume.fileName }],
+        body: letterAsEmail(letter),
+        attachments: attachPdf ? [await letterPdf(letter, job), cv] : [cv],
       });
       setSent(result);
       setStage('sent');
@@ -229,11 +231,14 @@ export function CoverLetterModal({
                 )}
                 <Text style={s.label}>Subject</Text>
                 <TextInput style={s.input} value={subject} onChangeText={setSubject} />
-                <Text style={s.label}>Email message</Text>
-                <TextInput style={[s.input, { minHeight: 90 }]} value={emailBody} onChangeText={setEmailBody} multiline textAlignVertical="top" />
-                <Text style={s.label}>Cover letter (attached as PDF)</Text>
+                <Text style={s.label}>Cover letter (the email message)</Text>
                 <TextInput style={[s.input, s.letter]} value={letter} onChangeText={setLetter} multiline textAlignVertical="top" />
-                <Text style={s.small}>Attachments: cover letter PDF + {resume?.fileName ?? 'resume'}</Text>
+                <Text style={s.small}>The email starts at the salutation; the date and address lines are used only in the PDF copy.</Text>
+                <View style={[s.row, { alignItems: 'center', marginTop: 10 }]}>
+                  <Switch value={attachPdf} onValueChange={setAttachPdf} />
+                  <Text style={[s.small, { flex: 1, marginTop: 0 }]}>Also attach the letter as a PDF (only if the ad asks for a cover letter document)</Text>
+                </View>
+                <Text style={s.small}>Attachment{attachPdf ? 's' : ''}: {attachPdf ? 'cover letter PDF + ' : ''}{resume?.fileName ?? 'resume'}</Text>
                 <View style={s.row}>
                   <Pressable onPress={hasKey ? generate : writeFromRules} style={s.secondary} accessibilityRole="button">
                     <Text style={s.secondaryText}>{hasKey ? '✨ Claude' : '↻ Reset'}</Text>
@@ -249,9 +254,9 @@ export function CoverLetterModal({
               <View style={s.done}>
                 {sent?.mode === 'gmail' ? (
                   <>
-                    <Text style={s.doneTitle}>Both PDFs downloaded</Text>
+                    <Text style={s.doneTitle}>{attachPdf ? 'Both PDFs downloaded' : 'Resume downloaded'}</Text>
                     <Text style={s.muted}>
-                      Open Gmail below: the address, subject and message are filled in. Drag the two downloaded PDFs ({'Cover_Letter_…pdf'} and {resume?.fileName}) into
+                      Open Gmail below: the address, subject and cover letter are filled in. Drag the downloaded {attachPdf ? `PDFs (Cover_Letter_….pdf and ${resume?.fileName})` : `resume (${resume?.fileName})`} into
                       the message, then send it or close it to keep it as a draft.
                     </Text>
                     {!!sent.gmailUrl && (
@@ -262,12 +267,12 @@ export function CoverLetterModal({
                   </>
                 ) : sent?.mode === 'shared' ? (
                   <>
-                    <Text style={s.doneTitle}>Both PDFs shared</Text>
+                    <Text style={s.doneTitle}>{attachPdf ? 'Both PDFs shared' : 'Resume shared'}</Text>
                     <Text style={s.muted}>In Gmail, add the address ({to.trim() || 'from the notice'}) and subject, then send or keep it as a draft.</Text>
                   </>
                 ) : (
                   <>
-                    <Text style={s.doneTitle}>Email opened with both attachments</Text>
+                    <Text style={s.doneTitle}>Email opened with your cover letter</Text>
                     <Text style={s.muted}>Send it from your email app, or save it there as a draft.</Text>
                   </>
                 )}

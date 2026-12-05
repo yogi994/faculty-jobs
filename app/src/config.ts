@@ -17,6 +17,9 @@ export type Job = {
   firstSeen: string;
   qualification?: string;
   summary?: string;
+  // Full ad text (official notice, LinkedIn description or listing page), for the cover-letter rules.
+  adText?: string | null;
+  details?: string;
   advtNo?: string;
   subjectMatch: boolean;
   preferred: boolean;

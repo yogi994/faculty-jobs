@@ -4,7 +4,8 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Job } from './config';
 import { CoverLetter, CoverLetterError, generateCoverLetter, letterPdf, loadLetters, saveLetter } from './coverLetter';
 import { composeEmail, EmailResult, isWeb } from './platform';
-import { loadApiKey, Resume } from './resumes';
+import { loadApiKey, loadContact, Resume } from './resumes';
+import { ruleCoverLetter } from './ruleLetter';
 
 const C = { bg: '#F6F7F9', text: '#1B1F24', muted: '#667085', line: '#E4E7EC', accent: '#1F4E79', accentSoft: '#E3ECF5', green: '#1E7B4F', greenSoft: '#E2F3EA', red: '#B42318', amberSoft: '#FFF4D6' };
 
@@ -32,6 +33,8 @@ export function CoverLetterModal({
   const [usedNotice, setUsedNotice] = useState<boolean | null>(null);
   const [hasKey, setHasKey] = useState(true);
   const [sent, setSent] = useState<EmailResult | null>(null);
+  // What the ad asks for, from the rules: shown above the letter.
+  const [check, setCheck] = useState<{ answered: string[]; gaps: string[]; warnings: string[] } | null>(null);
 
   // Open with the last draft for this job, if there is one.
   useEffect(() => {
@@ -41,6 +44,7 @@ export function CoverLetterModal({
       setError(null);
       setNotes('');
       setUsedNotice(null);
+      setCheck(null);
       const d = all[job.id];
       const fallback = resumes.find((r) => r.id === defaultResumeId)?.id ?? resumes[0]?.id ?? null;
       if (d) {
@@ -67,6 +71,19 @@ export function CoverLetterModal({
   const draft = (): CoverLetter => ({
     jobId: job.id, resumeId: resumeId ?? '', to: to.trim(), subject, emailBody, letter, createdAt: new Date().toISOString(),
   });
+
+  // Instant letter from the rules and her CV; no key, no cost.
+  const writeFromRules = async () => {
+    setError(null);
+    const r = ruleCoverLetter(job, await loadContact());
+    setSubject(r.subject);
+    setEmailBody(r.emailBody);
+    setLetter(r.letter);
+    setUsedNotice(null);
+    setCheck({ answered: r.answered, gaps: r.gaps, warnings: r.warnings });
+    await saveLetter({ ...draft(), subject: r.subject, emailBody: r.emailBody, letter: r.letter });
+    setStage('review');
+  };
 
   const generate = async () => {
     if (!resume) return;
@@ -130,10 +147,9 @@ export function CoverLetterModal({
             <Text style={s.jobTitle}>{job.title}</Text>
             {!!job.org && job.org !== job.title && <Text style={s.muted}>{job.org}</Text>}
 
-            {(noResumes || !hasKey) && (
+            {noResumes && (
               <View style={s.notice}>
-                {noResumes && <Text style={s.noticeText}>Add a resume first.</Text>}
-                {!hasKey && <Text style={s.noticeText}>Save your Claude API key first.</Text>}
+                <Text style={s.noticeText}>Add a resume first: it is attached to the email.</Text>
                 <Pressable onPress={onGoToResumes} hitSlop={6}>
                   <Text style={s.link}>Go to the Resumes tab ›</Text>
                 </Pressable>
@@ -158,28 +174,48 @@ export function CoverLetterModal({
                     </Pressable>
                   ))}
                 </View>
-                <Text style={s.label}>Anything to stress? (optional)</Text>
-                <TextInput
+                {hasKey && <Text style={s.label}>Anything to stress? (for Claude, optional)</Text>}
+                {hasKey && <TextInput
                   style={[s.input, { minHeight: 60 }]}
                   value={notes}
                   onChangeText={setNotes}
                   multiline
                   placeholder="e.g. mention the SmartPLS workshop; I can teach Business Analytics"
                   placeholderTextColor={C.muted}
-                />
+                />}
               </>
             )}
 
             {stage === 'setup' && !noResumes && (
-              <Pressable onPress={generate} disabled={!resume || !hasKey} style={[s.primary, (!resume || !hasKey) && { opacity: 0.5 }]} accessibilityRole="button">
-                <Text style={s.primaryText}>Write cover letter</Text>
-              </Pressable>
+              <>
+                <Pressable onPress={writeFromRules} disabled={!resume} style={[s.primary, !resume && { opacity: 0.5 }]} accessibilityRole="button">
+                  <Text style={s.primaryText}>Write cover letter</Text>
+                </Pressable>
+                <Text style={s.small}>Written instantly from her CV, matched to what this ad asks for. Free, works offline.</Text>
+                {hasKey ? (
+                  <Pressable onPress={generate} disabled={!resume} style={[s.secondary, { marginTop: 12 }]} accessibilityRole="button">
+                    <Text style={s.secondaryText}>✨ Write with Claude instead</Text>
+                  </Pressable>
+                ) : (
+                  <Pressable onPress={onGoToResumes} hitSlop={6}>
+                    <Text style={s.link}>Want Claude to write it? Add an API key on the Resumes tab ›</Text>
+                  </Pressable>
+                )}
+              </>
             )}
 
             {error && <Text style={s.error}>{error}</Text>}
 
             {stage === 'review' && (
               <>
+                {check && (
+                  <View style={s.check}>
+                    <Text style={s.checkHead}>What this ad asks for</Text>
+                    {check.answered.length > 0 && <Text style={s.checkLine}><Text style={{ color: C.green, fontWeight: '700' }}>✓ Answered: </Text>{check.answered.join(', ')}</Text>}
+                    {check.gaps.length > 0 && <Text style={s.checkLine}><Text style={{ color: C.red, fontWeight: '700' }}>✗ Not on her CV (not claimed): </Text>{check.gaps.join(', ')}</Text>}
+                    {check.warnings.map((w, i) => <Text key={i} style={s.checkLine}>⚠ {w}</Text>)}
+                  </View>
+                )}
                 {usedNotice === false && (
                   <Text style={s.warn}>The official notice could not be downloaded, so the letter is based on the ad details only. Check it against the notice.</Text>
                 )}
@@ -197,8 +233,8 @@ export function CoverLetterModal({
                 <TextInput style={[s.input, s.letter]} value={letter} onChangeText={setLetter} multiline textAlignVertical="top" />
                 <Text style={s.small}>Attachments: cover letter PDF + {resume?.fileName ?? 'resume'}</Text>
                 <View style={s.row}>
-                  <Pressable onPress={generate} style={s.secondary} accessibilityRole="button">
-                    <Text style={s.secondaryText}>↻ Rewrite</Text>
+                  <Pressable onPress={hasKey ? generate : writeFromRules} style={s.secondary} accessibilityRole="button">
+                    <Text style={s.secondaryText}>{hasKey ? '✨ Claude' : '↻ Reset'}</Text>
                   </Pressable>
                   <Pressable onPress={approve} disabled={!resume || !letter.trim()} style={[s.primary, { flex: 1, marginTop: 0 }, (!resume || !letter.trim()) && { opacity: 0.5 }]} accessibilityRole="button">
                     <Text style={s.primaryText}>Approve → draft email</Text>
@@ -280,6 +316,9 @@ const s = StyleSheet.create({
   notice: { backgroundColor: C.accentSoft, padding: 10, borderRadius: 8, marginTop: 12 },
   noticeText: { color: C.text, fontSize: 13 },
   working: { alignItems: 'center', gap: 8, paddingVertical: 40 },
+  check: { backgroundColor: '#fff', borderWidth: 1, borderColor: C.line, borderRadius: 8, padding: 10, marginTop: 12, gap: 4 },
+  checkHead: { fontSize: 12, fontWeight: '700', color: C.muted, textTransform: 'uppercase' },
+  checkLine: { fontSize: 13, color: C.text, lineHeight: 18 },
   done: { backgroundColor: C.greenSoft, padding: 14, borderRadius: 10, marginTop: 16 },
   doneTitle: { fontSize: 15, fontWeight: '700', color: C.green },
 });

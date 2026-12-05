@@ -12,7 +12,7 @@ export type Resume = {
   addedAt: string;
 };
 
-const KEYS = { resumes: 'resumes', defaultResume: 'default-resume', apiKey: 'anthropic-api-key' };
+const KEYS = { resumes: 'resumes', defaultResume: 'default-resume', apiKey: 'anthropic-api-key', contact: 'letter-contact' };
 
 export async function loadResumes(): Promise<Resume[]> {
   try {
@@ -74,3 +74,14 @@ export async function saveApiKey(key: string) {
   if (key.trim()) await setSecret(KEYS.apiKey, key.trim());
   else await deleteSecret(KEYS.apiKey);
 }
+
+// Phone and email for the letter's signature, kept on the device only.
+export type Contact = { phone?: string; email?: string };
+export async function loadContact(): Promise<Contact> {
+  try {
+    return JSON.parse((await AsyncStorage.getItem(KEYS.contact)) ?? '{}');
+  } catch {
+    return {};
+  }
+}
+export const saveContact = (c: Contact) => AsyncStorage.setItem(KEYS.contact, JSON.stringify(c));

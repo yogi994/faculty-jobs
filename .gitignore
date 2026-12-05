@@ -1,2 +1,6 @@
 node_modules/
 .DS_Store
+
+# Job-ad corpus: rebuild with tools/jd_corpus/build.py (third-party text, not republished)
+data/jd-corpus/*.jsonl
+data/jd-corpus/.facultyplus-links.json

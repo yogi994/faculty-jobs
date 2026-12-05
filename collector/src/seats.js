@@ -257,9 +257,12 @@ async function seatsFor(job, dir) {
   const results = [];
   const isPdf = /\.pdf(\?|$)/i.test(job.url);
   const pdfs = [];
+  // Ad text kept for the app's cover-letter rules: the official notice first, then the listing page.
+  const texts = { notice: '', page: '' };
   if (isPdf) pdfs.push(job.url);
   else if (!/news\.google\.com|linkedin\.com/.test(job.url)) {
     const html = await fetchText(job.url);
+    texts.page = pageText(html);
     results.push({ ...fromTables(htmlRows(html)), source: 'page', ocr: false });
     pdfs.push(...pdfLinks(html, job.url));
   }
@@ -270,6 +273,7 @@ async function seatsFor(job, dir) {
     try {
       const { text, ocr } = await pdfText(url, dir);
       results.push({ ...fromLayoutText(text), source: url, ocr });
+      texts.notice ||= text;
       notices.push({ url, inApp: true });
       deadlines.push(...lastDates(text));
     } catch (err) {
@@ -281,7 +285,18 @@ async function seatsFor(job, dir) {
   // Prefer the official notice over the listing page.
   results.sort((a, b) => (a.source === 'page') - (b.source === 'page'));
     const lastDate = deadlines.sort().at(-1) ?? null;
-  return { seats: merge(results), notices, lastDate };
+  return { seats: merge(results), notices, lastDate, adText: clip(texts.notice || job.details || texts.page) };
+}
+
+const AD_TEXT_MAX = 6000;
+const clip = (t) => (t ? t.replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim().slice(0, AD_TEXT_MAX) : null);
+
+// Main text of a listing page, without menus, scripts and footers.
+function pageText(html) {
+  const $ = cheerio.load(html);
+  $('script, style, nav, header, footer, noscript, form').remove();
+  const main = $('article, main, .entry-content, .td-post-content, .post-content').first();
+  return (main.length ? main : $('body')).text();
 }
 
 // "on or before 13.07.2026", "Last date: 16-12-2026", "latest by 17/07/2026"
@@ -315,7 +330,8 @@ export async function addSeats(jobs) {
   try {
     for (const job of jobs) {
       const c = cache[job.id];
-      if (c && Date.now() - new Date(c.checkedAt).getTime() < RECHECK_DAYS * 86400000) continue;
+      // Entries from before ad text was kept are re-read once.
+      if (c && 'adText' in c && Date.now() - new Date(c.checkedAt).getTime() < RECHECK_DAYS * 86400000) continue;
       try {
         cache[job.id] = { checkedAt: new Date().toISOString(), ...(await seatsFor(job, dir)) };
         checked++;
@@ -336,6 +352,7 @@ export async function addSeats(jobs) {
     seats: cache[j.id]?.seats ?? null,
     notices: cache[j.id]?.notices ?? [],
     lastDate: j.lastDate ?? cache[j.id]?.lastDate ?? null,
+    adText: cache[j.id]?.adText ?? (j.details ? clip(j.details) : null),
   }));
 }
 

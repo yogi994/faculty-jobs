@@ -1,0 +1,158 @@
+import { File } from 'expo-file-system';
+import { useEffect, useState } from 'react';
+import { Linking, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { addResume, loadApiKey, removeResume, renameResume, Resume, saveApiKey } from './resumes';
+
+const C = { text: '#1B1F24', muted: '#667085', line: '#E4E7EC', accent: '#1F4E79', accentSoft: '#E3ECF5', green: '#1E7B4F', red: '#B42318', card: '#FFFFFF' };
+
+const kb = (n: number) => (n > 1024 * 1024 ? `${(n / 1024 / 1024).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
+
+export function ResumesScreen({
+  resumes, defaultId, onChange, onDefault,
+}: { resumes: Resume[]; defaultId: string | null; onChange: (r: Resume[]) => void; onDefault: (id: string) => void }) {
+  const [error, setError] = useState<string | null>(null);
+  const [editing, setEditing] = useState<string | null>(null);
+  const [label, setLabel] = useState('');
+  const [confirmDelete, setConfirmDelete] = useState<string | null>(null);
+  const [key, setKey] = useState('');
+  const [hasKey, setHasKey] = useState(false);
+  const [keySaved, setKeySaved] = useState(false);
+
+  useEffect(() => {
+    loadApiKey().then((k) => setHasKey(!!k)).catch(() => {});
+  }, []);
+
+  const add = async () => {
+    setError(null);
+    try {
+      const next = await addResume(resumes);
+      if (next) {
+        onChange(next);
+        if (resumes.length === 0) onDefault(next[0].id);
+      }
+    } catch (e) {
+      setError(`Could not add the file: ${e instanceof Error ? e.message : String(e)}`);
+    }
+  };
+
+  return (
+    <ScrollView contentContainerStyle={s.wrap} keyboardShouldPersistTaps="handled">
+      <Text style={s.h2}>Resumes</Text>
+      <Text style={s.help}>Add each version of the CV as a PDF. The ★ one is picked first when you write a cover letter.</Text>
+      {resumes.length === 0 && <Text style={s.empty}>No resumes yet.</Text>}
+      {resumes.map((r) => (
+        <View key={r.id} style={s.card}>
+          {editing === r.id ? (
+            <View style={s.row}>
+              <TextInput style={[s.input, { flex: 1 }]} value={label} onChangeText={setLabel} autoFocus placeholder="Name, e.g. Academic CV - Finance" />
+              <Pressable
+                onPress={async () => { onChange(await renameResume(resumes, r.id, label)); setEditing(null); }}
+                hitSlop={8}
+              >
+                <Text style={s.link}>Save</Text>
+              </Pressable>
+            </View>
+          ) : (
+            <Pressable onPress={() => onDefault(r.id)} style={s.row} hitSlop={4} accessibilityRole="button" accessibilityLabel={`Use ${r.label} by default`}>
+              <Text style={[s.star, defaultId === r.id && { color: '#C98A00' }]}>{defaultId === r.id ? '★' : '☆'}</Text>
+              <View style={{ flex: 1 }}>
+                <Text style={s.label}>{r.label}</Text>
+                <Text style={s.meta}>{r.fileName} · {kb(r.size)}</Text>
+              </View>
+            </Pressable>
+          )}
+          {confirmDelete === r.id ? (
+            <View style={s.actions}>
+              <Text style={[s.meta, { flex: 1 }]}>Remove this resume?</Text>
+              <Pressable
+                onPress={async () => {
+                  const next = await removeResume(resumes, r.id);
+                  onChange(next);
+                  if (defaultId === r.id && next[0]) onDefault(next[0].id);
+                  setConfirmDelete(null);
+                }}
+                hitSlop={8}
+              >
+                <Text style={[s.link, { color: C.red }]}>Remove</Text>
+              </Pressable>
+              <Pressable onPress={() => setConfirmDelete(null)} hitSlop={8}>
+                <Text style={s.link}>Keep</Text>
+              </Pressable>
+            </View>
+          ) : (
+            <View style={s.actions}>
+              <Pressable onPress={() => new File(r.uri).preview({ title: r.label, mimeType: 'application/pdf' }).catch(() => setError('No app on this phone can open PDFs.'))} hitSlop={8}>
+                <Text style={s.link}>View</Text>
+              </Pressable>
+              <Pressable onPress={() => { setEditing(r.id); setLabel(r.label); }} hitSlop={8}>
+                <Text style={s.link}>Rename</Text>
+              </Pressable>
+              <Pressable onPress={() => setConfirmDelete(r.id)} hitSlop={8}>
+                <Text style={[s.link, { color: C.red }]}>Remove</Text>
+              </Pressable>
+            </View>
+          )}
+        </View>
+      ))}
+      {error && <Text style={s.error}>{error}</Text>}
+      <Pressable onPress={add} style={s.primary} accessibilityRole="button">
+        <Text style={s.primaryText}>+ Add resume (PDF)</Text>
+      </Pressable>
+
+      <Text style={[s.h2, { marginTop: 28 }]}>Claude API key</Text>
+      <Text style={s.help}>
+        Cover letters are written by Claude using your own Anthropic API key. It is stored only on this phone, in secure storage. Each letter
+        costs roughly ₹10-25 depending on the length of the notice.
+      </Text>
+      <Text style={[s.meta, { marginBottom: 6, color: hasKey ? C.green : C.red }]}>{hasKey ? '✓ A key is saved' : 'No key saved yet'}</Text>
+      <TextInput
+        style={s.input}
+        value={key}
+        onChangeText={(t) => { setKey(t); setKeySaved(false); }}
+        placeholder={hasKey ? 'Paste a new key to replace it' : 'sk-ant-…'}
+        placeholderTextColor={C.muted}
+        secureTextEntry
+        autoCapitalize="none"
+        autoCorrect={false}
+      />
+      <View style={[s.row, { marginTop: 8 }]}>
+        <Pressable
+          onPress={async () => { await saveApiKey(key); setHasKey(!!key.trim()); setKey(''); setKeySaved(true); }}
+          style={[s.secondary, !key.trim() && { opacity: 0.5 }]}
+          disabled={!key.trim()}
+        >
+          <Text style={s.secondaryText}>Save key</Text>
+        </Pressable>
+        {hasKey && (
+          <Pressable onPress={async () => { await saveApiKey(''); setHasKey(false); setKeySaved(false); }} hitSlop={8}>
+            <Text style={[s.link, { color: C.red }]}>Delete key</Text>
+          </Pressable>
+        )}
+        {keySaved && <Text style={[s.meta, { color: C.green }]}>Saved</Text>}
+      </View>
+      <Pressable onPress={() => Linking.openURL('https://console.anthropic.com/settings/keys')} hitSlop={6}>
+        <Text style={[s.link, { marginTop: 10 }]}>Get a key at console.anthropic.com ↗</Text>
+      </Pressable>
+    </ScrollView>
+  );
+}
+
+const s = StyleSheet.create({
+  wrap: { padding: 16, paddingBottom: 40 },
+  h2: { fontSize: 18, fontWeight: '700', color: C.text },
+  help: { fontSize: 13, color: C.muted, lineHeight: 18, marginTop: 4, marginBottom: 12 },
+  empty: { color: C.muted, marginVertical: 12 },
+  card: { backgroundColor: C.card, borderRadius: 12, borderWidth: 1, borderColor: C.line, padding: 12, marginBottom: 10 },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  star: { fontSize: 22, color: C.muted },
+  label: { fontSize: 15, fontWeight: '600', color: C.text },
+  meta: { fontSize: 12, color: C.muted, marginTop: 2 },
+  actions: { flexDirection: 'row', alignItems: 'center', gap: 18, marginTop: 10, paddingTop: 10, borderTopWidth: 1, borderTopColor: C.line },
+  link: { color: C.accent, fontWeight: '600', fontSize: 13 },
+  input: { backgroundColor: C.card, borderWidth: 1, borderColor: C.line, borderRadius: 8, paddingHorizontal: 10, paddingVertical: 8, fontSize: 14, color: C.text },
+  primary: { backgroundColor: C.accent, borderRadius: 10, paddingVertical: 12, alignItems: 'center', marginTop: 6 },
+  primaryText: { color: '#fff', fontWeight: '700', fontSize: 15 },
+  secondary: { borderWidth: 1, borderColor: C.accent, borderRadius: 8, paddingHorizontal: 14, paddingVertical: 8 },
+  secondaryText: { color: C.accent, fontWeight: '700' },
+  error: { color: C.red, marginVertical: 8 },
+});

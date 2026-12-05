@@ -2,7 +2,7 @@
   "expo": {
     "name": "Faculty Jobs",
     "slug": "faculty-jobs",
-    "version": "1.5.0",
+    "version": "1.6.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -19,7 +19,7 @@
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.yogeshpandey.facultyjobs",
-      "versionCode": 7
+      "versionCode": 8
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -39,7 +39,9 @@
             "extraProguardRules": "# WorkManager (used by expo-background-task) builds its Room database by reflection;\n# without these R8 strips the constructor and the app crashes at launch.\n-keep class androidx.work.** { *; }\n-keep class * extends androidx.room.RoomDatabase { <init>(); }\n-keep class androidx.room.** { *; }"
           }
         }
-      ]
+      ],
+      "expo-mail-composer",
+      "expo-secure-store"
     ]
   }
 }

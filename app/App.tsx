@@ -6,8 +6,11 @@ import { Institution, Job, REGIONS, Region, Seats } from './src/config';
 import { markSeen, setUpNotifications } from './src/notify';
 import { PdfViewer } from './src/PdfViewer';
 import { JobStatus, loadJobs, loadStatuses, markOpened, saveStatuses } from './src/storage';
+import { CoverLetterModal } from './src/CoverLetterModal';
+import { ResumesScreen } from './src/ResumesScreen';
+import { loadDefaultResumeId, loadResumes, Resume, saveDefaultResumeId } from './src/resumes';
 
-type Tab = 'all' | 'saved' | 'applied';
+type Tab = 'all' | 'saved' | 'applied' | 'resumes';
 
 const C = {
   bg: '#F6F7F9',
@@ -109,8 +112,8 @@ function InstitutionPanel({ inst }: { inst: Institution }) {
 }
 
 function JobCard({
-  job, status, isNew, onStatus, onPdf,
-}: { job: Job; status?: JobStatus; isNew: boolean; onStatus: (st: JobStatus | null) => void; onPdf: (url: string) => void }) {
+  job, status, isNew, onStatus, onPdf, onCoverLetter,
+}: { job: Job; status?: JobStatus; isNew: boolean; onStatus: (st: JobStatus | null) => void; onPdf: (url: string) => void; onCoverLetter: () => void }) {
   const pdfs = (job.notices?.length ? job.notices : /\.pdf(\?|$)/i.test(job.url) ? [{ url: job.url, inApp: true }] : []).slice(0, 2);
   const left = job.lastDate ? daysLeft(job.lastDate) : null;
   const [why, setWhy] = useState(false);
@@ -190,6 +193,9 @@ function JobCard({
             <Text style={s.applyText}>LinkedIn post ↗</Text>
           </Pressable>
         )}
+        <Pressable onPress={onCoverLetter} style={s.applyBtn} accessibilityRole="button">
+          <Text style={s.applyText}>Cover letter ✍</Text>
+        </Pressable>
         {!!job.applyEmail && (
           <Pressable
             onPress={() =>
@@ -252,6 +258,9 @@ function Main() {
   const [sort, setSort] = useState<'match' | 'newest'>('match');
   const [showFilters, setShowFilters] = useState(false);
   const [pdf, setPdf] = useState<{ url: string; title: string } | null>(null);
+  const [resumes, setResumes] = useState<Resume[]>([]);
+  const [defaultResumeId, setDefaultResumeId] = useState<string | null>(null);
+  const [letterJob, setLetterJob] = useState<Job | null>(null);
 
   const refresh = useCallback(async () => {
     setLoading(true);
@@ -268,6 +277,8 @@ function Main() {
   useEffect(() => {
     (async () => {
       setStatuses(await loadStatuses());
+      setResumes(await loadResumes());
+      setDefaultResumeId(await loadDefaultResumeId());
       setLastOpened(await markOpened());
       await refresh();
       setNotifOff(!(await setUpNotifications()));
@@ -323,15 +334,24 @@ function Main() {
       </View>
 
       <View style={s.tabs}>
-        {(['all', 'saved', 'applied'] as Tab[]).map((t) => (
+        {(['all', 'saved', 'applied', 'resumes'] as Tab[]).map((t) => (
           <Pressable key={t} onPress={() => setTab(t)} style={[s.tab, tab === t && s.tabActive]}>
             <Text style={[s.tabText, tab === t && s.tabTextActive]}>
-              {t === 'all' ? 'Openings' : t === 'saved' ? 'Saved' : 'Applied'}
+              {t === 'all' ? 'Openings' : t === 'saved' ? 'Saved' : t === 'applied' ? 'Applied' : 'Resumes'}
             </Text>
           </Pressable>
         ))}
       </View>
 
+      {tab === 'resumes' ? (
+        <ResumesScreen
+          resumes={resumes}
+          defaultId={defaultResumeId}
+          onChange={setResumes}
+          onDefault={(id) => { setDefaultResumeId(id); saveDefaultResumeId(id); }}
+        />
+      ) : (
+      <>
       <View style={s.filterBar}>
         <Pressable onPress={() => setShowFilters((v) => !v)} style={s.filterToggle} hitSlop={6} accessibilityRole="button" accessibilityState={{ expanded: showFilters }}>
           <Text style={s.filterToggleText}>
@@ -363,6 +383,14 @@ function Main() {
       )}
 
       <PdfViewer doc={pdf} onClose={() => setPdf(null)} />
+      <CoverLetterModal
+        job={letterJob}
+        resumes={resumes}
+        defaultResumeId={defaultResumeId}
+        onClose={() => setLetterJob(null)}
+        onGoToResumes={() => { setLetterJob(null); setTab('resumes'); }}
+        onMarkApplied={(id) => setStatus(id, 'applied')}
+      />
       <FlatList
         data={visible}
         keyExtractor={(j) => j.id}
@@ -375,6 +403,7 @@ function Main() {
             isNew={!!lastOpened && item.firstSeen > lastOpened}
             onStatus={(st) => setStatus(item.id, st)}
             onPdf={(url) => setPdf({ url, title: item.org || item.title })}
+            onCoverLetter={() => setLetterJob(item)}
           />
         )}
         ListEmptyComponent={
@@ -389,6 +418,8 @@ function Main() {
           )
         }
       />
+      </>
+      )}
     </SafeAreaView>
   );
 }

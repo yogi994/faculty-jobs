@@ -16,6 +16,7 @@ export type Job = {
   lastDate: string | null;
   firstSeen: string;
   qualification?: string;
+  summary?: string;
   advtNo?: string;
   subjectMatch: boolean;
   preferred: boolean;

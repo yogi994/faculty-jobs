@@ -1,8 +1,7 @@
 import Anthropic from '@anthropic-ai/sdk';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { Directory, File, Paths } from 'expo-file-system';
-import * as Print from 'expo-print';
 import { Job } from './config';
+import { isWeb, makeLetterPdf, noticeBlock, readBase64 } from './platform';
 import { Resume } from './resumes';
 
 export type CoverLetter = {
@@ -32,27 +31,10 @@ export async function saveLetter(l: CoverLetter) {
   await AsyncStorage.setItem(KEY, JSON.stringify(all));
 }
 
-// The model reads PDFs up to 32 MB per request; keep the notice well under that
-// so a large scanned notice doesn't push the request over.
-const MAX_NOTICE_BYTES = 12 * 1024 * 1024;
-
-// Downloads the job's notice PDF so the letter can respond to what the ad asks for.
-// University sites often fail (bad certificates, timeouts); the letter is still
-// written from the ad details when that happens.
-async function noticePdf(job: Job): Promise<string | null> {
-  const url = job.notices?.[0]?.url ?? (/\.pdf(\?|$)/i.test(job.url) ? job.url : null);
-  if (!url) return null;
-  try {
-    const dir = new Directory(Paths.cache, 'notices');
-    dir.create({ intermediates: true, idempotent: true });
-    const file = await File.downloadFileAsync(url, new File(dir, `${job.id.replace(/\W+/g, '_')}.pdf`), { idempotent: true });
-    if (!file.size || file.size > MAX_NOTICE_BYTES) return null;
-    const b64 = await file.base64();
-    // A real PDF starts with "%PDF" (base64 "JVBERi"); an HTML error page doesn't.
-    return b64.startsWith('JVBERi') ? b64 : null;
-  } catch {
-    return null;
-  }
+// The job's official notice, when the ad links to a PDF. University sites often
+// fail (bad certificates, timeouts); the letter is then written from the ad details.
+function noticeUrl(job: Job): string | null {
+  return job.notices?.[0]?.url ?? (/\.pdf(\?|$)/i.test(job.url) ? job.url : null);
 }
 
 const SYSTEM = `You write cover letters for an Indian academic applying for faculty posts (mainly Assistant Professor in Commerce and Management).
@@ -105,31 +87,31 @@ export async function generateCoverLetter(opts: {
 }): Promise<Pick<CoverLetter, 'subject' | 'emailBody' | 'letter'> & { usedNotice: boolean }> {
   const { job, resume, apiKey, notes, onStage } = opts;
   onStage?.('Reading the job notice…');
-  const notice = await noticePdf(job);
-  const resumeB64 = await new File(resume.uri).base64();
+  const url = noticeUrl(job);
+  let notice = url ? await noticeBlock(url, job) : null;
+  const resumeB64 = await readBase64(resume.uri);
 
-  const content: Anthropic.Beta.BetaContentBlockParam[] = [
+  const buildContent = (): Anthropic.Beta.BetaContentBlockParam[] => [
     { type: 'document', title: 'Candidate resume', source: { type: 'base64', media_type: 'application/pdf', data: resumeB64 } },
+    ...(notice ? [notice] : []),
+    {
+      type: 'text',
+      text: [
+        'Write the cover letter, email subject and email body for this job.',
+        '',
+        jobDetails(job),
+        notice ? '\nThe official notification is attached; follow what it asks for.' : '\nThe official notification could not be downloaded; work from the details above.',
+        notes?.trim() ? `\nThe candidate's own notes for this application:\n${notes.trim()}` : '',
+      ].join('\n'),
+    },
   ];
-  if (notice) {
-    content.push({ type: 'document', title: 'Job notification', source: { type: 'base64', media_type: 'application/pdf', data: notice } });
-  }
-  content.push({
-    type: 'text',
-    text: [
-      'Write the cover letter, email subject and email body for this job.',
-      '',
-      jobDetails(job),
-      notice ? '\nThe official notification is attached; follow what it asks for.' : '\nThe official notification could not be downloaded; work from the details above.',
-      notes?.trim() ? `\nThe candidate's own notes for this application:\n${notes.trim()}` : '',
-    ].join('\n'),
-  });
 
   onStage?.('Writing the cover letter…');
-  const client = new Anthropic({ apiKey, timeout: 5 * 60 * 1000 });
-  let res: Anthropic.Beta.BetaMessage;
-  try {
-    res = await client.beta.messages.create({
+  // The web version calls the API straight from the browser with her own key,
+  // which never leaves her device except in the request to Anthropic.
+  const client = new Anthropic({ apiKey, timeout: 5 * 60 * 1000, dangerouslyAllowBrowser: isWeb });
+  const send = () =>
+    client.beta.messages.create({
       model: 'claude-opus-5-5',
       max_tokens: 16000,
       // If the main model declines, the API retries on a fallback model in the same call.
@@ -137,8 +119,19 @@ export async function generateCoverLetter(opts: {
       fallbacks: 'default',
       output_config: { effort: 'high', format: { type: 'json_schema', schema: OUTPUT_SCHEMA } },
       system: SYSTEM,
-      messages: [{ role: 'user', content }],
+      messages: [{ role: 'user', content: buildContent() }],
     });
+  let res: Anthropic.Beta.BetaMessage;
+  try {
+    try {
+      res = await send();
+    } catch (e) {
+      // A notice passed by link that Anthropic couldn't fetch: write without it.
+      if (notice && notice.type === 'document' && notice.source.type === 'url' && e instanceof Anthropic.BadRequestError && !/credit|billing|balance/i.test(e.message)) {
+        notice = null;
+        res = await send();
+      } else throw e;
+    }
   } catch (e) {
     if (e instanceof Anthropic.AuthenticationError) throw new CoverLetterError('The API key was rejected. Check it on the Resumes tab.');
     if (e instanceof Anthropic.PermissionDeniedError) throw new CoverLetterError('This API key is not allowed to use the model. Check the key and its workspace.');
@@ -167,7 +160,7 @@ export async function generateCoverLetter(opts: {
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 // Renders the approved letter as an A4 PDF named after the institution.
-export async function letterPdf(letter: string, job: Job): Promise<string> {
+export async function letterPdf(letter: string, job: Job): Promise<{ uri: string; name: string }> {
   const paras = letter
     .split(/\n\s*\n/)
     .map((p) => `<p>${esc(p.trim()).replace(/\n/g, '<br/>')}</p>`)
@@ -177,12 +170,7 @@ export async function letterPdf(letter: string, job: Job): Promise<string> {
     body { font-family: Georgia, 'Times New Roman', serif; font-size: 11.5pt; line-height: 1.45; color: #111; }
     p { margin: 0 0 10pt 0; text-align: justify; }
   </style></head><body>${paras}</body></html>`;
-  const { uri } = await Print.printToFileAsync({ html, width: 595, height: 842 });
   const org = (job.institution?.name || job.org || 'Application').replace(/[^\w ]+/g, '').trim().replace(/\s+/g, '_').slice(0, 50);
-  const dir = new Directory(Paths.cache, 'letters');
-  dir.create({ intermediates: true, idempotent: true });
-  const dest = new File(dir, `Cover_Letter_${org || 'Application'}.pdf`);
-  if (dest.exists) dest.delete();
-  await new File(uri).move(dest);
-  return dest.uri;
+  const name = `Cover_Letter_${org || 'Application'}.pdf`;
+  return { uri: await makeLetterPdf(letter, html, name), name };
 }

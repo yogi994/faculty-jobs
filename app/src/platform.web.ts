@@ -1,0 +1,151 @@
+// Web side of the things that differ between the app and the web version.
+// Everything stays in this browser: resumes and the API key live in
+// localStorage, and nothing is uploaded except the request to Claude.
+import type Anthropic from '@anthropic-ai/sdk';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { jsPDF } from 'jspdf';
+import { Job } from './config';
+
+export const isWeb = true;
+export const keyStoredWhere = 'only in this browser (local storage)';
+
+const fileKey = (id: string) => `resume-file:${id}`;
+const idOf = (uri: string) => uri.replace(/^local:/, '');
+
+function pickFile(): Promise<globalThis.File | null> {
+  return new Promise((resolve) => {
+    const input = document.createElement('input');
+    input.type = 'file';
+    input.accept = 'application/pdf,.pdf';
+    input.onchange = () => resolve(input.files?.[0] ?? null);
+    input.oncancel = () => resolve(null);
+    input.click();
+  });
+}
+
+const toBase64 = (buf: ArrayBuffer) => {
+  let bin = '';
+  const bytes = new Uint8Array(buf);
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+};
+
+const fromBase64 = (b64: string) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+
+export async function pickAndStorePdf(id: string, cleanName: (n: string) => string) {
+  const f = await pickFile();
+  if (!f) return null;
+  if (f.size > 3 * 1024 * 1024) throw new Error('Keep resumes under 3 MB for the web version.');
+  try {
+    await AsyncStorage.setItem(fileKey(id), toBase64(await f.arrayBuffer()));
+  } catch {
+    throw new Error('The browser is out of storage space. Remove an old resume first.');
+  }
+  return { fileName: cleanName(f.name), uri: `local:${id}`, size: f.size };
+}
+
+export async function storedExists(uri: string) {
+  return (await AsyncStorage.getItem(fileKey(idOf(uri)))) !== null;
+}
+
+export async function readBase64(uri: string) {
+  const v = await AsyncStorage.getItem(fileKey(idOf(uri)));
+  if (!v) throw new Error('This resume is no longer stored in the browser. Add it again.');
+  return v;
+}
+
+export async function deleteStored(id: string) {
+  await AsyncStorage.removeItem(fileKey(id));
+}
+
+// PDFs made in this session (the letter), kept so the email step can attach them.
+const blobs = new Map<string, Blob>();
+
+async function blobFor(uri: string): Promise<Blob> {
+  const b = blobs.get(uri);
+  if (b) return b;
+  return new Blob([fromBase64(await readBase64(uri))], { type: 'application/pdf' });
+}
+
+export async function previewPdf(uri: string, _title: string) {
+  window.open(URL.createObjectURL(await blobFor(uri)), '_blank');
+}
+
+export const getSecret = (k: string) => AsyncStorage.getItem(k);
+export const setSecret = (k: string, v: string) => AsyncStorage.setItem(k, v);
+export const deleteSecret = (k: string) => AsyncStorage.removeItem(k);
+
+// Browsers can't download most university PDFs (cross-site rules), so the
+// notice is passed by link and Anthropic's servers fetch it. If they can't,
+// the letter is retried without it.
+export async function noticeBlock(url: string, _job: Job): Promise<Anthropic.Beta.BetaContentBlockParam | null> {
+  return { type: 'document', title: 'Job notification', source: { type: 'url', url } };
+}
+
+// Lays the letter out on A4 pages as a real PDF.
+export async function makeLetterPdf(letter: string, _html: string, fileName: string): Promise<string> {
+  const doc = new jsPDF({ unit: 'pt', format: 'a4' });
+  const margin = 60;
+  const width = doc.internal.pageSize.getWidth() - margin * 2;
+  const bottom = doc.internal.pageSize.getHeight() - margin;
+  const lineH = 16;
+  doc.setFont('times', 'normal');
+  doc.setFontSize(11.5);
+  let y = margin;
+  for (const para of letter.split(/\n\s*\n/)) {
+    for (const raw of para.split('\n')) {
+      for (const line of doc.splitTextToSize(raw.trim(), width) as string[]) {
+        if (y > bottom) {
+          doc.addPage();
+          y = margin;
+        }
+        doc.text(line, margin, y);
+        y += lineH;
+      }
+    }
+    y += lineH * 0.6;
+  }
+  const uri = `letter:${fileName}`;
+  blobs.set(uri, doc.output('blob'));
+  return uri;
+}
+
+export type EmailResult = { mode: 'composer' | 'shared' | 'gmail'; gmailUrl?: string };
+
+function download(blob: Blob, name: string) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+}
+
+// A web page can't attach files to an email by itself. On phones the share
+// sheet can hand both PDFs to Gmail; on computers the two PDFs are downloaded
+// and a Gmail link opens with the address, subject and message filled in, ready for
+// the files to be dragged in.
+export async function composeEmail(opts: {
+  to: string[];
+  subject: string;
+  body: string;
+  attachments: { uri: string; name: string }[];
+}): Promise<EmailResult> {
+  const files = await Promise.all(
+    opts.attachments.map(async (a) => new globalThis.File([await blobFor(a.uri)], a.name, { type: 'application/pdf' })),
+  );
+  const mobile = /Android|iPhone|iPad/i.test(navigator.userAgent);
+  if (mobile && navigator.canShare?.({ files })) {
+    try {
+      await navigator.share({ files, title: opts.subject, text: opts.body });
+      return { mode: 'shared' };
+    } catch (e) {
+      if (e instanceof DOMException && e.name === 'AbortError') return { mode: 'shared' };
+      // fall through to the download route
+    }
+  }
+  files.forEach((f) => download(f, f.name));
+  const q = new URLSearchParams({ view: 'cm', fs: '1', to: opts.to.join(','), su: opts.subject, body: opts.body });
+  // Opened by a button tap in the next step, since browsers block pop-ups that aren't.
+  return { mode: 'gmail', gmailUrl: `https://mail.google.com/mail/?${q.toString()}` };
+}

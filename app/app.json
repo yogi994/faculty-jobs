@@ -22,7 +22,11 @@
       "versionCode": 8
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "name": "Faculty Jobs",
+      "shortName": "Faculty Jobs",
+      "themeColor": "#1F4E79",
+      "backgroundColor": "#F6F7F9"
     },
     "plugins": [
       "expo-background-task",
@@ -42,6 +46,9 @@
       ],
       "expo-mail-composer",
       "expo-secure-store"
-    ]
+    ],
+    "experiments": {
+      "baseUrl": "/faculty-jobs"
+    }
   }
 }

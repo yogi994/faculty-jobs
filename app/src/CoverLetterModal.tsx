@@ -1,9 +1,9 @@
-import * as MailComposer from 'expo-mail-composer';
 import { useEffect, useState } from 'react';
-import { ActivityIndicator, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { ActivityIndicator, KeyboardAvoidingView, Linking, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Job } from './config';
 import { CoverLetter, CoverLetterError, generateCoverLetter, letterPdf, loadLetters, saveLetter } from './coverLetter';
+import { composeEmail, EmailResult, isWeb } from './platform';
 import { loadApiKey, Resume } from './resumes';
 
 const C = { bg: '#F6F7F9', text: '#1B1F24', muted: '#667085', line: '#E4E7EC', accent: '#1F4E79', accentSoft: '#E3ECF5', green: '#1E7B4F', greenSoft: '#E2F3EA', red: '#B42318', amberSoft: '#FFF4D6' };
@@ -31,6 +31,7 @@ export function CoverLetterModal({
   const [letter, setLetter] = useState('');
   const [usedNotice, setUsedNotice] = useState<boolean | null>(null);
   const [hasKey, setHasKey] = useState(true);
+  const [sent, setSent] = useState<EmailResult | null>(null);
 
   // Open with the last draft for this job, if there is one.
   useEffect(() => {
@@ -95,20 +96,17 @@ export function CoverLetterModal({
     if (!resume) return;
     setError(null);
     try {
-      if (!(await MailComposer.isAvailableAsync())) {
-        setError('No email app is set up on this phone. Add your account in Gmail first.');
-        return;
-      }
       await saveLetter(draft());
       setProgress('Preparing the email…');
       setStage('working');
-      const letterUri = await letterPdf(letter, job);
-      await MailComposer.composeAsync({
-        recipients: to.trim() ? to.split(/[,;\s]+/).filter(Boolean) : [],
+      const pdf = await letterPdf(letter, job);
+      const result = await composeEmail({
+        to: to.trim() ? to.split(/[,;\s]+/).filter(Boolean) : [],
         subject,
         body: emailBody,
-        attachments: [letterUri, resume.uri],
+        attachments: [pdf, { uri: resume.uri, name: resume.fileName }],
       });
+      setSent(result);
       setStage('sent');
     } catch (e) {
       setError(`Could not open the email: ${e instanceof Error ? e.message : String(e)}`);
@@ -185,7 +183,7 @@ export function CoverLetterModal({
                 {usedNotice === false && (
                   <Text style={s.warn}>The official notice could not be downloaded, so the letter is based on the ad details only. Check it against the notice.</Text>
                 )}
-                <Text style={s.help}>Read and edit the letter below. Nothing is sent until you approve and then press Send in your email app.</Text>
+                <Text style={s.help}>Read and edit the letter below. {isWeb ? 'Nothing is sent until you approve and then send it from Gmail.' : 'Nothing is sent until you approve and then press Send in your email app.'}</Text>
                 <Text style={s.label}>To</Text>
                 <TextInput style={s.input} value={to} onChangeText={setTo} placeholder="recruitment@university.ac.in" placeholderTextColor={C.muted} autoCapitalize="none" keyboardType="email-address" autoCorrect={false} />
                 {!job.applyEmail && !to.trim() && (
@@ -211,8 +209,31 @@ export function CoverLetterModal({
 
             {stage === 'sent' && (
               <View style={s.done}>
-                <Text style={s.doneTitle}>Email opened with both attachments</Text>
-                <Text style={s.muted}>Send it from your email app, or save it there as a draft. Did you send it?</Text>
+                {sent?.mode === 'gmail' ? (
+                  <>
+                    <Text style={s.doneTitle}>Both PDFs downloaded</Text>
+                    <Text style={s.muted}>
+                      Open Gmail below: the address, subject and message are filled in. Drag the two downloaded PDFs ({'Cover_Letter_…pdf'} and {resume?.fileName}) into
+                      the message, then send it or close it to keep it as a draft.
+                    </Text>
+                    {!!sent.gmailUrl && (
+                      <Pressable onPress={() => Linking.openURL(sent.gmailUrl!)} style={[s.primary, { marginTop: 12 }]}>
+                        <Text style={s.primaryText}>Open Gmail ↗</Text>
+                      </Pressable>
+                    )}
+                  </>
+                ) : sent?.mode === 'shared' ? (
+                  <>
+                    <Text style={s.doneTitle}>Both PDFs shared</Text>
+                    <Text style={s.muted}>In Gmail, add the address ({to.trim() || 'from the notice'}) and subject, then send or keep it as a draft.</Text>
+                  </>
+                ) : (
+                  <>
+                    <Text style={s.doneTitle}>Email opened with both attachments</Text>
+                    <Text style={s.muted}>Send it from your email app, or save it there as a draft.</Text>
+                  </>
+                )}
+                <Text style={[s.muted, { marginTop: 8 }]}>Did you send it?</Text>
                 <View style={[s.row, { marginTop: 12 }]}>
                   <Pressable onPress={() => { onMarkApplied(job.id); onClose(); }} style={[s.primary, { flex: 1, marginTop: 0 }]}>
                     <Text style={s.primaryText}>Yes, mark applied</Text>

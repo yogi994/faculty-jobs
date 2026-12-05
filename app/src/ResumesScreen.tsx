@@ -1,6 +1,6 @@
-import { File } from 'expo-file-system';
 import { useEffect, useState } from 'react';
 import { Linking, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { keyStoredWhere, previewPdf } from './platform';
 import { addResume, loadApiKey, removeResume, renameResume, Resume, saveApiKey } from './resumes';
 
 const C = { text: '#1B1F24', muted: '#667085', line: '#E4E7EC', accent: '#1F4E79', accentSoft: '#E3ECF5', green: '#1E7B4F', red: '#B42318', card: '#FFFFFF' };
@@ -81,7 +81,7 @@ export function ResumesScreen({
             </View>
           ) : (
             <View style={s.actions}>
-              <Pressable onPress={() => new File(r.uri).preview({ title: r.label, mimeType: 'application/pdf' }).catch(() => setError('No app on this phone can open PDFs.'))} hitSlop={8}>
+              <Pressable onPress={() => previewPdf(r.uri, r.label).catch(() => setError('Could not open the PDF.'))} hitSlop={8}>
                 <Text style={s.link}>View</Text>
               </Pressable>
               <Pressable onPress={() => { setEditing(r.id); setLabel(r.label); }} hitSlop={8}>
@@ -101,7 +101,7 @@ export function ResumesScreen({
 
       <Text style={[s.h2, { marginTop: 28 }]}>Claude API key</Text>
       <Text style={s.help}>
-        Cover letters are written by Claude using your own Anthropic API key. It is stored only on this phone, in secure storage. Each letter
+        Cover letters are written by Claude using your own Anthropic API key. It is stored {keyStoredWhere}. Each letter
         costs roughly ₹10-25 depending on the length of the notice.
       </Text>
       <Text style={[s.meta, { marginBottom: 6, color: hasKey ? C.green : C.red }]}>{hasKey ? '✓ A key is saved' : 'No key saved yet'}</Text>

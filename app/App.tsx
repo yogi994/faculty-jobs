@@ -316,7 +316,7 @@ function Main() {
   const toggleRegion = (r: Region) => setRegions((p) => (p.includes(r) ? p.filter((x) => x !== r) : [...p, r]));
 
   return (
-    <SafeAreaView style={s.screen} edges={['top', 'left', 'right']}>
+    <SafeAreaView style={[s.screen, Platform.OS === 'web' && s.webColumn]} edges={['top', 'left', 'right']}>
       <StatusBar style="dark" />
       <View style={s.header}>
         <Text style={s.h1}>Faculty Jobs</Text>
@@ -434,6 +434,8 @@ export default function App() {
 
 const s = StyleSheet.create({
   screen: { flex: 1, backgroundColor: C.bg },
+  // On a computer screen keep the list to a readable column.
+  webColumn: { width: '100%', maxWidth: 860, alignSelf: 'center' },
   header: { paddingHorizontal: 16, paddingTop: 8, paddingBottom: 4 },
   h1: { fontSize: 26, fontWeight: '700', color: C.text },
   sub: { fontSize: 13, color: C.muted, marginTop: 2, lineHeight: 18 },

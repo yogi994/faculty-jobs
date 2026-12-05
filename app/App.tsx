@@ -8,7 +8,8 @@ import { PdfViewer } from './src/PdfViewer';
 import { JobStatus, loadJobs, loadStatuses, markOpened, saveStatuses } from './src/storage';
 import { CoverLetterModal } from './src/CoverLetterModal';
 import { ResumesScreen } from './src/ResumesScreen';
-import { loadDefaultResumeId, loadResumes, Resume, saveDefaultResumeId } from './src/resumes';
+import { driveToken } from './src/google';
+import { loadDefaultResumeId, loadDriveFolder, loadDriveResumes, loadResumes, refreshDriveResumes, Resume, saveDefaultResumeId } from './src/resumes';
 
 type Tab = 'all' | 'saved' | 'applied' | 'resumes';
 
@@ -259,8 +260,11 @@ function Main() {
   const [showFilters, setShowFilters] = useState(false);
   const [pdf, setPdf] = useState<{ url: string; title: string } | null>(null);
   const [resumes, setResumes] = useState<Resume[]>([]);
+  const [driveResumes, setDriveResumes] = useState<Resume[]>([]);
   const [defaultResumeId, setDefaultResumeId] = useState<string | null>(null);
   const [letterJob, setLetterJob] = useState<Job | null>(null);
+  // Drive folder CVs first, then any added from this device.
+  const allResumes = useMemo(() => [...driveResumes, ...resumes], [driveResumes, resumes]);
 
   const refresh = useCallback(async () => {
     setLoading(true);
@@ -278,7 +282,14 @@ function Main() {
     (async () => {
       setStatuses(await loadStatuses());
       setResumes(await loadResumes());
+      setDriveResumes(await loadDriveResumes());
       setDefaultResumeId(await loadDefaultResumeId());
+      // Pick up new CVs in her Drive folder (silently; no sign-in screen).
+      (async () => {
+        const folder = await loadDriveFolder();
+        const token = folder ? await driveToken(false) : null;
+        if (folder && token) setDriveResumes(await refreshDriveResumes(token, folder));
+      })().catch(() => {});
       setLastOpened(await markOpened());
       await refresh();
       setNotifOff(!(await setUpNotifications()));
@@ -346,8 +357,10 @@ function Main() {
       {tab === 'resumes' ? (
         <ResumesScreen
           resumes={resumes}
+          driveResumes={driveResumes}
           defaultId={defaultResumeId}
           onChange={setResumes}
+          onDriveChange={setDriveResumes}
           onDefault={(id) => { setDefaultResumeId(id); saveDefaultResumeId(id); }}
         />
       ) : (
@@ -385,7 +398,7 @@ function Main() {
       <PdfViewer doc={pdf} onClose={() => setPdf(null)} />
       <CoverLetterModal
         job={letterJob}
-        resumes={resumes}
+        resumes={allResumes}
         defaultResumeId={defaultResumeId}
         onClose={() => setLetterJob(null)}
         onGoToResumes={() => { setLetterJob(null); setTab('resumes'); }}

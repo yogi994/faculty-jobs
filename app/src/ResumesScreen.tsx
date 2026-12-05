@@ -1,15 +1,23 @@
 import { useEffect, useState } from 'react';
 import { Linking, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { keyStoredWhere, previewPdf } from './platform';
-import { addResume, loadApiKey, loadContact, saveContact, removeResume, renameResume, Resume, saveApiKey } from './resumes';
+import { DriveFolderSection } from './DriveFolder';
+import { addResume, contactInResume, loadApiKey, loadContact, saveContact, removeResume, renameResume, Resume, saveApiKey } from './resumes';
 
 const C = { text: '#1B1F24', muted: '#667085', line: '#E4E7EC', accent: '#1F4E79', accentSoft: '#E3ECF5', green: '#1E7B4F', red: '#B42318', card: '#FFFFFF' };
 
 const kb = (n: number) => (n > 1024 * 1024 ? `${(n / 1024 / 1024).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
 
 export function ResumesScreen({
-  resumes, defaultId, onChange, onDefault,
-}: { resumes: Resume[]; defaultId: string | null; onChange: (r: Resume[]) => void; onDefault: (id: string) => void }) {
+  resumes, driveResumes, defaultId, onChange, onDriveChange, onDefault,
+}: {
+  resumes: Resume[]; // added from this device
+  driveResumes: Resume[]; // in her Google Drive folder
+  defaultId: string | null;
+  onChange: (r: Resume[]) => void;
+  onDriveChange: (r: Resume[]) => void;
+  onDefault: (id: string) => void;
+}) {
   const [error, setError] = useState<string | null>(null);
   const [editing, setEditing] = useState<string | null>(null);
   const [label, setLabel] = useState('');
@@ -20,11 +28,23 @@ export function ResumesScreen({
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
   const [contactSaved, setContactSaved] = useState(false);
+  const [found, setFound] = useState<{ phone?: string; email?: string }>({});
+  const [showLocal, setShowLocal] = useState(resumes.length > 0);
 
   useEffect(() => {
     loadApiKey().then((k) => setHasKey(!!k)).catch(() => {});
     loadContact().then((c) => { setPhone(c.phone ?? ''); setEmail(c.email ?? ''); }).catch(() => {});
   }, []);
+
+  // Phone and email as printed on the ★ resume.
+  const def = [...driveResumes, ...resumes].find((r) => r.id === defaultId) ?? driveResumes[0] ?? resumes[0] ?? null;
+  useEffect(() => {
+    let live = true;
+    contactInResume(def).then((c) => live && setFound(c));
+    return () => {
+      live = false;
+    };
+  }, [def]);
 
   const add = async () => {
     setError(null);
@@ -41,10 +61,13 @@ export function ResumesScreen({
 
   return (
     <ScrollView contentContainerStyle={s.wrap} keyboardShouldPersistTaps="handled">
-      <Text style={s.h2}>Resumes</Text>
-      <Text style={s.help}>Add each version of the CV as a PDF. The ★ one is picked first when you write a cover letter.</Text>
-      {resumes.length === 0 && <Text style={s.empty}>No resumes yet.</Text>}
-      {resumes.map((r) => (
+      <DriveFolderSection resumes={driveResumes} defaultId={defaultId} onChange={onDriveChange} onDefault={onDefault} />
+
+      <Pressable onPress={() => setShowLocal((v) => !v)} hitSlop={6} style={{ marginTop: 16 }}>
+        <Text style={s.link}>{showLocal ? '▾' : '▸'} PDFs on this device{resumes.length ? ` (${resumes.length})` : ''}</Text>
+      </Pressable>
+      {showLocal && <Text style={s.help}>Only if a CV is not in the Drive folder. The ★ resume is picked first for cover letters.</Text>}
+      {showLocal && resumes.map((r) => (
         <View key={r.id} style={s.card}>
           {editing === r.id ? (
             <View style={s.row}>
@@ -99,17 +122,23 @@ export function ResumesScreen({
         </View>
       ))}
       {error && <Text style={s.error}>{error}</Text>}
-      <Pressable onPress={add} style={s.primary} accessibilityRole="button">
-        <Text style={s.primaryText}>+ Add resume (PDF)</Text>
-      </Pressable>
+      {showLocal && (
+        <Pressable onPress={add} style={s.secondary} accessibilityRole="button">
+          <Text style={s.secondaryText}>+ Add a PDF from this device</Text>
+        </Pressable>
+      )}
 
       <Text style={[s.h2, { marginTop: 28 }]}>Contact details for letters</Text>
-      <Text style={s.help}>Printed under the signature of every cover letter. Saved {keyStoredWhere.replace(', in secure storage', '')}.</Text>
-      <TextInput style={s.input} value={phone} onChangeText={(t) => { setPhone(t); setContactSaved(false); }} placeholder="Phone, e.g. +91-98XXXXXXXX" placeholderTextColor={C.muted} keyboardType="phone-pad" />
-      <TextInput style={[s.input, { marginTop: 8 }]} value={email} onChangeText={(t) => { setEmail(t); setContactSaved(false); }} placeholder="Email" placeholderTextColor={C.muted} keyboardType="email-address" autoCapitalize="none" autoCorrect={false} />
+      <Text style={s.help}>
+        {found.phone || found.email
+          ? `Read from ${def?.fileName ?? 'your resume'}. Type here only to use something different.`
+          : 'Read from your ★ resume when possible; type them here if they are not found.'}
+      </Text>
+      <TextInput style={s.input} value={phone} onChangeText={(t) => { setPhone(t); setContactSaved(false); }} placeholder={found.phone ? `${found.phone} (from resume)` : 'Phone, e.g. +91-98XXXXXXXX'} placeholderTextColor={C.muted} keyboardType="phone-pad" />
+      <TextInput style={[s.input, { marginTop: 8 }]} value={email} onChangeText={(t) => { setEmail(t); setContactSaved(false); }} placeholder={found.email ? `${found.email} (from resume)` : 'Email'} placeholderTextColor={C.muted} keyboardType="email-address" autoCapitalize="none" autoCorrect={false} />
       <View style={[s.row, { marginTop: 8 }]}>
         <Pressable onPress={async () => { await saveContact({ phone: phone.trim(), email: email.trim() }); setContactSaved(true); }} style={s.secondary}>
-          <Text style={s.secondaryText}>Save contact details</Text>
+          <Text style={s.secondaryText}>Save changes</Text>
         </Pressable>
         {contactSaved && <Text style={[s.meta, { color: C.green }]}>Saved</Text>}
       </View>

@@ -10,6 +10,8 @@ export const isWeb = true;
 export const keyStoredWhere = 'only in this browser (local storage)';
 
 const fileKey = (id: string) => `resume-file:${id}`;
+// PDFs held in this tab (the letter, Drive downloads), so the email step can attach them.
+const blobs = new Map<string, Blob>();
 const idOf = (uri: string) => uri.replace(/^local:/, '');
 
 function pickFile(): Promise<globalThis.File | null> {
@@ -49,6 +51,8 @@ export async function storedExists(uri: string) {
 }
 
 export async function readBase64(uri: string) {
+  const b = blobs.get(uri);
+  if (b) return toBase64(await b.arrayBuffer());
   const v = await AsyncStorage.getItem(fileKey(idOf(uri)));
   if (!v) throw new Error('This resume is no longer stored in the browser. Add it again.');
   return v;
@@ -58,8 +62,6 @@ export async function deleteStored(id: string) {
   await AsyncStorage.removeItem(fileKey(id));
 }
 
-// PDFs made in this session (the letter), kept so the email step can attach them.
-const blobs = new Map<string, Blob>();
 
 async function blobFor(uri: string): Promise<Blob> {
   const b = blobs.get(uri);
@@ -69,6 +71,15 @@ async function blobFor(uri: string): Promise<Blob> {
 
 export async function previewPdf(uri: string, _title: string) {
   window.open(URL.createObjectURL(await blobFor(uri)), '_blank');
+}
+
+// Drive resumes downloaded in this tab.
+export async function cachedPdf(key: string, _name: string): Promise<string | null> {
+  return blobs.has(`drive:${key}`) ? `drive:${key}` : null;
+}
+export async function savePdf(key: string, _name: string, bytes: Uint8Array): Promise<string> {
+  blobs.set(`drive:${key}`, new Blob([bytes.slice()], { type: 'application/pdf' }));
+  return `drive:${key}`;
 }
 
 export const getSecret = (k: string) => AsyncStorage.getItem(k);

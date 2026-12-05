@@ -4,7 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Job } from './config';
 import { CoverLetter, CoverLetterError, generateCoverLetter, letterPdf, loadLetters, saveLetter } from './coverLetter';
 import { composeEmail, EmailResult, isWeb } from './platform';
-import { loadApiKey, loadContact, Resume } from './resumes';
+import { contactFor, loadApiKey, Resume, resumeFile } from './resumes';
 import { ruleCoverLetter } from './ruleLetter';
 
 const C = { bg: '#F6F7F9', text: '#1B1F24', muted: '#667085', line: '#E4E7EC', accent: '#1F4E79', accentSoft: '#E3ECF5', green: '#1E7B4F', greenSoft: '#E2F3EA', red: '#B42318', amberSoft: '#FFF4D6' };
@@ -75,7 +75,9 @@ export function CoverLetterModal({
   // Instant letter from the rules and her CV; no key, no cost.
   const writeFromRules = async () => {
     setError(null);
-    const r = ruleCoverLetter(job, await loadContact());
+    setProgress('Reading your resume…');
+    setStage('working');
+    const r = ruleCoverLetter(job, await contactFor(resume));
     setSubject(r.subject);
     setEmailBody(r.emailBody);
     setLetter(r.letter);
@@ -121,7 +123,7 @@ export function CoverLetterModal({
         to: to.trim() ? to.split(/[,;\s]+/).filter(Boolean) : [],
         subject,
         body: emailBody,
-        attachments: [pdf, { uri: resume.uri, name: resume.fileName }],
+        attachments: [pdf, { uri: await resumeFile(resume), name: resume.fileName }],
       });
       setSent(result);
       setStage('sent');

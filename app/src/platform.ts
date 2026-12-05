@@ -42,6 +42,22 @@ export async function deleteStored(id: string) {
 
 export const previewPdf = (uri: string, title: string) => new File(uri).preview({ title, mimeType: 'application/pdf' });
 
+// Downloaded Drive resumes, kept per file version under the cache folder
+// with their original name (which becomes the attachment name).
+export async function cachedPdf(key: string, name: string): Promise<string | null> {
+  const f = new File(Paths.cache, 'drive', key, name);
+  return f.exists ? f.uri : null;
+}
+export async function savePdf(key: string, name: string, bytes: Uint8Array): Promise<string> {
+  const dir = new Directory(Paths.cache, 'drive', key);
+  dir.create({ intermediates: true, idempotent: true });
+  const f = new File(dir, name);
+  if (f.exists) f.delete();
+  f.create();
+  await f.write(bytes);
+  return f.uri;
+}
+
 export const getSecret = (k: string) => SecureStore.getItemAsync(k);
 export const setSecret = (k: string, v: string) => SecureStore.setItemAsync(k, v);
 export const deleteSecret = (k: string) => SecureStore.deleteItemAsync(k);

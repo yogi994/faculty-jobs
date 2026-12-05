@@ -2,7 +2,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Job } from './config';
 import { isWeb, makeLetterPdf, noticeBlock, readBase64 } from './platform';
-import { Resume } from './resumes';
+import { Resume, resumeFile } from './resumes';
 
 export type CoverLetter = {
   jobId: string;
@@ -89,7 +89,7 @@ export async function generateCoverLetter(opts: {
   onStage?.('Reading the job notice…');
   const url = noticeUrl(job);
   let notice = url ? await noticeBlock(url, job) : null;
-  const resumeB64 = await readBase64(resume.uri);
+  const resumeB64 = await readBase64(await resumeFile(resume));
 
   const buildContent = (): Anthropic.Beta.BetaContentBlockParam[] => [
     { type: 'document', title: 'Candidate resume', source: { type: 'base64', media_type: 'application/pdf', data: resumeB64 } },

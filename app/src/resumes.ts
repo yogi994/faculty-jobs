@@ -1,5 +1,8 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { deleteSecret, deleteStored, getSecret, pickAndStorePdf, setSecret, storedExists } from './platform';
+import { drivePdf, DriveFolder, listPdfs } from './drive';
+import { driveToken } from './google';
+import { contactFromPdf } from './pdfContact';
+import { deleteSecret, deleteStored, getSecret, pickAndStorePdf, readBase64, setSecret, storedExists } from './platform';
 
 // Resumes she has added. The PDFs are copied into the app's own storage (or,
 // on the web, the browser's) so they stay available even if the original moves.
@@ -10,9 +13,19 @@ export type Resume = {
   uri: string;
   size: number;
   addedAt: string;
+  // Set for resumes read from her Google Drive folder.
+  driveId?: string;
+  modified?: string;
 };
 
-const KEYS = { resumes: 'resumes', defaultResume: 'default-resume', apiKey: 'anthropic-api-key', contact: 'letter-contact' };
+const KEYS = {
+  resumes: 'resumes',
+  defaultResume: 'default-resume',
+  apiKey: 'anthropic-api-key',
+  contact: 'letter-contact',
+  driveFolder: 'drive-folder',
+  driveList: 'drive-resumes',
+};
 
 export async function loadResumes(): Promise<Resume[]> {
   try {
@@ -85,3 +98,67 @@ export async function loadContact(): Promise<Contact> {
   }
 }
 export const saveContact = (c: Contact) => AsyncStorage.setItem(KEYS.contact, JSON.stringify(c));
+
+// ---------------- Google Drive folder ----------------
+
+export async function loadDriveFolder(): Promise<DriveFolder | null> {
+  try {
+    return JSON.parse((await AsyncStorage.getItem(KEYS.driveFolder)) ?? 'null');
+  } catch {
+    return null;
+  }
+}
+export async function saveDriveFolder(f: DriveFolder | null) {
+  if (f) await AsyncStorage.setItem(KEYS.driveFolder, JSON.stringify(f));
+  else {
+    await AsyncStorage.removeItem(KEYS.driveFolder);
+    await AsyncStorage.removeItem(KEYS.driveList);
+  }
+}
+
+// Last list read from the folder, so the app works offline too.
+export async function loadDriveResumes(): Promise<Resume[]> {
+  try {
+    return JSON.parse((await AsyncStorage.getItem(KEYS.driveList)) ?? '[]');
+  } catch {
+    return [];
+  }
+}
+
+// Re-reads the PDFs in her Drive folder (newest first).
+export async function refreshDriveResumes(token: string, folder: DriveFolder): Promise<Resume[]> {
+  const files = await listPdfs(token, folder.id);
+  const list: Resume[] = files.map((f) => ({
+    id: `drive:${f.id}`,
+    driveId: f.id,
+    label: f.name.replace(/\.pdf$/i, '').replace(/[_-]+/g, ' '),
+    fileName: f.name,
+    uri: '',
+    size: f.size,
+    addedAt: f.modifiedTime,
+    modified: f.modifiedTime,
+  }));
+  await AsyncStorage.setItem(KEYS.driveList, JSON.stringify(list));
+  return list;
+}
+
+// A local file for the resume, downloading the Drive copy if needed.
+export async function resumeFile(r: Resume, token?: string | null): Promise<string> {
+  if (!r.driveId) return r.uri;
+  return drivePdf(token ?? (await driveToken(false)), { id: r.driveId, name: r.fileName, modifiedTime: r.modified ?? r.addedAt });
+}
+
+// Phone and email for the signature: read from the resume itself; anything she
+// typed on the Resumes tab takes precedence.
+export async function contactInResume(r: Resume | null): Promise<Contact> {
+  if (!r) return {};
+  try {
+    return contactFromPdf(await readBase64(await resumeFile(r)));
+  } catch {
+    return {};
+  }
+}
+export async function contactFor(r: Resume | null): Promise<Contact> {
+  const [typed, found] = await Promise.all([loadContact(), contactInResume(r)]);
+  return { phone: typed.phone || found.phone, email: typed.email || found.email };
+}

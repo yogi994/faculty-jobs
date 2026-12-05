@@ -2,7 +2,7 @@
   "expo": {
     "name": "Faculty Jobs",
     "slug": "faculty-jobs",
-    "version": "1.7.0",
+    "version": "1.8.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -19,7 +19,7 @@
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.yogeshpandey.facultyjobs",
-      "versionCode": 9
+      "versionCode": 10
     },
     "web": {
       "favicon": "./assets/favicon.png",
@@ -45,7 +45,8 @@
         }
       ],
       "expo-mail-composer",
-      "expo-secure-store"
+      "expo-secure-store",
+      "@react-native-google-signin/google-signin"
     ],
     "experiments": {
       "baseUrl": "/faculty-jobs"

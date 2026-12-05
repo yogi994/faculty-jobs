@@ -2,6 +2,13 @@
 export const JOBS_URL =
   process.env.EXPO_PUBLIC_JOBS_URL ?? 'https://raw.githubusercontent.com/yogi994/faculty-jobs/main/data/jobs.json';
 
+// Google sign-in for reading resumes from her Google Drive folder.
+// OAuth client IDs are public identifiers, not secrets. The web client ID is
+// used by both the web app and Android (Android also needs its own client,
+// registered with the app's package name and signing fingerprint).
+export const GOOGLE_WEB_CLIENT_ID = process.env.EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID ?? '';
+export const DRIVE_SCOPE = 'https://www.googleapis.com/auth/drive.readonly';
+
 export const REGIONS = ['Delhi', 'Haryana', 'Rajasthan', 'UP-NCR'] as const;
 export type Region = (typeof REGIONS)[number];
 

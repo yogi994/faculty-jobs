@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:24:36.992Z",
+  "updatedAt": "2026-12-05T05:50:31.935Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -7,7 +7,7 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "freeJobAlert": {
       "ok": true,
@@ -19,14 +19,81 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 20
+      "count": 19
     },
     "googleNews": {
       "ok": true,
-      "count": 343
+      "count": 475
     }
   },
   "jobs": [
+    {
+      "source": "FacultyPlus",
+      "title": "Faculty and Admin Jobs 2026 at Vivekananda Global University, Jaipur",
+      "org": "Faculty and Admin Jobs 2026 at Vivekananda Global University, Jaipur",
+      "url": "https://www.facultyplus.com/faculty-and-admin-jobs-2026-at-vivekananda-global-university-jaipur/",
+      "region": "Rajasthan",
+      "postedAt": "2026-12-05",
+      "lastDate": null,
+      "summary": "Vivekananda Global University (VGU), Jaipur, has invited applications for faculty, administrative and online and distance education positions. The openings include Professor of Practice, Deans, Professors, Associate Professors and Assistant Professors, along with posts such as Director IQAC, Control",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 46,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "2896f150ad7e",
+      "firstSeen": "2026-12-05",
+      "openings": null,
+      "institution": {
+        "name": "Vivekananda Global University",
+        "website": "https://www.vgu.ac.in",
+        "type": "Private",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/vivekananda-global-university-reviews/assistant-professor",
+          "scope": "Assistant Professors",
+          "count": 25,
+          "overall": 2.9,
+          "culture": 2.5,
+          "workLife": 3.1,
+          "jobSecurity": 2.6,
+          "salary": 3.2,
+          "careerGrowth": 2.8,
+          "skillDevelopment": 2.8,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "Students from all cultural and religious background",
+            "I like in VGU stuff are very supportive",
+            "I learn many things to do work such as university."
+          ],
+          "dislikes": [
+            "Because of the poor leadership",
+            "Work environment is bad, very poor infrastructure, poor management, to much of work load (personally i did 26 hrs a weak, which is way above ugc norms).",
+            "Their management behaviour some time is not good."
+          ]
+        }
+      },
+      "seats": null,
+      "notices": []
+    },
     {
       "source": "FreeJobAlert",
       "title": "SKNAU: Guest Faculty – 1 Posts",

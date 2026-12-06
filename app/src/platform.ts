@@ -93,7 +93,7 @@ export async function makeLetterPdf(letter: string, html: string, fileName: stri
   return dest.uri;
 }
 
-export type EmailResult = { mode: 'composer' | 'shared' | 'gmail'; gmailUrl?: string };
+export type EmailResult = { mode: 'composer' | 'shared' | 'gmail' | 'draft'; gmailUrl?: string };
 
 // Opens the mail app with everything filled in and both PDFs attached.
 export async function composeEmail(opts: {

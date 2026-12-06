@@ -8,6 +8,9 @@ export const JOBS_URL =
 // registered with the app's package name and signing fingerprint).
 export const GOOGLE_WEB_CLIENT_ID = process.env.EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID ?? '';
 export const DRIVE_SCOPE = 'https://www.googleapis.com/auth/drive.readonly';
+// Web only: lets the site save the email as a Gmail draft with the PDFs attached
+// (a web page can't attach files to a mail link). It can't send or read mail.
+export const GMAIL_SCOPE = 'https://www.googleapis.com/auth/gmail.compose';
 
 export const REGIONS = ['Delhi', 'Haryana', 'Rajasthan', 'UP-NCR'] as const;
 export type Region = (typeof REGIONS)[number];

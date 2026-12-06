@@ -25,17 +25,17 @@ export const PROFILE = {
     thesis: 'Training Women for Leadership and Corporate Governance through Synthesis of Eastern and Western Practices',
   },
   masters: 'M.Com from the University of Rajasthan (2017) with 76% marks',
-  net: 'UGC-NET JRF in Commerce (2019) and UGC-NET (2018)',
+  net: 'UGC-NET JRF in Commerce (2019)',
   srf: 'Senior Research Fellow (2021–2023)',
   cohort: 'about 250 students per course',
   publications:
-    '“Barriers Faced by Women in Getting Leadership Positions” in Madhya Bharti (UGC CARE Group I, 2024) and “Ancient Indian Insight for Leaders” on Indian scriptures and corporate governance in the International Journal of Research and Analytical Reviews (2023)',
-  conferences: 'IIM Lucknow’s International Research Conference and Doctoral Workshop (2026) and the Jaipuria Institute of Management international conference (2025)',
+    'two journal papers, including one in Madhya Bharti (UGC CARE Group I, 2024) on the barriers women face in reaching leadership positions',
+  conferences: 'IIM Lucknow (2026) and the Jaipuria Institute of Management (2025)',
   hrPaper: 'a systematic literature review on HR analytics presented at IIM Lucknow (2026)',
   phdScholar: 'I currently supervise a Ph.D. scholar researching cyber incivility and employee well-being',
   software: 'SPSS, SmartPLS, NVivo and Microsoft Excel',
-  fdps: 'faculty development programmes on qualitative research with NVivo (IMI New Delhi), case analysis and case writing (BIT Mesra), business model innovation (BIMTECH) and research methodology (Central University of Haryana and ICSSR)',
-  club: 'I coordinate the department’s Finance Club, which has run three events with more than 150 participants, and have helped coordinate the department’s conferences in 2024 and 2025',
+  fdps: 'faculty development programmes on NVivo, case writing (BIT Mesra), business model innovation and research methodology',
+  club: 'I coordinate the department’s Finance Club and helped organise its conferences in 2024 and 2025',
 };
 
 type Course = { name: string; level: string; areas: Area[] };
@@ -240,7 +240,8 @@ export type RuleLetter = {
 
 const join = (xs: string[]) => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`);
 
-const titleCase = (s: string) => (s === s.toUpperCase() ? s.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase()) : s);
+// ALL-CAPS names become Title Case; a lone acronym (SRCC, SKNAU) stays as it is.
+const titleCase = (s: string) => (s !== s.toUpperCase() || /^[A-Z&.]{2,7}$/.test(s) ? s : s.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase()));
 
 export function institutionName(job: Partial<Job>): string {
   if (job.institution?.name) return job.institution.name;
@@ -257,7 +258,12 @@ export function institutionName(job: Partial<Job>): string {
     .replace(/^(?:at|in|for|@)\s+/i, '')
     .replace(/[\s,–-]+$/, '')
     .trim();
-  return titleCase(name.length >= 4 ? name : raw);
+  // Names copied from job boards: "College , Erode", double spaces, "Of".
+  return titleCase(name.length >= 4 ? name : raw)
+    .replace(/\s+/g, ' ')
+    .replace(/\s+([,.;])/g, '$1')
+    .replace(/^[\s,.;:–-]+/, '')
+    .replace(/(?<=\S )(Of|And|For|The|In|At)\b/g, (w) => w.toLowerCase());
 }
 
 function department(job: Partial<Job>, top: Area): string {
@@ -300,7 +306,8 @@ export function ruleCoverLetter(
   const bschool = top === 'commerce' && /management|business school|school of business|\bmba\b|\bbba\b/i.test(`${inst} ${job.title ?? ''}`) && !/\bcommerce\b/i.test(job.title ?? '');
   const dept = department(job, bschool ? 'management' : top);
   const post = `Assistant Professor in ${dept}`;
-  const advt = job.advtNo ? ` (Advt. No. ${job.advtNo})` : '';
+  const advtNo = job.advtNo?.replace(/\(\s*\)/g, '').replace(/\s+/g, ' ').trim();
+  const advt = advtNo ? ` (Advt. No. ${advtNo})` : '';
   const answered = new Set<Req>();
   const warnings: string[] = [];
 
@@ -315,8 +322,7 @@ export function ruleCoverLetter(
   // Management, so the letter states her degrees and leaves the judgement to them.
   const commerceLike = !bschool && (['accounting', 'commerce'].includes(top) || (top === 'finance' && /commerce/i.test(dept + (job.title ?? ''))) || a.areas.slice(0, 2).includes('commerce')) && !/management|business/i.test(inst);
   let p2 =
-    `I hold a Ph.D. in Commerce from ${P.phd.university} (awarded ${P.phd.year}) on “${P.phd.thesis}”, ` +
-    `and have qualified ${P.net}. I completed my ${P.masters}.`;
+    `I hold a Ph.D. in Commerce from ${P.phd.university} (${P.phd.year}), have qualified ${P.net}, and completed my ${P.masters}.`;
   answered.add('phd');
   answered.add('net');
   if (has('marks')) answered.add('marks');
@@ -327,8 +333,8 @@ export function ruleCoverLetter(
 
   // 3. Teaching, matched to the subject of the post
   const rank = (c: Course) => Math.min(...c.areas.map((x) => (a.areas.indexOf(x) === -1 ? 99 : a.areas.indexOf(x))));
-  const courses = [...COURSES].sort((x, y) => rank(x) - rank(y)).filter((c) => rank(c) < 99).slice(0, 4);
-  const picked = courses.length >= 2 ? courses : COURSES.slice(0, 4);
+  const courses = [...COURSES].sort((x, y) => rank(x) - rank(y)).filter((c) => rank(c) < 99).slice(0, 3);
+  const picked = courses.length >= 2 ? courses : COURSES.slice(0, 3);
   const courseText = join(picked.map((c) => `${c.name} (${c.level})`));
   const apYears = years(AP_SINCE, now);
   const expText = apYears >= 2.75 ? 'nearly three years' : apYears >= 1.75 ? 'about two years' : 'over a year';
@@ -350,9 +356,10 @@ export function ruleCoverLetter(
     if (/case/i.test(job.adText ?? job.details ?? '')) ped.push('the case method, in which I have trained through an FDP at BIT Mesra');
     answered.add('pedagogy');
   }
-  p3 += ` My teaching follows ${join(ped)}.`;
+  // Only when the ad asks about teaching methods: the letter stays short otherwise.
+  if (has('pedagogy')) p3 += ` My teaching follows ${join(ped)}.`;
   if (has('communication')) {
-    p3 += ' Teaching classes of this size has made clear, well-structured communication central to how I work.';
+    p3 += ' Classes of this size have made clear, structured communication central to my teaching.';
     answered.add('communication');
   }
 
@@ -413,7 +420,7 @@ export function ruleCoverLetter(
     answered.add('fdp');
   }
   if (!extra.length) extra.push(P.club, 'I mentor students and guide their projects and dissertations');
-  const p5 = `Beyond teaching, ${extra.slice(0, 3).map((e, i) => (i === 0 || /^I\b/.test(e) ? e : e.charAt(0).toLowerCase() + e.slice(1))).join('; ')}.`;
+  const p5 = `Beyond teaching, ${extra.slice(0, 2).map((e, i) => (i === 0 || /^I\b/.test(e) ? e : e.charAt(0).toLowerCase() + e.slice(1))).join('; ')}.`;
 
   // 6. Close
   const noc = a.government || /proper channel|no objection|\bnoc\b/i.test(job.adText ?? job.details ?? '');

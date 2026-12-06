@@ -17,7 +17,7 @@ import { ApplyChecklist, Deadlines, FitBadge, PlaceAndPay } from './src/JobExtra
 import { scheduleDeadlineReminders } from './src/reminders';
 import { Application, loadApplications, loadChecklists, removeApplication, saveChecklists, startApplication, updateApplication } from './src/tracker';
 
-type Tab = 'all' | 'saved' | 'applied' | 'resumes';
+type Tab = 'all' | 'saved' | 'applied' | 'hidden' | 'resumes';
 
 const C = {
   bg: '#F6F7F9',
@@ -246,8 +246,8 @@ function JobCard({
         <Pressable onPress={() => onStatus(status === 'applied' ? null : 'applied')} style={s.action} hitSlop={6}>
           <Text style={[s.actionText, status === 'applied' && s.actionOn]}>{status === 'applied' ? '✓ Applied' : 'Mark applied'}</Text>
         </Pressable>
-        <Pressable onPress={() => onStatus('hidden')} style={s.action} hitSlop={6}>
-          <Text style={s.actionText}>Hide</Text>
+        <Pressable onPress={() => onStatus(status === 'hidden' ? null : 'hidden')} style={s.action} hitSlop={6}>
+          <Text style={s.actionText}>{status === 'hidden' ? '↩ Back to openings' : 'Unrelated'}</Text>
         </Pressable>
       </View>
     </Pressable>
@@ -357,6 +357,7 @@ function Main() {
       if (tab === 'all' && st === 'hidden') return false;
       if (tab === 'saved' && st !== 'saved') return false;
       if (tab === 'applied' && st !== 'applied') return false;
+      if (tab === 'hidden' && st !== 'hidden') return false;
       if (regions.length && !regions.includes(j.region)) return false;
       if (commerceOnly && !j.subjectMatch) return false;
       if (topOnly && !j.preferred) return false;
@@ -390,10 +391,10 @@ function Main() {
       </View>
 
       <View style={s.tabs}>
-        {(['all', 'saved', 'applied', 'resumes'] as Tab[]).map((t) => (
+        {(['all', 'saved', 'applied', 'hidden', 'resumes'] as Tab[]).map((t) => (
           <Pressable key={t} onPress={() => setTab(t)} style={[s.tab, tab === t && s.tabActive]}>
-            <Text style={[s.tabText, tab === t && s.tabTextActive]}>
-              {t === 'all' ? 'Openings' : t === 'saved' ? 'Saved' : t === 'applied' ? 'Applied' : 'Resumes'}
+            <Text style={[s.tabText, tab === t && s.tabTextActive]} numberOfLines={1} adjustsFontSizeToFit>
+              {t === 'all' ? 'Openings' : t === 'saved' ? 'Saved' : t === 'applied' ? 'Applied' : t === 'hidden' ? 'Unrelated' : 'Resumes'}
             </Text>
           </Pressable>
         ))}
@@ -490,7 +491,9 @@ function Main() {
                 ? 'Could not load jobs. Pull down to try again.'
                 : tab === 'all'
                   ? 'No openings match these filters.'
-                  : `Nothing ${tab} yet.`}
+                  : tab === 'hidden'
+                    ? 'Nothing marked unrelated. Tap “Unrelated” on a job to move it here, out of Openings.'
+                    : `Nothing ${tab} yet.`}
             </Text>
           )
         }
@@ -535,7 +538,7 @@ const s = StyleSheet.create({
   tabs: { flexDirection: 'row', marginHorizontal: 16, marginTop: 8, backgroundColor: C.line, borderRadius: 10, padding: 3 },
   tab: { flex: 1, paddingVertical: 7, borderRadius: 8, alignItems: 'center' },
   tabActive: { backgroundColor: C.card },
-  tabText: { color: C.muted, fontWeight: '600' },
+  tabText: { color: C.muted, fontWeight: '600', fontSize: 13 },
   tabTextActive: { color: C.text },
   search: { marginHorizontal: 16, marginTop: 10, backgroundColor: C.card, borderRadius: 10, paddingHorizontal: 12, paddingVertical: 9, fontSize: 15, color: C.text, borderWidth: 1, borderColor: C.line },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, paddingHorizontal: 16, paddingTop: 10, paddingBottom: 4 },

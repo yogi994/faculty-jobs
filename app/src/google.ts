@@ -46,3 +46,9 @@ export async function googleSignOut() {
   setup();
   await GoogleSignin.signOut();
 }
+
+// The phone app attaches files through its own mail composer; no Gmail access needed.
+export async function gmailToken(_interactive: boolean): Promise<string | null> {
+  return null;
+}
+export function forgetGmailToken() {}

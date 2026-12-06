@@ -5,6 +5,7 @@ import type Anthropic from '@anthropic-ai/sdk';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { jsPDF } from 'jspdf';
 import { Job } from './config';
+import { forgetGmailToken, gmailToken, googleEmail } from './google';
 
 export const isWeb = true;
 export const keyStoredWhere = 'only in this browser (local storage)';
@@ -121,7 +122,7 @@ export async function makeLetterPdf(letter: string, _html: string, fileName: str
   return uri;
 }
 
-export type EmailResult = { mode: 'composer' | 'shared' | 'gmail'; gmailUrl?: string };
+export type EmailResult = { mode: 'composer' | 'shared' | 'gmail' | 'draft'; gmailUrl?: string };
 
 function download(blob: Blob, name: string) {
   const a = document.createElement('a');
@@ -130,6 +131,52 @@ function download(blob: Blob, name: string) {
   document.body.appendChild(a);
   a.click();
   a.remove();
+}
+
+class GmailAuthError extends Error {}
+
+const b64 = (buf: ArrayBuffer) => {
+  let bin = '';
+  const bytes = new Uint8Array(buf);
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+};
+const b64Text = (t: string) => b64(new TextEncoder().encode(t).buffer as ArrayBuffer);
+const wrap = (x: string) => x.replace(/.{1,76}/g, '$&\r\n');
+// Non-ASCII subject or file names (e.g. "–") need RFC 2047 encoding.
+const header = (t: string) => (/^[\x20-\x7e]*$/.test(t) ? t : `=?UTF-8?B?${b64Text(t)}?=`);
+
+async function gmailDraft(token: string, to: string[], subject: string, body: string, files: globalThis.File[]): Promise<EmailResult> {
+  const boundary = `fj${Date.now().toString(36)}${Math.random().toString(36).slice(2)}`;
+  const parts = [
+    `--${boundary}\r\nContent-Type: text/plain; charset="UTF-8"\r\nContent-Transfer-Encoding: base64\r\n\r\n${wrap(b64Text(body))}`,
+    ...(await Promise.all(
+      files.map(async (f) => {
+        const name = header(f.name);
+        return `--${boundary}\r\nContent-Type: application/pdf; name="${name}"\r\nContent-Disposition: attachment; filename="${name}"\r\nContent-Transfer-Encoding: base64\r\n\r\n${wrap(b64(await f.arrayBuffer()))}`;
+      }),
+    )),
+  ];
+  const mime = [
+    ...(to.length ? [`To: ${to.join(', ')}`] : []),
+    `Subject: ${header(subject)}`,
+    'MIME-Version: 1.0',
+    `Content-Type: multipart/mixed; boundary="${boundary}"`,
+    '',
+    parts.join('\r\n') + `\r\n--${boundary}--`,
+  ].join('\r\n');
+  const raw = b64Text(mime).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  const r = await fetch('https://gmail.googleapis.com/gmail/v1/users/me/drafts', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ message: { raw } }),
+  });
+  if (r.status === 401 || r.status === 403) throw new GmailAuthError(`Gmail refused (${r.status})`);
+  if (!r.ok) throw new Error(`Gmail could not save the draft (${r.status}).`);
+  const d = await r.json();
+  const who = googleEmail();
+  const url = `https://mail.google.com/mail/${who ? `?authuser=${encodeURIComponent(who)}` : ''}#drafts?compose=${d.message?.id ?? ''}`;
+  return { mode: 'draft', gmailUrl: url };
 }
 
 // A web page can't attach files to an email by itself. On phones the share
@@ -145,6 +192,16 @@ export async function composeEmail(opts: {
   const files = await Promise.all(
     opts.attachments.map(async (a) => new globalThis.File([await blobFor(a.uri)], a.name, { type: 'application/pdf' })),
   );
+  // Best route: a Gmail draft with the PDFs really attached.
+  const token = await gmailToken(false);
+  if (token) {
+    try {
+      return await gmailDraft(token, opts.to, opts.subject, opts.body, files);
+    } catch (e) {
+      if (e instanceof GmailAuthError) forgetGmailToken();
+      else throw e;
+    }
+  }
   const mobile = /Android|iPhone|iPad/i.test(navigator.userAgent);
   if (mobile && navigator.canShare?.({ files })) {
     try {

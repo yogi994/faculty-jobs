@@ -45,7 +45,7 @@ Write from the attached resume only. Never invent publications, degrees, awards,
 
 The letter:
 - Formal Indian academic register, first person, addressed to the appropriate authority (e.g. "The Registrar" or "The Chairperson, Selection Committee") at the institution, with the post and advertisement number in a subject line when known.
-- 350-450 words, four or five paragraphs: the post applied for; qualifications and eligibility (PhD, NET/JRF and anything the notice specifically requires); teaching experience matched to the subjects the post needs; research matched to the department's areas; a short close offering to attend an interview.
+- 230-280 words (it is the email body and is read on a phone), four short paragraphs of at most 70 words each; leave paper titles, conference names and course lists beyond two or three to the attached CV: the post applied for; qualifications and eligibility (PhD, NET/JRF and anything the notice specifically requires); teaching experience matched to the subjects the post needs; research matched to the department's areas; a short close offering to attend an interview.
 - Plain text with blank lines between paragraphs. No markdown, no bullet points, no placeholders like [Date] — leave the date out entirely. End with "Yours sincerely," and the candidate's name and contact details as given in the resume.
 
 Also write an email subject line ("Application for the post of ... - Advt. No. ..." when an advertisement number is known) and a 3-4 sentence email body that says the cover letter and CV are attached, signed with the candidate's name.`;

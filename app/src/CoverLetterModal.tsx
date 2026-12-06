@@ -4,6 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Job } from './config';
 import { adFacts } from './adFacts';
 import { CoverLetter, CoverLetterError, generateCoverLetter, letterAsEmail, letterPdf, loadLetters, saveLetter, scoreSheetPdf } from './coverLetter';
+import { gmailToken, googleConfigured } from './google';
 import { composeEmail, EmailResult, isWeb } from './platform';
 import { contactFor, loadApiKey, Resume, resumeFile } from './resumes';
 import { ruleCoverLetter } from './ruleLetter';
@@ -121,6 +122,9 @@ export function CoverLetterModal({
     if (!resume) return;
     setError(null);
     try {
+      // On the website, Gmail permission is asked right at the tap (pop-ups
+      // need one) so the PDFs can go into a real Gmail draft.
+      if (isWeb && googleConfigured) await gmailToken(true).catch(() => null);
       await saveLetter(draft());
       setProgress('Preparing the email…');
       setStage('working');
@@ -260,7 +264,19 @@ export function CoverLetterModal({
 
             {stage === 'sent' && (
               <View style={s.done}>
-                {sent?.mode === 'gmail' ? (
+                {sent?.mode === 'draft' ? (
+                  <>
+                    <Text style={s.doneTitle}>Saved in Gmail Drafts, with attachments</Text>
+                    <Text style={s.muted}>
+                      The draft has the address, subject, cover letter and {[attachPdf && 'letter PDF', resume?.fileName ?? 'resume', attachScore && 'score sheet'].filter(Boolean).join(', ')} attached. Open it, check it and press Send.
+                    </Text>
+                    {!!sent.gmailUrl && (
+                      <Pressable onPress={() => Linking.openURL(sent.gmailUrl!)} style={[s.primary, { marginTop: 12 }]}>
+                        <Text style={s.primaryText}>Open the draft in Gmail ↗</Text>
+                      </Pressable>
+                    )}
+                  </>
+                ) : sent?.mode === 'gmail' ? (
                   <>
                     <Text style={s.doneTitle}>{attachPdf || attachScore ? 'PDFs downloaded' : 'Resume downloaded'}</Text>
                     <Text style={s.muted}>

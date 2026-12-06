@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:01:08.457Z",
+  "updatedAt": "2026-12-06T22:46:48.755Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -11,7 +11,7 @@
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 50
+      "count": 51
     },
     "facultyFeeds": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "googleNews": {
       "ok": true,
-      "count": 549
+      "count": 564
     }
   },
   "jobs": [

@@ -2,7 +2,9 @@ import Anthropic from '@anthropic-ai/sdk';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Job } from './config';
 import { isWeb, makeLetterPdf, noticeBlock, readBase64 } from './platform';
-import { Resume, resumeFile } from './resumes';
+import { scoreSheet, tableFor } from './apiScore';
+import { institutionName, PROFILE } from './ruleLetter';
+import { loadScoreInputs, Resume, resumeFile } from './resumes';
 
 export type CoverLetter = {
   jobId: string;
@@ -181,4 +183,14 @@ export async function letterPdf(letter: string, job: Job): Promise<{ uri: string
   const org = (job.institution?.name || job.org || 'Application').replace(/[^\w ]+/g, '').trim().replace(/\s+/g, '_').slice(0, 50);
   const name = `Cover_Letter_${org || 'Application'}.pdf`;
   return { uri: await makeLetterPdf(letter, html, name), name };
+}
+
+// The UGC academic score sheet for this job, as a PDF to attach.
+export async function scoreSheetPdf(job: Job): Promise<{ uri: string; name: string; total: number; table: string }> {
+  const inst = institutionName(job);
+  const table = tableFor(inst);
+  const sheet = scoreSheet(await loadScoreInputs(), table, PROFILE.name, job.title.length < 90 ? job.title : 'Assistant Professor', inst);
+  const org = inst.replace(/[^\w ]+/g, '').trim().replace(/\s+/g, '_').slice(0, 50) || 'Application';
+  const name = `Academic_Score_Sheet_${org}.pdf`;
+  return { uri: await makeLetterPdf(sheet.text, sheet.html, name), name, total: sheet.total, table };
 }

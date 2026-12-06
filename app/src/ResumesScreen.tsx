@@ -1,15 +1,16 @@
 import { useEffect, useState } from 'react';
 import { Linking, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { keyStoredWhere, previewPdf } from './platform';
+import { academicScore, ScoreInputs } from './apiScore';
 import { DriveFolderSection } from './DriveFolder';
-import { addResume, contactInResume, loadApiKey, loadContact, saveContact, removeResume, renameResume, Resume, saveApiKey } from './resumes';
+import { addResume, contactInResume, saveScoreInputs, loadApiKey, loadContact, saveContact, removeResume, renameResume, Resume, saveApiKey } from './resumes';
 
 const C = { text: '#1B1F24', muted: '#667085', line: '#E4E7EC', accent: '#1F4E79', accentSoft: '#E3ECF5', green: '#1E7B4F', red: '#B42318', card: '#FFFFFF' };
 
 const kb = (n: number) => (n > 1024 * 1024 ? `${(n / 1024 / 1024).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
 
 export function ResumesScreen({
-  resumes, driveResumes, defaultId, onChange, onDriveChange, onDefault,
+  resumes, driveResumes, defaultId, onChange, onDriveChange, onDefault, scoreInputs, onScoreInputs,
 }: {
   resumes: Resume[]; // added from this device
   driveResumes: Resume[]; // in her Google Drive folder
@@ -17,6 +18,8 @@ export function ResumesScreen({
   onChange: (r: Resume[]) => void;
   onDriveChange: (r: Resume[]) => void;
   onDefault: (id: string) => void;
+  scoreInputs: ScoreInputs;
+  onScoreInputs: (i: ScoreInputs) => void;
 }) {
   const [error, setError] = useState<string | null>(null);
   const [editing, setEditing] = useState<string | null>(null);
@@ -128,6 +131,8 @@ export function ResumesScreen({
         </Pressable>
       )}
 
+      <ScoreEditor inputs={scoreInputs} onChange={(i) => { onScoreInputs(i); saveScoreInputs(i); }} />
+
       <Text style={[s.h2, { marginTop: 28 }]}>Contact details for letters</Text>
       <Text style={s.help}>
         {found.phone || found.email
@@ -200,3 +205,60 @@ const s = StyleSheet.create({
   secondaryText: { color: C.accent, fontWeight: '700' },
   error: { color: C.red, marginVertical: 8 },
 });
+
+// Her figures for the UGC academic score sheet, prefilled from the CV.
+function ScoreEditor({ inputs, onChange }: { inputs: ScoreInputs; onChange: (i: ScoreInputs) => void }) {
+  const [open, setOpen] = useState(false);
+  const uni = academicScore(inputs, '3A');
+  const col = academicScore(inputs, '3B');
+  const num = (v: string, fallback: number) => {
+    const n = parseFloat(v);
+    return Number.isFinite(n) ? n : fallback;
+  };
+  const field = (label: string, value: string, commit: (v: string) => void, hint?: string, numeric = true) => (
+    <Field key={label} label={hint ? `${label} · ${hint}` : label} value={value} commit={commit} numeric={numeric} />
+  );
+  return (
+    <View style={{ marginTop: 28 }}>
+      <Text style={s.h2}>UGC academic score (API sheet)</Text>
+      <Text style={s.help}>
+        Universities (Table 3A): {uni.total}/100 · Colleges (Table 3B): {col.total}/100. Used only to shortlist for interview (UGC Regulations 2018).
+      </Text>
+      <Pressable onPress={() => setOpen((v) => !v)} hitSlop={6}>
+        <Text style={s.link}>{open ? '▾ Hide figures' : '▸ Check or edit her figures'}</Text>
+      </Pressable>
+      {open && (
+        <View>
+          {field('B.Com %', String(inputs.graduationPct), (v) => onChange({ ...inputs, graduationPct: num(v, inputs.graduationPct) }))}
+          {field('M.Com %', String(inputs.pgPct), (v) => onChange({ ...inputs, pgPct: num(v, inputs.pgPct) }))}
+          {field('Papers in peer-reviewed / UGC-listed journals', String(inputs.papers), (v) => onChange({ ...inputs, papers: Math.max(0, Math.round(num(v, inputs.papers))) }), '2 marks each')}
+          {field('Regular teaching since (YYYY-MM-DD)', inputs.teachingSince, (v) => /^\d{4}-\d{2}-\d{2}$/.test(v) && onChange({ ...inputs, teachingSince: v }), undefined, false)}
+          <Text style={[s.help, { marginTop: 8 }]}>Awards</Text>
+          <View style={{ flexDirection: 'row', gap: 16 }}>
+            {([[null, 'None'], ['state', 'State'], ['national', 'National / Intl']] as const).map(([v, label]) => (
+              <Pressable key={label} onPress={() => onChange({ ...inputs, awards: v })} hitSlop={6}>
+                <Text style={[s.link, inputs.awards !== v && { color: C.muted }]}>{inputs.awards === v ? '● ' : '○ '}{label}</Text>
+              </Pressable>
+            ))}
+          </View>
+          <View style={{ marginTop: 10 }}>
+            {uni.rows.map((r, i) => (
+              <Text key={r.item} style={s.help}>{r.item}: {r.claim} → {r.points}/{r.max} (colleges {col.rows[i].points}/{col.rows[i].max})</Text>
+            ))}
+          </View>
+        </View>
+      )}
+    </View>
+  );
+}
+
+// Text field that saves when she leaves it, so a value can be cleared and retyped.
+function Field({ label, value, commit, numeric }: { label: string; value: string; commit: (v: string) => void; numeric: boolean }) {
+  const [text, setText] = useState(value);
+  return (
+    <View style={{ marginTop: 8 }}>
+      <Text style={s.help}>{label}</Text>
+      <TextInput style={s.input} value={text} onChangeText={setText} onBlur={() => commit(text)} onSubmitEditing={() => commit(text)} keyboardType={numeric ? 'decimal-pad' : 'default'} />
+    </View>
+  );
+}

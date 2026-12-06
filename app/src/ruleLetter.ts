@@ -72,7 +72,7 @@ export const AREA_RX: Record<Area, RegExp> = {
   management: /\bmanagement\b|\bmba\b|\bbba\b|business administration|management studies/gi,
 };
 
-const AREA_LABEL: Record<Area, string> = {
+export const AREA_LABEL: Record<Area, string> = {
   finance: 'Finance', accounting: 'Accounting', governance: 'Corporate Governance and Business Law',
   hr: 'Human Resource Management and Organisational Behaviour', marketing: 'Marketing', operations: 'Operations Management',
   analytics: 'Business Analytics', economics: 'Economics', strategy: 'Strategy and Entrepreneurship', it: 'Information Systems',
@@ -80,7 +80,7 @@ const AREA_LABEL: Record<Area, string> = {
 };
 
 // How well her record fits each area.
-const FIT: Record<Area, 'strong' | 'partial' | 'weak'> = {
+export const FIT: Record<Area, 'strong' | 'partial' | 'weak'> = {
   finance: 'strong', accounting: 'strong', governance: 'strong', commerce: 'strong',
   management: 'partial', hr: 'partial', analytics: 'partial', strategy: 'partial',
   marketing: 'weak', operations: 'weak', economics: 'weak', it: 'weak',
@@ -139,7 +139,7 @@ export const REQ_LABEL: Record<Req, string> = {
 };
 
 // Requirements her CV can't honestly answer. The letter never claims them.
-const GAPS: Req[] = ['industry', 'indexed', 'grants', 'industryLinks', 'mdp'];
+export const GAPS: Req[] = ['industry', 'indexed', 'grants', 'industryLinks', 'mdp'];
 
 const years = (since: Date, now: Date) => (now.getTime() - since.getTime()) / (365.25 * 86400000);
 const AP_SINCE = new Date('2024-01-01');
@@ -193,7 +193,11 @@ export function analyzeAd(job: Pick<Job, 'title'> & Partial<Job>): AdAnalysis {
   areas.unshift(chosen);
 
   const reqs = (Object.keys(REQ_RX) as Req[]).filter((r) => REQ_RX[r].test(all));
-  const exp = body.match(/(\d{1,2})\+? ?(?:-|to)? ?\d*\+? ?years?[^.]{0,50}(?:teaching|experience)/i);
+  // Lowest stated years ("3–6 years" → 3), skipping figures meant for
+  // industry practitioners or guest / visiting faculty.
+  const exp = [...body.matchAll(/(\d{1,2})\+? ?(?:-|–|—|to)? ?\d*\+? ?years?[^.]{0,50}(?:teaching|experience)/gi)].find(
+    (m) => !/industry practitioners?|professionals? from industry|guest|visiting|adjunct|professor of practice/i.test(body.slice(Math.max(0, m.index! - 80), m.index!)),
+  );
   const sw = ['SPSS', 'SmartPLS', 'NVivo', 'Excel', 'Python', 'R', 'Stata', 'EViews', 'Tableau', 'Power BI', 'AMOS'].filter((s) =>
     new RegExp(s === 'R' ? '\\bR\\b(?: programming| software| studio)' : `\\b${s.replace(' ', ' ?')}\\b`, 'i').test(all),
   );
@@ -203,7 +207,7 @@ export function analyzeAd(job: Pick<Job, 'title'> & Partial<Job>): AdAnalysis {
     !!job.official ||
     /central university|state university|government|govt\.?|\baided\b|public service commission|\bpsc\b|ugc[- ]funded|university of delhi|delhi university/i.test(all);
   // Ads often hire at several levels; she applies as Assistant Professor whenever that level is open.
-  const lvl = /\bassistant\s*prof|asst\.?\s*prof/i.test(`${title}\n${body}`)
+  const lvl = /\bassistant\s*(?:\/\s*associate\s*)?prof|asst\.?\s*prof/i.test(`${title}\n${body}`)
     ? 'assistant'
     : /associate\s*prof/i.test(title)
       ? 'associate'

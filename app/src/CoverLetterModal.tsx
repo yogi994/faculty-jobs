@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react';
 import { ActivityIndicator, Switch, KeyboardAvoidingView, Linking, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Job } from './config';
-import { CoverLetter, CoverLetterError, generateCoverLetter, letterAsEmail, letterPdf, loadLetters, saveLetter } from './coverLetter';
+import { adFacts } from './adFacts';
+import { CoverLetter, CoverLetterError, generateCoverLetter, letterAsEmail, letterPdf, loadLetters, saveLetter, scoreSheetPdf } from './coverLetter';
 import { composeEmail, EmailResult, isWeb } from './platform';
 import { contactFor, loadApiKey, Resume, resumeFile } from './resumes';
 import { ruleCoverLetter } from './ruleLetter';
@@ -31,6 +32,8 @@ export function CoverLetterModal({
   const [emailBody, setEmailBody] = useState('');
   // The letter goes in the email itself; a PDF copy only if the ad asks for one.
   const [attachPdf, setAttachPdf] = useState(false);
+  // UGC academic score sheet, on by default when the ad asks for it.
+  const [attachScore, setAttachScore] = useState(false);
   const [letter, setLetter] = useState('');
   const [usedNotice, setUsedNotice] = useState<boolean | null>(null);
   const [hasKey, setHasKey] = useState(true);
@@ -47,6 +50,7 @@ export function CoverLetterModal({
       setNotes('');
       setUsedNotice(null);
       setCheck(null);
+      setAttachScore(adFacts(job).apiAsked);
       const d = all[job.id];
       const fallback = resumes.find((r) => r.id === defaultResumeId)?.id ?? resumes[0]?.id ?? null;
       if (d) {
@@ -125,7 +129,7 @@ export function CoverLetterModal({
         to: to.trim() ? to.split(/[,;\s]+/).filter(Boolean) : [],
         subject,
         body: letterAsEmail(letter),
-        attachments: attachPdf ? [await letterPdf(letter, job), cv] : [cv],
+        attachments: [...(attachPdf ? [await letterPdf(letter, job)] : []), cv, ...(attachScore ? [await scoreSheetPdf(job)] : [])],
       });
       setSent(result);
       setStage('sent');
@@ -238,7 +242,11 @@ export function CoverLetterModal({
                   <Switch value={attachPdf} onValueChange={setAttachPdf} />
                   <Text style={[s.small, { flex: 1, marginTop: 0 }]}>Also attach the letter as a PDF (only if the ad asks for a cover letter document)</Text>
                 </View>
-                <Text style={s.small}>Attachment{attachPdf ? 's' : ''}: {attachPdf ? 'cover letter PDF + ' : ''}{resume?.fileName ?? 'resume'}</Text>
+                <View style={[s.row, { alignItems: 'center', marginTop: 10 }]}>
+                  <Switch value={attachScore} onValueChange={setAttachScore} />
+                  <Text style={[s.small, { flex: 1, marginTop: 0 }]}>Attach the UGC academic score (API) sheet{adFacts(job).apiAsked ? ' (this ad asks for it)' : ''}</Text>
+                </View>
+                <Text style={s.small}>Attachments: {[attachPdf && 'cover letter PDF', resume?.fileName ?? 'resume', attachScore && 'academic score sheet'].filter(Boolean).join(' + ')}</Text>
                 <View style={s.row}>
                   <Pressable onPress={hasKey ? generate : writeFromRules} style={s.secondary} accessibilityRole="button">
                     <Text style={s.secondaryText}>{hasKey ? '✨ Claude' : '↻ Reset'}</Text>
@@ -254,9 +262,9 @@ export function CoverLetterModal({
               <View style={s.done}>
                 {sent?.mode === 'gmail' ? (
                   <>
-                    <Text style={s.doneTitle}>{attachPdf ? 'Both PDFs downloaded' : 'Resume downloaded'}</Text>
+                    <Text style={s.doneTitle}>{attachPdf || attachScore ? 'PDFs downloaded' : 'Resume downloaded'}</Text>
                     <Text style={s.muted}>
-                      Open Gmail below: the address, subject and cover letter are filled in. Drag the downloaded {attachPdf ? `PDFs (Cover_Letter_….pdf and ${resume?.fileName})` : `resume (${resume?.fileName})`} into
+                      Open Gmail below: the address, subject and cover letter are filled in. Drag the downloaded {attachPdf || attachScore ? 'PDFs' : `resume (${resume?.fileName})`} into
                       the message, then send it or close it to keep it as a draft.
                     </Text>
                     {!!sent.gmailUrl && (
@@ -267,7 +275,7 @@ export function CoverLetterModal({
                   </>
                 ) : sent?.mode === 'shared' ? (
                   <>
-                    <Text style={s.doneTitle}>{attachPdf ? 'Both PDFs shared' : 'Resume shared'}</Text>
+                    <Text style={s.doneTitle}>{attachPdf || attachScore ? 'PDFs shared' : 'Resume shared'}</Text>
                     <Text style={s.muted}>In Gmail, add the address ({to.trim() || 'from the notice'}) and subject, then send or keep it as a draft.</Text>
                   </>
                 ) : (

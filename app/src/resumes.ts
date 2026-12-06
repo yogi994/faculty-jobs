@@ -1,4 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { DEFAULT_INPUTS, ScoreInputs } from './apiScore';
 import { drivePdf, DriveFolder, listPdfs } from './drive';
 import { driveToken } from './google';
 import { contactFromPdf } from './pdfContact';
@@ -25,6 +26,7 @@ const KEYS = {
   contact: 'letter-contact',
   driveFolder: 'drive-folder',
   driveList: 'drive-resumes',
+  scoreInputs: 'score-inputs',
 };
 
 export async function loadResumes(): Promise<Resume[]> {
@@ -162,3 +164,13 @@ export async function contactFor(r: Resume | null): Promise<Contact> {
   const [typed, found] = await Promise.all([loadContact(), contactInResume(r)]);
   return { phone: typed.phone || found.phone, email: typed.email || found.email };
 }
+
+// Her inputs for the UGC academic score sheet (defaults from her CV).
+export async function loadScoreInputs(): Promise<ScoreInputs> {
+  try {
+    return { ...DEFAULT_INPUTS, ...JSON.parse((await AsyncStorage.getItem(KEYS.scoreInputs)) ?? '{}') };
+  } catch {
+    return DEFAULT_INPUTS;
+  }
+}
+export const saveScoreInputs = (i: ScoreInputs) => AsyncStorage.setItem(KEYS.scoreInputs, JSON.stringify(i));

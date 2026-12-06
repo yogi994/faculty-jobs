@@ -1,5 +1,5 @@
 import { StatusBar } from 'expo-status-bar';
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { FlatList, Linking, Platform, Pressable, RefreshControl, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { Institution, Job, REGIONS, Region, Seats } from './src/config';
@@ -9,7 +9,13 @@ import { JobStatus, loadJobs, loadStatuses, markOpened, saveStatuses } from './s
 import { CoverLetterModal } from './src/CoverLetterModal';
 import { ResumesScreen } from './src/ResumesScreen';
 import { driveToken } from './src/google';
-import { loadDefaultResumeId, loadDriveFolder, loadDriveResumes, loadResumes, refreshDriveResumes, Resume, saveDefaultResumeId } from './src/resumes';
+import { loadDefaultResumeId, loadDriveFolder, loadDriveResumes, loadResumes, loadScoreInputs, refreshDriveResumes, Resume, saveDefaultResumeId } from './src/resumes';
+import { DEFAULT_INPUTS, ScoreInputs } from './src/apiScore';
+import { ApplicationsScreen } from './src/ApplicationsScreen';
+import { Fit, fitOf } from './src/fit';
+import { ApplyChecklist, Deadlines, FitBadge, PlaceAndPay } from './src/JobExtras';
+import { scheduleDeadlineReminders } from './src/reminders';
+import { Application, loadApplications, loadChecklists, removeApplication, saveChecklists, startApplication, updateApplication } from './src/tracker';
 
 type Tab = 'all' | 'saved' | 'applied' | 'resumes';
 
@@ -113,8 +119,11 @@ function InstitutionPanel({ inst }: { inst: Institution }) {
 }
 
 function JobCard({
-  job, status, isNew, onStatus, onPdf, onCoverLetter,
-}: { job: Job; status?: JobStatus; isNew: boolean; onStatus: (st: JobStatus | null) => void; onPdf: (url: string) => void; onCoverLetter: () => void }) {
+  job, status, isNew, onStatus, onPdf, onCoverLetter, fit, checked, onToggleDoc, scoreInputs, onError,
+}: {
+  job: Job; status?: JobStatus; isNew: boolean; onStatus: (st: JobStatus | null) => void; onPdf: (url: string) => void; onCoverLetter: () => void;
+  fit: Fit; checked: string[]; onToggleDoc: (key: string) => void; scoreInputs: ScoreInputs; onError: (m: string) => void;
+}) {
   const pdfs = (job.notices?.length ? job.notices : /\.pdf(\?|$)/i.test(job.url) ? [{ url: job.url, inApp: true }] : []).slice(0, 2);
   const left = job.lastDate ? daysLeft(job.lastDate) : null;
   const [why, setWhy] = useState(false);
@@ -125,6 +134,7 @@ function JobCard({
   const tone = score === undefined ? null : score >= 75 ? 'good' : score >= 55 ? 'ok' : 'low';
   return (
     <Pressable style={s.card} onPress={() => Linking.openURL(job.url)} accessibilityHint="Opens the job notice">
+      <FitBadge fit={fit} />
       {score !== undefined && (
         <View style={s.scoreRow}>
           <Text style={[s.score, tone === 'good' ? s.scoreGood : tone === 'ok' ? s.scoreOk : s.scoreLow]}>{score}% match</Text>
@@ -171,11 +181,12 @@ function JobCard({
         </Pressable>
       )}
       {about && inst && <InstitutionPanel inst={inst} />}
+      <View style={{ marginTop: 8 }}><PlaceAndPay job={job} /></View>
+      <Deadlines job={job} />
+      <ApplyChecklist job={job} checked={checked} onToggle={onToggleDoc} scoreInputs={scoreInputs} onError={onError} />
       <View style={s.footer}>
-        <Text style={[s.meta, left !== null && left <= 5 && { color: C.red, fontWeight: '600' }]}>
-          {job.lastDate
-            ? `Last date ${fmt(job.lastDate)}${left !== null && left >= 0 ? ` · ${left === 0 ? 'today' : `${left}d left`}` : ' · closed'}`
-            : `Found ${fmt(job.firstSeen)}`}
+        <Text style={[s.meta, left !== null && left < 0 && { color: C.red }]}>
+          {left !== null && left < 0 ? 'Closed · ' : ''}Found {fmt(job.firstSeen)}
         </Text>
         <Text style={s.source}>{job.source}</Text>
       </View>
@@ -263,6 +274,15 @@ function Main() {
   const [driveResumes, setDriveResumes] = useState<Resume[]>([]);
   const [defaultResumeId, setDefaultResumeId] = useState<string | null>(null);
   const [letterJob, setLetterJob] = useState<Job | null>(null);
+  const [apps, setApps] = useState<Record<string, Application>>({});
+  const [checklists, setChecklists] = useState<Record<string, string[]>>({});
+  const [scoreInputs, setScoreInputs] = useState<ScoreInputs>(DEFAULT_INPUTS);
+  const [hideIneligible, setHideIneligible] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const appsRef = useRef(apps);
+  useEffect(() => {
+    appsRef.current = apps;
+  }, [apps]);
   // Drive folder CVs first, then any added from this device.
   const allResumes = useMemo(() => [...driveResumes, ...resumes], [driveResumes, resumes]);
 
@@ -281,6 +301,9 @@ function Main() {
   useEffect(() => {
     (async () => {
       setStatuses(await loadStatuses());
+      setApps(await loadApplications());
+      setChecklists(await loadChecklists());
+      setScoreInputs(await loadScoreInputs());
       setResumes(await loadResumes());
       setDriveResumes(await loadDriveResumes());
       setDefaultResumeId(await loadDefaultResumeId());
@@ -297,6 +320,8 @@ function Main() {
   }, [refresh]);
 
   const setStatus = useCallback((id: string, st: JobStatus | null) => {
+    const job = jobs.find((j) => j.id === id);
+    if (st === 'applied' && job) startApplication(appsRef.current, job).then(setApps);
     setStatuses((prev) => {
       const next = { ...prev };
       if (st) next[id] = st;
@@ -304,7 +329,26 @@ function Main() {
       saveStatuses(next);
       return next;
     });
+  }, [jobs]);
+
+  // Fit verdict for every job (cheap rules, recomputed when the list changes).
+  const fits = useMemo(() => Object.fromEntries(jobs.map((j) => [j.id, fitOf(j)])) as Record<string, Fit>, [jobs]);
+
+  const toggleDoc = useCallback((jobId: string, key: string) => {
+    setChecklists((prev) => {
+      const cur = prev[jobId] ?? [];
+      const next = { ...prev, [jobId]: cur.includes(key) ? cur.filter((k) => k !== key) : [...cur, key] };
+      saveChecklists(next);
+      return next;
+    });
   }, []);
+
+  // Phone reminders for saved jobs and open applications.
+  useEffect(() => {
+    const saved = jobs.filter((j) => statuses[j.id] === 'saved').map((job) => ({ job }));
+    const open = Object.values(apps).filter((a) => !['rejected', 'withdrawn', 'offer'].includes(a.stage)).map((a) => ({ job: jobs.find((j) => j.id === a.jobId) ?? a.job, interviewDate: a.interviewDate }));
+    scheduleDeadlineReminders([...saved, ...open]);
+  }, [jobs, statuses, apps]);
 
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -316,14 +360,15 @@ function Main() {
       if (regions.length && !regions.includes(j.region)) return false;
       if (commerceOnly && !j.subjectMatch) return false;
       if (topOnly && !j.preferred) return false;
+      if (hideIneligible && fits[j.id]?.verdict === 'no') return false;
       if (q && !`${j.title} ${j.org} ${j.qualification ?? ''}`.toLowerCase().includes(q)) return false;
       return true;
     });
     return sort === 'match' ? [...list].sort((a, b) => (b.matchScore ?? 0) - (a.matchScore ?? 0)) : list;
-  }, [jobs, statuses, tab, regions, commerceOnly, topOnly, query, sort]);
+  }, [jobs, statuses, tab, regions, commerceOnly, topOnly, query, sort, hideIneligible, fits]);
 
   const newCount = lastOpened ? jobs.filter((j) => j.firstSeen > lastOpened && statuses[j.id] !== 'hidden').length : 0;
-  const activeCount = regions.length + (commerceOnly ? 1 : 0) + (topOnly ? 1 : 0) + (query.trim() ? 1 : 0);
+  const activeCount = regions.length + (commerceOnly ? 1 : 0) + (topOnly ? 1 : 0) + (hideIneligible ? 1 : 0) + (query.trim() ? 1 : 0);
   const toggleRegion = (r: Region) => setRegions((p) => (p.includes(r) ? p.filter((x) => x !== r) : [...p, r]));
 
   return (
@@ -354,7 +399,18 @@ function Main() {
         ))}
       </View>
 
-      {tab === 'resumes' ? (
+      {error && (
+        <Pressable onPress={() => setError(null)}>
+          <Text style={s.notifOff}>{error} (tap to close)</Text>
+        </Pressable>
+      )}
+      {tab === 'applied' ? (
+        <ApplicationsScreen
+          apps={apps}
+          onUpdate={async (id, p) => setApps(await updateApplication(appsRef.current, id, p))}
+          onRemove={async (id) => { setApps(await removeApplication(appsRef.current, id)); setStatus(id, null); }}
+        />
+      ) : tab === 'resumes' ? (
         <ResumesScreen
           resumes={resumes}
           driveResumes={driveResumes}
@@ -362,6 +418,8 @@ function Main() {
           onChange={setResumes}
           onDriveChange={setDriveResumes}
           onDefault={(id) => { setDefaultResumeId(id); saveDefaultResumeId(id); }}
+          scoreInputs={scoreInputs}
+          onScoreInputs={setScoreInputs}
         />
       ) : (
       <>
@@ -391,6 +449,7 @@ function Main() {
             ))}
             <Chip label="Commerce / Mgmt" active={commerceOnly} onPress={() => setCommerceOnly((v) => !v)} />
             <Chip label="Top institutions" active={topOnly} onPress={() => setTopOnly((v) => !v)} />
+            <Chip label="Hide not eligible" active={hideIneligible} onPress={() => setHideIneligible((v) => !v)} />
           </View>
         </>
       )}
@@ -417,6 +476,11 @@ function Main() {
             onStatus={(st) => setStatus(item.id, st)}
             onPdf={(url) => setPdf({ url, title: item.org || item.title })}
             onCoverLetter={() => setLetterJob(item)}
+            fit={fits[item.id]}
+            checked={checklists[item.id] ?? []}
+            onToggleDoc={(key) => toggleDoc(item.id, key)}
+            scoreInputs={scoreInputs}
+            onError={setError}
           />
         )}
         ListEmptyComponent={

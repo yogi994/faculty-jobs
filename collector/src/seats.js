@@ -320,6 +320,8 @@ function pickInline(text) {
   return { subjects };
 }
 
+const SEATS_BUDGET_MS = 7 * 60 * 1000;
+
 export async function addSeats(jobs) {
   let cache = {};
   try {
@@ -327,11 +329,21 @@ export async function addSeats(jobs) {
   } catch {}
   const dir = await mkdtemp(join(tmpdir(), 'seats-'));
   let checked = 0;
+  let deferred = 0;
+  // Reading notices is slow (downloads, OCR). Stop after a time budget and
+  // save, so a large catch-up spreads over several runs instead of the whole
+  // run being cancelled at the job limit. Ads never read before go first.
+  const started = Date.now();
+  const order = [...jobs].sort((a, b) => (cache[a.id] ? 1 : 0) - (cache[b.id] ? 1 : 0));
   try {
-    for (const job of jobs) {
+    for (const job of order) {
       const c = cache[job.id];
       // Entries from before ad text was kept are re-read once.
       if (c && 'adText' in c && Date.now() - new Date(c.checkedAt).getTime() < RECHECK_DAYS * 86400000) continue;
+      if (Date.now() - started > SEATS_BUDGET_MS) {
+        deferred++;
+        continue;
+      }
       try {
         cache[job.id] = { checkedAt: new Date().toISOString(), ...(await seatsFor(job, dir)) };
         checked++;
@@ -345,7 +357,7 @@ export async function addSeats(jobs) {
   const ids = new Set(jobs.map((j) => j.id));
   for (const id of Object.keys(cache)) if (!ids.has(id)) delete cache[id];
   await writeFile(CACHE_FILE, JSON.stringify(cache, null, 2) + '\n');
-  console.log(`Seats: checked ${checked} ads.`);
+  console.log(`Seats: checked ${checked} ads${deferred ? `, ${deferred} left for the next run` : ''}.`);
   // Official notification PDFs, which the app can show inside it.
   return jobs.map((j) => ({
     ...j,

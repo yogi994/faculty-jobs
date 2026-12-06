@@ -14,7 +14,11 @@ export type CoverLetter = {
   emailBody: string; // short note that goes in the email itself
   letter: string; // the cover letter, attached as a PDF
   createdAt: string;
+  template?: number; // letter format it was written with; older drafts are offered a rewrite
 };
+
+// Bump when the letter format changes (2 = the shorter, ~240-word letter).
+export const LETTER_FORMAT = 2;
 
 const KEY = 'cover-letters';
 

@@ -3,7 +3,7 @@ import { ActivityIndicator, Switch, KeyboardAvoidingView, Linking, Modal, Platfo
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Job } from './config';
 import { adFacts } from './adFacts';
-import { CoverLetter, CoverLetterError, generateCoverLetter, letterAsEmail, letterPdf, loadLetters, saveLetter, scoreSheetPdf } from './coverLetter';
+import { CoverLetter, CoverLetterError, generateCoverLetter, LETTER_FORMAT, letterAsEmail, letterPdf, loadLetters, saveLetter, scoreSheetPdf } from './coverLetter';
 import { gmailToken, googleConfigured } from './google';
 import { composeEmail, EmailResult, isWeb } from './platform';
 import { contactFor, loadApiKey, Resume, resumeFile } from './resumes';
@@ -39,6 +39,7 @@ export function CoverLetterModal({
   const [usedNotice, setUsedNotice] = useState<boolean | null>(null);
   const [hasKey, setHasKey] = useState(true);
   const [sent, setSent] = useState<EmailResult | null>(null);
+  const [template, setTemplate] = useState(LETTER_FORMAT);
   // What the ad asks for, from the rules: shown above the letter.
   const [check, setCheck] = useState<{ answered: string[]; gaps: string[]; warnings: string[] } | null>(null);
 
@@ -60,6 +61,7 @@ export function CoverLetterModal({
         setSubject(d.subject);
         setEmailBody(d.emailBody);
         setLetter(d.letter);
+        setTemplate(d.template ?? 1);
         setStage('review');
       } else {
         setResumeId(fallback);
@@ -67,6 +69,7 @@ export function CoverLetterModal({
         setSubject('');
         setEmailBody('');
         setLetter('');
+        setTemplate(LETTER_FORMAT);
         setStage('setup');
       }
     });
@@ -76,7 +79,7 @@ export function CoverLetterModal({
   const resume = resumes.find((r) => r.id === resumeId) ?? null;
 
   const draft = (): CoverLetter => ({
-    jobId: job.id, resumeId: resumeId ?? '', to: to.trim(), subject, emailBody, letter, createdAt: new Date().toISOString(),
+    jobId: job.id, resumeId: resumeId ?? '', to: to.trim(), subject, emailBody, letter, createdAt: new Date().toISOString(), template,
   });
 
   // Instant letter from the rules and her CV; no key, no cost.
@@ -90,7 +93,8 @@ export function CoverLetterModal({
     setLetter(r.letter);
     setUsedNotice(null);
     setCheck({ answered: r.answered, gaps: r.gaps, warnings: r.warnings });
-    await saveLetter({ ...draft(), subject: r.subject, emailBody: r.emailBody, letter: r.letter });
+    setTemplate(LETTER_FORMAT);
+    await saveLetter({ ...draft(), subject: r.subject, emailBody: r.emailBody, letter: r.letter, template: LETTER_FORMAT });
     setStage('review');
   };
 
@@ -109,7 +113,8 @@ export function CoverLetterModal({
       setEmailBody(out.emailBody);
       setLetter(out.letter);
       setUsedNotice(out.usedNotice);
-      await saveLetter({ ...draft(), subject: out.subject, emailBody: out.emailBody, letter: out.letter });
+      setTemplate(LETTER_FORMAT);
+      await saveLetter({ ...draft(), subject: out.subject, emailBody: out.emailBody, letter: out.letter, template: LETTER_FORMAT });
       setStage('review');
     } catch (e) {
       setError(e instanceof CoverLetterError ? e.message : `Something went wrong: ${e instanceof Error ? e.message : String(e)}`);
@@ -220,6 +225,14 @@ export function CoverLetterModal({
 
             {stage === 'review' && (
               <>
+                {template < LETTER_FORMAT && (
+                  <View style={s.notice}>
+                    <Text style={s.noticeText}>This draft was written in the older, longer format. The new letter is about 240 words, easier to read on a phone; paper titles are left to the CV.</Text>
+                    <Pressable onPress={writeFromRules} hitSlop={6} accessibilityRole="button">
+                      <Text style={[s.noticeText, { color: C.accent, fontWeight: '700', marginTop: 6 }]}>Rewrite in the new format (replaces this draft)</Text>
+                    </Pressable>
+                  </View>
+                )}
                 {check && (
                   <View style={s.check}>
                     <Text style={s.checkHead}>What this ad asks for</Text>

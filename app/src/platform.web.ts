@@ -148,8 +148,21 @@ const header = (t: string) => (/^[\x20-\x7e]*$/.test(t) ? t : `=?UTF-8?B?${b64Te
 
 async function gmailDraft(token: string, to: string[], subject: string, body: string, files: globalThis.File[]): Promise<EmailResult> {
   const boundary = `fj${Date.now().toString(36)}${Math.random().toString(36).slice(2)}`;
+  // Plain text alone makes Gmail break lines at ~70 characters when sending;
+  // an HTML copy flows to the reader's screen. No fonts or emphasis: it looks
+  // like an ordinary typed email.
+  const alt = `alt${boundary}`;
+  const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const html = `<div dir="ltr">${body
+    .trim()
+    .split(/\n\s*\n/)
+    .map((p) => `<p>${esc(p.trim()).replace(/\n/g, '<br>')}</p>`)
+    .join('')}</div>`;
   const parts = [
-    `--${boundary}\r\nContent-Type: text/plain; charset="UTF-8"\r\nContent-Transfer-Encoding: base64\r\n\r\n${wrap(b64Text(body))}`,
+    `--${boundary}\r\nContent-Type: multipart/alternative; boundary="${alt}"\r\n\r\n` +
+      `--${alt}\r\nContent-Type: text/plain; charset="UTF-8"\r\nContent-Transfer-Encoding: base64\r\n\r\n${wrap(b64Text(body))}\r\n` +
+      `--${alt}\r\nContent-Type: text/html; charset="UTF-8"\r\nContent-Transfer-Encoding: base64\r\n\r\n${wrap(b64Text(html))}\r\n` +
+      `--${alt}--`,
     ...(await Promise.all(
       files.map(async (f) => {
         const name = header(f.name);

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:05:07.121Z",
+  "updatedAt": "2026-12-06T13:01:08.457Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -7,7 +7,7 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "freeJobAlert": {
       "ok": true,
@@ -19,14 +19,60 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 25
+      "count": 23
     },
     "googleNews": {
       "ok": true,
-      "count": 555
+      "count": 549
     }
   },
   "jobs": [
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor – Business Management & Sustainable Development",
+      "org": "Tribhuvan College, Neemrana, Rajasthan",
+      "url": "https://www.linkedin.com/jobs/view/4497793127",
+      "region": "Rajasthan",
+      "location": "Neemrana, Rajasthan, India",
+      "postedAt": "2026-12-06",
+      "lastDate": null,
+      "summary": "Neemrana, Rajasthan, India",
+      "details": "About the Role Tribhuvan College – Nalanda University Centre invites applications from dynamic, research-oriented and student-focused academicians for the position of Assistant Professor – Business Management & Sustainable Development . The selected candidate will contribute to teaching, research, curriculum development, student mentoring and institutional academic initiatives, with a strong focus on the intersection of business, management, sustainability and responsible development . Key Responsibilities Teach undergraduate and postgraduate courses in Business Management, Management Studies and Sustainable Development . Develop and deliver engaging, contemporary and industry-relevant lectures, case studies and learning activities. Conduct research and publish quality research papers in reputed peer-reviewed journals. Develop research proposals and participate in funded research and consultancy projects. Mentor students in academic projects, internships, research and career development. Develop courses and academic content related to Sustainable Business, ESG, CSR, Business Ethics, Corporate Governance and SDGs . Organise seminars, workshops, guest lectures, conferences and industry-academia interactions. Develop collaborations with industry, research institutions, NGOs and other academic institutions. Contribute to curriculum development, assessment and outcome-based education. Participate in institutional quality assurance, accreditation and academic development initiatives. Support the College’s vision of integrating knowledge, innovation, responsible leadership and sustainable development . Preferred Areas of Expertise Candidates with teaching/research expertise in one or more of the following areas are encouraged to apply: Business Management | Strategic Management | Sustainable Business | ESG | Corporate Sustainability | Sustainable Development | CSR | Business Ethics | Corporate Governance | Entrepreneurship | Social Entrepreneurship | Sustainable Finance | Green Management | Circular Economy | Sustainable Supply Chain | Sustainability Reporting | Responsible Management Eligibility Master’s degree with at least 55% marks/equivalent grade in Management, Business Administration, Commerce, Economics, Sustainable Development or a relevant discipline. Ph.D. in Management, Business Administration, Sustainable Development or a related discipline is preferred/required as applicable under prevailing UGC and university norms. NET/SLET/SET or equivalent quali",
+      "applyUrl": "https://www.tribhuvancollege.ac.in",
+      "applyEmail": "hr@tribhuvancollege.ac.in",
+      "subjectMatch": true,
+      "preferred": false,
+      "matchScore": 67,
+      "matchReasons": [
+        {
+          "ok": true,
+          "text": "Management / business: close to your field"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": true,
+          "text": "Ad mentions governance / leadership / ESG: your research area"
+        }
+      ],
+      "id": "b167ba856faa",
+      "firstSeen": "2026-12-06",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": "About the Role Tribhuvan College – Nalanda University Centre invites applications from dynamic, research-oriented and student-focused academicians for the position of Assistant Professor – Business Management & Sustainable Development . The selected candidate will contribute to teaching, research, curriculum development, student mentoring and institutional academic initiatives, with a strong focus on the intersection of business, management, sustainability and responsible development . Key Responsibilities Teach undergraduate and postgraduate courses in Business Management, Management Studies and Sustainable Development . Develop and deliver engaging, contemporary and industry-relevant lectures, case studies and learning activities. Conduct research and publish quality research papers in reputed peer-reviewed journals. Develop research proposals and participate in funded research and consultancy projects. Mentor students in academic projects, internships, research and career development. Develop courses and academic content related to Sustainable Business, ESG, CSR, Business Ethics, Corporate Governance and SDGs . Organise seminars, workshops, guest lectures, conferences and industry-academia interactions. Develop collaborations with industry, research institutions, NGOs and other academic institutions. Contribute to curriculum development, assessment and outcome-based education. Participate in institutional quality assurance, accreditation and academic development initiatives. Support the College’s vision of integrating knowledge, innovation, responsible leadership and sustainable development . Preferred Areas of Expertise Candidates with teaching/research expertise in one or more of the following areas are encouraged to apply: Business Management | Strategic Management | Sustainable Business | ESG | Corporate Sustainability | Sustainable Development | CSR | Business Ethics | Corporate Governance | Entrepreneurship | Social Entrepreneurship | Sustainable Finance | Green Management | Circular Economy | Sustainable Supply Chain | Sustainability Reporting | Responsible Management Eligibility Master’s degree with at least 55% marks/equivalent grade in Management, Business Administration, Commerce, Economics, Sustainable Development or a relevant discipline. Ph.D. in Management, Business Administration, Sustainable Development or a related discipline is preferred/required as applicable under prevailing UGC and university norms. NET/SLET/SET or equivalent quali"
+    },
     {
       "source": "FreeJobAlert",
       "title": "SKNAU: Outsource Faculty – 1 Posts",

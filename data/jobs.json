@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:55:35.348Z",
+  "updatedAt": "2026-12-07T21:32:04.450Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -7,11 +7,11 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 0
+      "count": 20
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 52
+      "count": 49
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,14 +19,132 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "googleNews": {
       "ok": true,
-      "count": 562
+      "count": 551
     }
   },
   "jobs": [
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor - MBA",
+      "org": "KIET Deemed to be University",
+      "url": "https://www.linkedin.com/jobs/view/4498402102",
+      "region": "UP-NCR",
+      "location": "Ghaziabad, Uttar Pradesh, India",
+      "postedAt": "2026-12-07",
+      "lastDate": null,
+      "summary": "Ghaziabad, Uttar Pradesh, India",
+      "details": "",
+      "applyUrl": null,
+      "applyEmail": null,
+      "subjectMatch": true,
+      "preferred": false,
+      "matchScore": 79,
+      "matchReasons": [
+        {
+          "ok": true,
+          "text": "Management / business: close to your field"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "05662c7f5134",
+      "firstSeen": "2026-12-07",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": null
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor",
+      "org": "GL Bajaj Institute of Technology and Management",
+      "url": "https://www.linkedin.com/jobs/view/4498097289",
+      "region": "UP-NCR",
+      "location": "Noida, Uttar Pradesh, India",
+      "postedAt": "2026-12-07",
+      "lastDate": null,
+      "summary": "Noida, Uttar Pradesh, India",
+      "details": "GL BAJAJ INSTITUTE OF TECHNOLOGY & MANAGEMENT FIND YOUR SPARK! ABOUT THE INSTITUTION Established in 1997, GL Bajaj Group has a legacy of 12 institutions, 6 campuses, 14,000+ students, and 800+ faculty members across 300+ acres. GL Bajaj Institute of Technology & Management is a NAAC A+ accredited institution, recognized with a 4-star rating from the Ministry of Education and featured in NIRF rankings. With a strong focus on academic excellence, research, innovation, entrepreneurship, and industry collaboration, the institution aims to develop globally competent and socially responsible professionals. We invite passionate academicians and researchers to become part of our growing academic community. ABOUT JOB Designation: Assistant Professor in CSE and Allied Branches KEY RESPONSIBILITIES A. Teaching & Academic Delivery Deliver undergraduate and postgraduate courses in Core CSE and allied subjects. Teach subjects including C/C++, Java, Python, Data Structures, Algorithms, Operating Systems, Computer Networks, AI, ML, Deep Learning, and Data Science. Demonstrate knowledge of emerging technologies such as Cybersecurity, IoT, Cloud Computing, Blockchain, Big Data, and AR/VR. Adopt innovative, technology-driven, and activity-based teaching methodologies. Prepare academic plans, lecture notes, assessments, and maintain academic records. Mentor students and contribute to their academic and professional development. B. Research & Innovation Conduct research in AI, ML, Data Science, Core CSE, and allied domains. Publish research papers in reputed journals and conferences. Guide students in research projects and academic activities. Develop industry-academia collaborations. Contribute to patents, IPR, research funding, and interdisciplinary projects. C. Institutional Contributions Participate in seminars, conferences, workshops, and faculty development programmes. Support institutional events and academic initiatives. Contribute to accreditation and quality assurance processes, including NBA, NAAC, NIRF, and ISO. Uphold institutional values and promote a collaborative and inclusive work environment. ELIGIBILITY CRITERIA Educational Qualification B.Tech. and M.Tech. in CSE/IT/AI/AI&ML/CSDS or allied disciplines. First Class throughout academic qualifications. Degrees from reputed institutions such as IITs, NITs, IIITs, IISc, and other recognized universities. Experience & Preferences 0–4 years of teaching/research experience. Ph.D. holders or candidates pursuing Ph.D",
+      "applyUrl": null,
+      "applyEmail": "hr@glbitm.ac.in",
+      "subjectMatch": true,
+      "preferred": false,
+      "matchScore": 47,
+      "matchReasons": [
+        {
+          "ok": false,
+          "text": "Ad is for another subject (design)"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "4f5dd2125935",
+      "firstSeen": "2026-12-07",
+      "openings": null,
+      "institution": {
+        "name": "GL Bajaj Institute of Technology and Management",
+        "website": "https://www.glbitm.org",
+        "type": "Private",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/g-dot-l-dot-bajaj-institute-of-technology-and-mana-reviews/assistant-professor",
+          "scope": "Assistant Professors",
+          "count": 30,
+          "overall": 2.8,
+          "culture": 2.3,
+          "workLife": 3.1,
+          "jobSecurity": 3.1,
+          "salary": 2.3,
+          "careerGrowth": 1.8,
+          "skillDevelopment": 2.7,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "Big staff, Good discipline",
+            "Good location, okay okay work pressure.",
+            "Salary in time and events and skills about knowledge learning"
+          ],
+          "dislikes": [
+            "Salary structure very poor, HoDs are like dictator, no skill development opportunities",
+            "Salary structure, Other benefits of faculty.",
+            "Everything, there was not even a single thing to like about the GL Bajaj, and i highly recommend everyone not to join such a collage if anyone wants to grow in their career."
+          ]
+        }
+      },
+      "seats": null,
+      "notices": [],
+      "adText": "GL BAJAJ INSTITUTE OF TECHNOLOGY & MANAGEMENT FIND YOUR SPARK! ABOUT THE INSTITUTION Established in 1997, GL Bajaj Group has a legacy of 12 institutions, 6 campuses, 14,000+ students, and 800+ faculty members across 300+ acres. GL Bajaj Institute of Technology & Management is a NAAC A+ accredited institution, recognized with a 4-star rating from the Ministry of Education and featured in NIRF rankings. With a strong focus on academic excellence, research, innovation, entrepreneurship, and industry collaboration, the institution aims to develop globally competent and socially responsible professionals. We invite passionate academicians and researchers to become part of our growing academic community. ABOUT JOB Designation: Assistant Professor in CSE and Allied Branches KEY RESPONSIBILITIES A. Teaching & Academic Delivery Deliver undergraduate and postgraduate courses in Core CSE and allied subjects. Teach subjects including C/C++, Java, Python, Data Structures, Algorithms, Operating Systems, Computer Networks, AI, ML, Deep Learning, and Data Science. Demonstrate knowledge of emerging technologies such as Cybersecurity, IoT, Cloud Computing, Blockchain, Big Data, and AR/VR. Adopt innovative, technology-driven, and activity-based teaching methodologies. Prepare academic plans, lecture notes, assessments, and maintain academic records. Mentor students and contribute to their academic and professional development. B. Research & Innovation Conduct research in AI, ML, Data Science, Core CSE, and allied domains. Publish research papers in reputed journals and conferences. Guide students in research projects and academic activities. Develop industry-academia collaborations. Contribute to patents, IPR, research funding, and interdisciplinary projects. C. Institutional Contributions Participate in seminars, conferences, workshops, and faculty development programmes. Support institutional events and academic initiatives. Contribute to accreditation and quality assurance processes, including NBA, NAAC, NIRF, and ISO. Uphold institutional values and promote a collaborative and inclusive work environment. ELIGIBILITY CRITERIA Educational Qualification B.Tech. and M.Tech. in CSE/IT/AI/AI&ML/CSDS or allied disciplines. First Class throughout academic qualifications. Degrees from reputed institutions such as IITs, NITs, IIITs, IISc, and other recognized universities. Experience & Preferences 0–4 years of teaching/research experience. Ph.D. holders or candidates pursuing Ph.D"
+    },
     {
       "source": "FreeJobAlert",
       "title": "BCAS: Guest Faculty – 1 Posts",
@@ -3257,7 +3375,7 @@
       "org": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2w0Z2FaT0lnTE50Y3VUQTV5TFY4djFMWHlqalRDSDQ4V2REaEx0RzlzWks1RnkxNUlzRURETjJzVnVuN0pHQ3RndVZkSDZLRk52aEs1bVV3aTltUnVaNEU2Mm9OdGVUbzd6RkF1SkRSYnFPeUc0V0szbVBzcUpnMnUzTUYtRmx4c2FkYWVyLWM4MlNk?oc=5",
       "region": "Delhi",
-      "postedAt": "2026-11-25",
+      "postedAt": "2026-12-07",
       "lastDate": null,
       "query": "\"assistant professor\" management recruitment Delhi",
       "subjectMatch": false,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:32:04.450Z",
+  "updatedAt": "2026-12-08T09:36:32.598Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -7,7 +7,7 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 20
+      "count": 0
     },
     "freeJobAlert": {
       "ok": true,
@@ -19,14 +19,56 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 25
+      "count": 17
     },
     "googleNews": {
       "ok": true,
-      "count": 551
+      "count": 525
     }
   },
   "jobs": [
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor of Economics",
+      "org": "ARYAVART COLLEGE OF EDUCATION",
+      "url": "https://www.linkedin.com/jobs/view/4499831451",
+      "region": "Haryana",
+      "location": "Gurugram, Haryana, India",
+      "postedAt": "2026-12-08",
+      "lastDate": null,
+      "summary": "Gurugram, Haryana, India",
+      "details": "Company Description ARYAVART COLLEGE OF EDUCATION is a higher education institution based in Adampur Dadhi, Charkhi Dadri, District Bhiwani, Haryana, India. The college focuses on providing quality education and academic training to learners in a structured, student-centered environment. It is committed to fostering intellectual growth, professional development, and ethical values in its students. The institution offers opportunities for faculty and staff to contribute to academic excellence and community development in the region. Role Description The Assistant Professor of Economics will teach undergraduate courses, design syllabi, prepare lectures, and deliver high-quality instruction in economics-related subjects. Daily responsibilities include guiding students through core economic concepts, evaluating assignments and examinations, and providing academic advising and mentorship. The role also involves engaging in curriculum development, contributing to scholarly activities, and participating in departmental meetings and academic initiatives. This is a full-time remote role, requiring effective online teaching, regular virtual student interaction, and collaboration with colleagues through digital platforms. Qualifications Strong foundation in core Economics, with the ability to explain fundamental economic theories and applications clearly. Subject-matter expertise in Microeconomics and Macroeconomics, with skills to teach and design courses in these areas. Knowledge of International Economics, including global trade, finance, and policy issues, and the ability to integrate these topics into the curriculum. Demonstrated University Teaching skills, including experience with online or blended learning environments and student assessment. Relevant postgraduate degree (e.g., Master’s or Ph.D. in Economics or a closely related field) from a recognized institution. Strong communication and presentation skills, with the ability to engage diverse learners in remote settings. Ability to use digital teaching tools, learning management systems, and other educational technologies effectively. Commitment to academic integrity, student-centered learning, and continuous professional development.",
+      "applyUrl": null,
+      "applyEmail": null,
+      "subjectMatch": true,
+      "preferred": false,
+      "matchScore": 77,
+      "matchReasons": [
+        {
+          "ok": true,
+          "text": "Management area (economics): partly your field"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Gurugram: your first choice"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "a76572a26f69",
+      "firstSeen": "2026-12-08",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": "Company Description ARYAVART COLLEGE OF EDUCATION is a higher education institution based in Adampur Dadhi, Charkhi Dadri, District Bhiwani, Haryana, India. The college focuses on providing quality education and academic training to learners in a structured, student-centered environment. It is committed to fostering intellectual growth, professional development, and ethical values in its students. The institution offers opportunities for faculty and staff to contribute to academic excellence and community development in the region. Role Description The Assistant Professor of Economics will teach undergraduate courses, design syllabi, prepare lectures, and deliver high-quality instruction in economics-related subjects. Daily responsibilities include guiding students through core economic concepts, evaluating assignments and examinations, and providing academic advising and mentorship. The role also involves engaging in curriculum development, contributing to scholarly activities, and participating in departmental meetings and academic initiatives. This is a full-time remote role, requiring effective online teaching, regular virtual student interaction, and collaboration with colleagues through digital platforms. Qualifications Strong foundation in core Economics, with the ability to explain fundamental economic theories and applications clearly. Subject-matter expertise in Microeconomics and Macroeconomics, with skills to teach and design courses in these areas. Knowledge of International Economics, including global trade, finance, and policy issues, and the ability to integrate these topics into the curriculum. Demonstrated University Teaching skills, including experience with online or blended learning environments and student assessment. Relevant postgraduate degree (e.g., Master’s or Ph.D. in Economics or a closely related field) from a recognized institution. Strong communication and presentation skills, with the ability to engage diverse learners in remote settings. Ability to use digital teaching tools, learning management systems, and other educational technologies effectively. Commitment to academic integrity, student-centered learning, and continuous professional development."
+    },
     {
       "source": "LinkedIn",
       "title": "Assistant Professor - MBA",
@@ -37,9 +79,9 @@
       "postedAt": "2026-12-07",
       "lastDate": null,
       "summary": "Ghaziabad, Uttar Pradesh, India",
-      "details": "",
+      "details": "KIET Deemed to be University, Ghaziabad Invites applications for the position of Assistant Professor for its MBA Programme. We are looking for passionate academicians and researchers who can inspire the next generation of business leaders. Eligibility & Requirements: - Ph.D. in Management / Allied Areas (pursuing candidates may also be considered as per norms) - MBA / PGDM only from a premier institute like IIMs, XLRI, ISB, FMS, MDI, SPJIMR, IITs, IIMs, IMT, Fore, TAPMI, Goa Institute, NMIMS, LBSIM, IMI, or other renowned institutions - Strong academic record throughout - Good research publications in Scopus / ABDC / UGC CARE listed journals preferred Specializations Preferred: Marketing | Finance | IT | HR & OB | Business Analytics | Operations & Supply Chain | Strategy & Entrepreneurship What We Offer: - Excellent academic ecosystem & research culture - Research incentives & publication support - Competitive salary as per norms - Opportunity to work with a NAAC 'A+' accredited Deemed University Apply directly: careers@kiet.edu",
       "applyUrl": null,
-      "applyEmail": null,
+      "applyEmail": "careers@kiet.edu",
       "subjectMatch": true,
       "preferred": false,
       "matchScore": 79,
@@ -59,10 +101,6 @@
         {
           "ok": null,
           "text": "Private institution: check the pay beats your current salary"
-        },
-        {
-          "ok": null,
-          "text": "Scored from the title only"
         }
       ],
       "id": "05662c7f5134",
@@ -71,7 +109,7 @@
       "institution": null,
       "seats": null,
       "notices": [],
-      "adText": null
+      "adText": "KIET Deemed to be University, Ghaziabad Invites applications for the position of Assistant Professor for its MBA Programme. We are looking for passionate academicians and researchers who can inspire the next generation of business leaders. Eligibility & Requirements: - Ph.D. in Management / Allied Areas (pursuing candidates may also be considered as per norms) - MBA / PGDM only from a premier institute like IIMs, XLRI, ISB, FMS, MDI, SPJIMR, IITs, IIMs, IMT, Fore, TAPMI, Goa Institute, NMIMS, LBSIM, IMI, or other renowned institutions - Strong academic record throughout - Good research publications in Scopus / ABDC / UGC CARE listed journals preferred Specializations Preferred: Marketing | Finance | IT | HR & OB | Business Analytics | Operations & Supply Chain | Strategy & Entrepreneurship What We Offer: - Excellent academic ecosystem & research culture - Research incentives & publication support - Competitive salary as per norms - Opportunity to work with a NAAC 'A+' accredited Deemed University Apply directly: careers@kiet.edu"
     },
     {
       "source": "LinkedIn",
@@ -2002,7 +2040,7 @@
       "region": "Delhi",
       "postedAt": "2026-11-19",
       "lastDate": null,
-      "query": "\"assistant professor\" recruitment Haryana",
+      "query": "\"assistant professor\" recruitment Jaipur",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,

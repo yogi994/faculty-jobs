@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:36:32.598Z",
+  "updatedAt": "2026-12-08T23:07:49.317Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -11,7 +11,7 @@
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 49
+      "count": 47
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,14 +19,86 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 17
+      "count": 24
     },
     "googleNews": {
       "ok": true,
-      "count": 525
+      "count": 543
     }
   },
   "jobs": [
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor- Project Management, Real Estate & Structural Design",
+      "org": "K.R. Mangalam University",
+      "url": "https://www.linkedin.com/jobs/view/4499853049",
+      "region": "Haryana",
+      "location": "Gurugram, Haryana, India",
+      "postedAt": "2026-12-08",
+      "lastDate": null,
+      "summary": "Gurugram, Haryana, India",
+      "details": "School of Architecture and Design (SOAD), K.R. Mangalam University, Gurugram Position: Assistant Professor – Architecture Qualification : B.Arch and M.Arch Experience: 3–5 years of teaching experience Specialisations: Project Management, Real Estate, Structural Design, Building Information Modelling (BIM), and Building Services. Job Responsibilities · Deliver engaging lectures, design studios, tutorials and practical sessions in Architecture and allied subjects. · Teach courses aligned with the candidate’s area of specialisation, including Project Management, Real Estate, Structural Design, BIM and Building Services. · Develop course content, lesson plans, teaching materials and assessment strategies in alignment with the prescribed curriculum and COA guidelines. · Integrate experiential and application-based learning through live projects, case studies, site visits, workshops and industry interactions. · Mentor and guide students in academic projects, research, design development and professional competencies. · Contribute to curriculum development, academic planning, interdisciplinary initiatives and industry-academia collaborations. · Participate in faculty development programmes, research activities, publications, conferences and consultancy projects. · Undertake academic coordination, examination duties, accreditation-related documentation and other institutional responsibilities. · Promote innovative teaching methodologies and the integration of emerging technologies and digital tools in architectural education. Eligibility & Desired Skills · B.Arch and M.Arch from a recognised institution, with specialisation in one or more of the identified areas. · Minimum 3–5 years of teaching experience in an Architecture institution. · Strong subject knowledge, communication skills and proficiency in relevant software and digital tools. · Demonstrated ability to integrate theoretical knowledge with practical applications. · Research orientation, industry exposure and professional experience will be an added advantage. · Commitment to student mentoring, collaborative learning and academic excellence. We are looking for dynamic, motivated and student-centric academicians with a passion for teaching, research, innovation and practice-oriented architectural education.",
+      "applyUrl": null,
+      "applyEmail": null,
+      "subjectMatch": true,
+      "preferred": false,
+      "matchScore": 71,
+      "matchReasons": [
+        {
+          "ok": true,
+          "text": "Management / business: close to your field"
+        },
+        {
+          "ok": false,
+          "text": "Asks for 5+ years' experience; you have under 3"
+        },
+        {
+          "ok": true,
+          "text": "Gurugram: your first choice"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "d216ad82009e",
+      "firstSeen": "2026-12-08",
+      "openings": null,
+      "institution": {
+        "name": "K.R. Mangalam University",
+        "website": "https://www.krmangalam.edu.in",
+        "type": "Private",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/k-r-mangalam-university-reviews/assistant-professor",
+          "scope": "Assistant Professors",
+          "count": 146,
+          "overall": 4.6,
+          "culture": 4.4,
+          "workLife": 4.4,
+          "jobSecurity": 4.4,
+          "salary": 4.2,
+          "careerGrowth": 4.3,
+          "skillDevelopment": 4.6,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "overall working environment, infrastructure and facilities good. very good transportation facility for students and educators. Good Appraisal each year and also promotion policy is there.",
+            "Good work life balance and opportunities for career growth",
+            "Work Life Balance, Clarity of work, Research environment"
+          ],
+          "dislikes": [
+            "Salary could be more. nO MEDICAL INSURANCE AND MPAID MATERNITY/PATERNITY LEAVES FOR EMPLOYEES.",
+            "Disparity in salary according to experience. Lack of employee retention. Students selection worst. Low salary and more work load. Sudden unplanned late working hours.",
+            "far from my place but they provide bus facility"
+          ]
+        }
+      },
+      "seats": null,
+      "notices": [],
+      "adText": "School of Architecture and Design (SOAD), K.R. Mangalam University, Gurugram Position: Assistant Professor – Architecture Qualification : B.Arch and M.Arch Experience: 3–5 years of teaching experience Specialisations: Project Management, Real Estate, Structural Design, Building Information Modelling (BIM), and Building Services. Job Responsibilities · Deliver engaging lectures, design studios, tutorials and practical sessions in Architecture and allied subjects. · Teach courses aligned with the candidate’s area of specialisation, including Project Management, Real Estate, Structural Design, BIM and Building Services. · Develop course content, lesson plans, teaching materials and assessment strategies in alignment with the prescribed curriculum and COA guidelines. · Integrate experiential and application-based learning through live projects, case studies, site visits, workshops and industry interactions. · Mentor and guide students in academic projects, research, design development and professional competencies. · Contribute to curriculum development, academic planning, interdisciplinary initiatives and industry-academia collaborations. · Participate in faculty development programmes, research activities, publications, conferences and consultancy projects. · Undertake academic coordination, examination duties, accreditation-related documentation and other institutional responsibilities. · Promote innovative teaching methodologies and the integration of emerging technologies and digital tools in architectural education. Eligibility & Desired Skills · B.Arch and M.Arch from a recognised institution, with specialisation in one or more of the identified areas. · Minimum 3–5 years of teaching experience in an Architecture institution. · Strong subject knowledge, communication skills and proficiency in relevant software and digital tools. · Demonstrated ability to integrate theoretical knowledge with practical applications. · Research orientation, industry exposure and professional experience will be an added advantage. · Commitment to student mentoring, collaborative learning and academic excellence. We are looking for dynamic, motivated and student-centric academicians with a passion for teaching, research, innovation and practice-oriented architectural education."
+    },
     {
       "source": "LinkedIn",
       "title": "Assistant Professor of Economics",
@@ -991,61 +1063,6 @@
       "adText": "Ref. No.: SVSU/2026/Estt./3988 Dated: 19.11.2026\n Advertisement. No.: SVSU/2026/Estt./T-60\nShri Vishwakarma Skill University (SVSU) Dudhola (Palwal) is India’s first Government\nSkill University established by the Government of Haryana in Dudhola, Palwal.\nOffline applications are invited from eligible applicants for the posts of Skill Assistant\nProfessor(s) in below mentioned subjects/disciplines on regular basis as per the details\nmentioned below:\nPosts: Skill Assistant Professors (Academic Pay level: APL-10 as per 7th CPC.)\nS. No. No. of\n Discipline Category\n Posts\n Gen-04, DSC-01,OSC-01, BCA-\n 02, EWS-01, Gen (PwBD) -1 [c]:\n Locomotor disability including\n 1. Computer Science & Engg./IT 10\n cerebral palsy, leprosy cured,\n dwarfism, acid attack victims &\n muscular dystrophy.\nAbbreviation Used:- Gen/UR : General/Unreserved : DSC : Deprived Scheduled Caste of\nHaryana, OSC: Other Scheduled Caste of Haryana, BCA: Backward Classes(A) of\nHaryana, EWS: Economically Weaker Sections of Haryana. PwBD (c): Locomotor\ndisability including cerebral palsy, leprosy cured, dwarfism, acid attack victims &\nmuscular dystrophy.\n Sd/-\n Registrar\n\fNote:\n1. Complete details including eligibility conditions, selection criteria and general\n instructions are available on University website www.svsu.ac.in.\n2. Application Fees will be paid in on line mode only. The details of fee to be paid\n category wise is as under:-\n S. No. Categories of candidates Fee (Rs.)\n 1 a. For male candidates of Gen. Category including DESM of Haryana. 1000/-\n b. For Male/Female candidates of General category and all reserved\n categories of other states\n 2 For all Female candidates of Gen. category including Female DESM of 250/-\n Haryana Only\n 3 For Male and Female candidates of DSC/OSC/BCA/BCB/ESM/EWS 250/-\n categories of Haryana only\n 4 For all persons with disabilities category candidates (with at least Nil\n 40% or more Disability) of Haryana Only.\n3. Note:-Application fees shall be paid in online mode\n https://forms.eduqfix.com/svsurectff/add.\n4. Payment slip shall be enclosed with the application form.\n5. Fee once deposited is neither transferable nor refundable or adjustable.\n6. The relaxation in application fee is applicable to the reserved categories of Haryana State\n only.\n7. Applicants are advised to ensure before applying that they are indeed eligible in terms of\n eligibility conditions and requisite specialization mentioned herewith.\n8. Any type of corrigendum/addition/addendum/amendment/notice etc. related to this\n advertisement shall be updated on University website only.\n9. The University reserves the right to increase or decrease the number of posts and to\n withdraw or not to fill any post advertised without assigning any reason at any stage\n whenever required.\n10. The reservation has been given as per State Govt. Reservation Policy and subject to change\n as per the State Govt. reservation policy/norms come into force. Change, if any, will be\n notified on the University website.\n11. The candidates are required to note the specialization required before filling up the form.\n Interested candidates are advised to submit the application in offline mode along with all\n self-attested supporting documents, as mentioned above the sealed envelope,\n “Application for the post of (Name of the post) against (Advt. No.) and should be sent to\n the following address upto 11.12.2026 till 05:00 PM.\n The Assistant Registrar (Estt.), Takshashila Bhawan (Admin Block), Shri\n Vishwakarma Skill University, Dudhola, Palwal, Haryana-121102.\n Note: No application will be entertained after the last date, either due to postal delay or\n any other reason.\n Sd/-\n Registrar\n\f Important Instructions to the Candidate\nAll the desirous applicants are required to apply offline on the University website with\ncomplete and correct information and attachments. The applicant will be solely responsible\nfor the authenticity of the information submitted. The applicants are required to read these\ndetails before filling up the form.\n1. The Candidate must be citizen of India and must have knowledge of Hindi/Sanskrit as\n one of the subject at matric or higher level.\n2. Age limit: As per UGC norms. However the age of retirement shall be 60 years as per\n rules regulations of this University.\n3. Good knowledge of computer applications will be preferred.\n4. The required qualification and relevant experience etc. for eligibility shall be determined\n as on the last date of receipt of application.\n5. The University will not be responsible for any error/omission/Commission/suppression\n of any information by the applicant knowingly/unknowingly/overtly/covertly while filling\n the application form and uploading the documents.\n6. The University reserves the right of deciding the discipline(s) as\n concerned/allied/relevant/ while scrutinizing the applications. However, the candidate\n shall have to submit the equivalency certificate of course with required course or eligibility\n duly issued by concerned regulatory bodies i.e A.I.U, etc.\n7. All qualifications must be attained from recognized Board/Universities/Institutes. The\n Candidates who have obtained qualifications from any Board/University/Institution\n declared fake or not recognized by respective regulatory bodies shall not be eligible for\n any of the post advertised. Qualifications obtained through distance mode are not\n admissible for teaching posts in Science and Technology.\n8. Any of the post(s) advertised may be withdrawn from being filled up at any time without\n assigning any reason at any stage and application fee will be refunded by the University\n to the applicant(s).\n9. In case, no suitable candidate of EWS category found for post reserved the post will be\n filled from UR category. Hence, the General category candidate may also apply.\n10. If a Grade Point System is adopted the CGPA will be converted into equivalent marks. A\n copy of the relevant document for conversion of CGPA into equivalent marks along with\n applicat"
     },
     {
-      "source": "FreeJobAlert",
-      "title": "MLSU: Visiting Faculty – 1 Posts",
-      "org": "MLSU",
-      "url": "https://www.freejobalert.com/articles/mlsu-visiting-faculty-recruitment-2026-walkin-3086140",
-      "region": "Rajasthan",
-      "sourceState": "rajasthan",
-      "postedAt": "2026-12-01",
-      "lastDate": "2026-12-08",
-      "qualification": "Post Graduate, Diploma",
-      "advtNo": "Visual Arts/UCSSH/MLSU/2026/8871",
-      "subjectMatch": false,
-      "preferred": false,
-      "matchScore": 31,
-      "matchReasons": [
-        {
-          "ok": null,
-          "text": "Subject not stated: check the ad"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": false,
-          "text": "Rajasthan: you want to move to NCR"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        },
-        {
-          "ok": false,
-          "text": "Visiting post: a step down from your permanent job"
-        }
-      ],
-      "id": "7367ba243962",
-      "firstSeen": "2026-12-01",
-      "openings": 1,
-      "institution": {
-        "name": "Mohanlal Sukhadia University",
-        "website": "https://mlsu.ac.in",
-        "type": "Government",
-        "note": null,
-        "reviews": null
-      },
-      "seats": null,
-      "notices": [
-        {
-          "url": "https://mlsu.ac.in/jobs_data/1218_ilovepdf_merged%20(3).pdf",
-          "inApp": true
-        }
-      ],
-      "adText": "DEPARTMENT OF VISUAL ARTS, UCSSH\n MOHANLAL SUKHADIA UNIVERSITY, UDAIPUR\n No. Visual Arts/UCSSH/MLSU/2026/8871 Date. 30.11.2026\n NOTIFICATION\n A walk in interview to engage visiting faculty for temporary posts under\nRUSA 2.0 Project entitled Skill Development Centre at Department of Visual arts,\nUCSSH, MLSU on 08.12.2026 at 11:30 am.\n Six Months Diploma Courses:-\n 1. Certificate in Traditional Art Appreciation\n 2. Certificate in Academic Art Study\n 3. Certificate in Multimedia Design\n 4. Certificate in Video Graphy and Editing\n The engagement shall be on temporary basis and can be terminated at any\ntime without notice. Eligibility, Minimum qualification Diploma, PG/ Graduation in\nspecific subject. Age limit is max. 60 years experience in specific format. For\ndetailed advertisement terms - conditions and prescribed performa visit University\nwebsite. www.mlsu.ac.in\n Dr. Dharmveer Vashistha\n Head\n\f DEPARTMENT OF VISUAL ARTS\n MOHANLAL SUKHADIA UNIVERSITY, UDAIPUR\n APPLICATION FORM FOR EMPANELMENT/ ENGAGEMENT OF GUEST FACULTY\n (PERIOD BASIS) FOR THE SESSION 2026-27\nInstruction:\n1. Application duly filled should be submitted to the Department of Visual Arts,\n M.L.Sukhadia University, Udaipur 313001 (Raj.).\n2. The application will not be entertained after last date.\n AFFIX\n3. No T.A./D.A. shall be paid for attending interview, if conducted.\n4. Self-attested copies of mark sheets, certificates, proof of payment/D.D. etc., PHOTO\n must be enclosed with the application.\n5. Incomplete form will be rejected without any notice.\nPART - A\n(To be filled in the candidate’s own handwriting)\n1. Name of the Subject/Course applied for\n2. Advertisement No. & Date\n3. Category (please tick) (i) Retired teacher from University/College\n (ii) Teacher working in other institution\n (iii) Others\n4. Name of Candidate in BLOCK LETTERS\n5. Category (General/ SC/ST/OBC (Non-\n Creamy layer), EWS, PWD. (attach\n certificate)\n6. (a) Father’s Name\n\f (b) Husband’s Name if applicable\n7. Date of Birth\n8. Permanent address in Full\n Pin Code :\n Telephone No.\n Mobile No.\n Email :\n9. Present Address (if different from above)\n10. Education Qualifications\nExamination Board/University Year Subjects/Specialization Division Marks in %\npassed /CGPA\nSecondary\nSenior\nSecondary\nGraduation\nPost -\nGraduation\nM.Phil.\nPh. D. Title :\nJRF/NET/\nSLET/etc.\n\f11. Experience in Specific Field (attach certificates)\nS. No. Organization Post held From To Classes Taught\nPart – B\nDECLARATION\nI hereby declare that all the entries in this form are true to the best of my knowledge and belief that I have\nnot concealed any fact.\nI hereby agree to undertake teaching assignments allotted to me on period basis as per rates of honorarium\napproved by the University. I will abide by all conditions and will submit required, affidavit at the time of\nallotment of classes on period basis.\nDate SIGNATURE OF THE CANDIDATE\nPlace Name :"
-    },
-    {
       "source": "LinkedIn",
       "title": "Assistant Professor",
       "org": "Faculty Of Computer Science And Applications VGU Jaipur",
@@ -1116,6 +1133,61 @@
       "seats": null,
       "notices": [],
       "adText": "Department Pharmacy Location Jaipur Experience 0-8 Type Full Time Job Description Regulatory Alignment: Pharmacy Council of India Specializations: 1) Pharmacognosy 2) Pharmacy Practice 3) Pharmacology 4) Pharmaceutics 5) Pharmaceutical Analysis 6) Quality Assurance 7) Regulatory Affairs 8) Pharmaceutical Biotechnology Qualifications: B.Pharm and M.Pharm/Pharm.D in relevant specialization Registered Pharmacist Ph.D. preferred Experience: With Ph.D.: No minimum experience required Without Ph.D.: Minimum 2–3 years teaching/research/industry experience Responsibilities: Deliver lectures and supervise pharmaceutical labs Ensure compliance with PCI norms Guide research and formulation development Maintain laboratory equipment and documentation Apply Now Assistant Professor Pharmacy Apply for This Position → 🔍 Check Application Status 📍 Jaipur, Rajasthan ✉ careers@vgu.ac.in 📞 1800 3131 415 ← All Openings"
+    },
+    {
+      "source": "FreeJobAlert",
+      "title": "MLSU: Visiting Faculty – 1 Posts",
+      "org": "MLSU",
+      "url": "https://www.freejobalert.com/articles/mlsu-visiting-faculty-recruitment-2026-walkin-3086140",
+      "region": "Rajasthan",
+      "sourceState": "rajasthan",
+      "postedAt": "2026-12-01",
+      "lastDate": "2026-12-08",
+      "qualification": "Post Graduate, Diploma",
+      "advtNo": "Visual Arts/UCSSH/MLSU/2026/8871",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 31,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": false,
+          "text": "Visiting post: a step down from your permanent job"
+        }
+      ],
+      "id": "7367ba243962",
+      "firstSeen": "2026-12-01",
+      "openings": 1,
+      "institution": {
+        "name": "Mohanlal Sukhadia University",
+        "website": "https://mlsu.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://mlsu.ac.in/jobs_data/1218_ilovepdf_merged%20(3).pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "DEPARTMENT OF VISUAL ARTS, UCSSH\n MOHANLAL SUKHADIA UNIVERSITY, UDAIPUR\n No. Visual Arts/UCSSH/MLSU/2026/8871 Date. 30.11.2026\n NOTIFICATION\n A walk in interview to engage visiting faculty for temporary posts under\nRUSA 2.0 Project entitled Skill Development Centre at Department of Visual arts,\nUCSSH, MLSU on 08.12.2026 at 11:30 am.\n Six Months Diploma Courses:-\n 1. Certificate in Traditional Art Appreciation\n 2. Certificate in Academic Art Study\n 3. Certificate in Multimedia Design\n 4. Certificate in Video Graphy and Editing\n The engagement shall be on temporary basis and can be terminated at any\ntime without notice. Eligibility, Minimum qualification Diploma, PG/ Graduation in\nspecific subject. Age limit is max. 60 years experience in specific format. For\ndetailed advertisement terms - conditions and prescribed performa visit University\nwebsite. www.mlsu.ac.in\n Dr. Dharmveer Vashistha\n Head\n\f DEPARTMENT OF VISUAL ARTS\n MOHANLAL SUKHADIA UNIVERSITY, UDAIPUR\n APPLICATION FORM FOR EMPANELMENT/ ENGAGEMENT OF GUEST FACULTY\n (PERIOD BASIS) FOR THE SESSION 2026-27\nInstruction:\n1. Application duly filled should be submitted to the Department of Visual Arts,\n M.L.Sukhadia University, Udaipur 313001 (Raj.).\n2. The application will not be entertained after last date.\n AFFIX\n3. No T.A./D.A. shall be paid for attending interview, if conducted.\n4. Self-attested copies of mark sheets, certificates, proof of payment/D.D. etc., PHOTO\n must be enclosed with the application.\n5. Incomplete form will be rejected without any notice.\nPART - A\n(To be filled in the candidate’s own handwriting)\n1. Name of the Subject/Course applied for\n2. Advertisement No. & Date\n3. Category (please tick) (i) Retired teacher from University/College\n (ii) Teacher working in other institution\n (iii) Others\n4. Name of Candidate in BLOCK LETTERS\n5. Category (General/ SC/ST/OBC (Non-\n Creamy layer), EWS, PWD. (attach\n certificate)\n6. (a) Father’s Name\n\f (b) Husband’s Name if applicable\n7. Date of Birth\n8. Permanent address in Full\n Pin Code :\n Telephone No.\n Mobile No.\n Email :\n9. Present Address (if different from above)\n10. Education Qualifications\nExamination Board/University Year Subjects/Specialization Division Marks in %\npassed /CGPA\nSecondary\nSenior\nSecondary\nGraduation\nPost -\nGraduation\nM.Phil.\nPh. D. Title :\nJRF/NET/\nSLET/etc.\n\f11. Experience in Specific Field (attach certificates)\nS. No. Organization Post held From To Classes Taught\nPart – B\nDECLARATION\nI hereby declare that all the entries in this form are true to the best of my knowledge and belief that I have\nnot concealed any fact.\nI hereby agree to undertake teaching assignments allotted to me on period basis as per rates of honorarium\napproved by the University. I will abide by all conditions and will submit required, affidavit at the time of\nallotment of classes on period basis.\nDate SIGNATURE OF THE CANDIDATE\nPlace Name :"
     },
     {
       "source": "FreeJobAlert",
@@ -2040,7 +2112,7 @@
       "region": "Delhi",
       "postedAt": "2026-11-19",
       "lastDate": null,
-      "query": "\"assistant professor\" recruitment Jaipur",
+      "query": "\"assistant professor\" recruitment Haryana",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,

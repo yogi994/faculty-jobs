@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T02:21:25.105Z",
+  "updatedAt": "2026-12-10T19:21:21.131Z",
   "sourceStatus": {
     "delhiUniversity": {
-      "ok": false,
-      "error": "https://rec.uod.ac.in/: HTTP 403; curl: curl: (22) The requested URL returned error: 403"
+      "ok": true,
+      "count": 3
     },
     "watchlist": {
       "ok": true,
-      "count": 1
+      "count": 18
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 59
+      "count": 56
     },
     "facultyFeeds": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "googleNews": {
       "ok": true,
-      "count": 602
+      "count": 587
     }
   },
   "jobs": [
@@ -1072,6 +1072,54 @@
       "adText": "Engineering College JobsArchitecture Faculty JobJobs by DesignationAssistant Professor JobsAssociate Professor JobsDeanDirectorEducationFaculty PlusRajasthanJaipurLawMBA Faculty JobsNon-TeachingProfessor JobsJobs by LocationScience and HumanitiesTeaching jobs\n Vivekananda Global University (VGU), Jaipur, has invited applications for faculty, administrative and online and distance education positions. The openings include Professor of Practice, Deans, Professors, Associate Professors and Assistant Professors, along with posts such as Director IQAC, Controller of Examinations and Head HR. Candidates must email their application within 7 days of the advertisement. If you are looking for Faculty and Admin Jobs 2026 in Rajasthan, read the details below and apply at the earliest.\nDate Posted: 5th December 2026\nHiring Organization Name: Vivekananda Global University, Jaipur\nOrganization Profile: Vivekananda Global University (VGU), Jaipur, is a pioneer in delivering holistic education that aligns with global standards. Since its inception in 2012, VGU has been steadfast in its mission to nurture intellectual coherence, integrity, and a strong social conscience among its students. The university’s approach emphasizes developing well-rounded individuals equipped with critical thinking skills, the ability to evaluate issues from multiple perspectives, and the capacity to communicate effectively.. (Source: www.vgu.ac.in)\nJob Title/Designation:\nFaculty Positions\nProfessor of Practice\nDean\nProfessor\nAssociate Professor\nAssistant Professor\nAdministrative Positions\nDirector IQAC\nController of Examinations\nLMS Executive\nDeputy Registrar and Assistant Registrars\nTraining & Placement Cell\nOffice Executives\nSoft Skills Trainer\nHead HR (Talent Acquisition & Generalist, Compliance & Statutory Affairs)\nVacancy available in departments:\nFaculty Positions\nBasic & Applied Sciences (Forensic Science)\nDesign\nArchitecture & Planning\nLaw\nEngineering\nPhysiotherapy\nOccupational Therapy\nAllied Healthcare\nHumanities\nEducation (B.A./B.Sc. B.Ed.)\nStudent Welfare (Music, Dance & Theatre)\nCDOE (Online & Distance Education)\nComputer Applications\nManagement\nMathematics\nEnglish & Mass Communication\nRequired Qualifications for Vivekananda Global University Recruitment:\nPay and qualification as per AICTE / UGC / PCI / BCI / COA norms\nDetailed qualifications for each post are not printed in the advertisement\nPreferred Qualifications: Retired faculty and industry professionals may also apply\nAge Limit:\nRetired faculty and industry professionals: below 65 years\nCandidate Profile:\nCandidate who meets the AICTE / UGC / PCI / BCI / COA norms for the post applied\nStrong subject knowledge in the school or department applied for\nExperienced academic or industry professional, including retired faculty\nGood communication and presentation skills, as shown in a video profile for CDOE posts\nRelevant administrative or training skills for the non-teaching posts\nWilling to work at the Jaipur campus\nResponsibilities:\nFaculty posts: Teach and mentor students in the allotted school and discipline\nFaculty posts: Conduct lectures, practicals and assessments, and support research\nDeans and Director IQAC: Lead academic planning, quality and accreditation work\nController of Examinations and Registrars: Manage examinations, records and university administration\nTraining & Placement, Soft Skills and HR roles: Run placement activities, student skill training and talent acquisition and compliance\nCDOE posts: Teach and support online and distance education programmes\nSalary Details: Pay as per AICTE / UGC / PCI / BCI / COA norms\nJob Location: Jagatpura, Jaipur, Rajasthan\nImportant Dates:\nActivity\nDate\nNewspaper Notification Date\n2nd December 2026\nLast Date to Apply\nWithin 7 days from the date of this advertisement\nWalk-in/Interview Date\nShortlisted candidates will be notified via email\nApply Mode: Email\nHow to Apply for this Position? Interested candidates can email their application to the university within the given time.\nApplication Procedure:\nCheck that you meet the AICTE / UGC / PCI / BCI / COA norms for the post you want\nPrepare your updated CV with your qualifications, experience and contact details\nFor CDOE posts, also prepare a 5-minute video profile\nEmail your application to [email protected], mentioning the post in the subject line\nSend it within 7 days from the date of the advertisement. You may also call 0141-2851000 for enquiries\nDocuments Required: Candidates should keep the following documents ready (Kindly Read the Notification)\nUpdated resume/CV\n5-minute video profile, for CDOE posts\nEducational certificates and mark sheets\nExperience certificates, if any\nRecent passport-size photograph\nImportant Links:\nLink Type\nDetails\nNewspaper Notification\nVivekananda Global University Faculty and Admin Jobs 2026 Notification (this is newspaper advertisement; no public URL available)\nOfficial Website\nwww.vgu.ac.in\nApplication Link\nNot Applicable – apply via email only\nEmail Address to Apply\n[email protected]\nDisclaimer for Candidates: This job information is based on a recruitment advertisement published in the newspaper and is shared here for information purposes only. Facultyplus.com is not the recruiter and is not involved in the selection process. All recruitment decisions, including eligibility, selection, salary and joining, are handled only by the recruiting institution. Candidates apply at their own discretion.\nOrganization address:\nSector-36,\nNRI Road,\nJagatpura,\nJaipur.\nReference Source: This job notification is based on the recruitment advertisement published in the newspaper.\nBenefits of Joining Vivekananda Global University:\nOpportunity to work at a university established by an Act of the Rajasthan Government\nNAAC A+ and ICAR accredited institution\nRanked 76th in India in the QS World University Rankings Asia 2027\nWide range of schools, from sciences and design to law, health and education\nFaculty, leadership, administrative and online educ"
     },
     {
+      "source": "Google News",
+      "title": "UPESSC directed to clarify reservation migration process in assistant professor recruitment drive",
+      "org": "India Today",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPR281ejFQS2tTdTh2Nnd0MWh4akVwUWVIOHZ3RGUydkhLTlRxRV9VQjVTVVJpeGh1a25UTktFNUdQT2xodFlmUlZ1RTc2NU1Sc1M5elNZRUhNTG9VZzd2N001eWlmMmQ1VE5FV0NkZGI3RFN0U0hESm5MaXF6ZWhlSG11cXFqMnVLTXB0NlV0VFZqTDFlN3dzSUpoMTBhWVVXR3hyWDlhTFg5TDVDUDN4cTQ5cG9uRVgtYXB0T1RKQVJYRnNVNE0wdVVhVzl3VktzQS11dnpPTnNlZWxfTjNMSEYxNDA?oc=5",
+      "region": "UP-NCR",
+      "postedAt": "2026-12-04",
+      "lastDate": null,
+      "query": "UPESSC assistant professor",
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 64,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": null,
+          "text": "UP-NCR, outside core NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "c3a5fe61430a",
+      "firstSeen": "2026-12-04",
+      "openings": null,
+      "institution": {
+        "name": "UP Education Service Selection Commission",
+        "website": "https://upessc.up.gov.in",
+        "type": "Government",
+        "note": "Recruits for government and aided colleges in UP; working conditions depend on the college you are posted to.",
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [],
+      "adText": null
+    },
+    {
       "source": "FreeJobAlert",
       "title": "SKNAU: Guest Faculty – 1 Posts",
       "org": "SKNAU",
@@ -1119,54 +1167,6 @@
         }
       ],
       "adText": "ZN ; . ’\n‘Gusw)) College of Agriculture\nWX . Gy (Sri Karan Narendra Agriculture University, Jobner)\nSe Kotputli, Dist.-Kotputli-Behror, Raj.-303107\nDr. M.K. Sharma Mob. No. 9602749904 (M)\nDEAN Email- dean.coakotputli@sknau.ac.in\nNo. F. /Estt./COA/KTP/2026/ &T0 Dated: 04.12.2026\nNOTICE FOR WALK IN INTERVIEW\nA walk in interview is scheduled for engaging guest faculty (outsource faculty/retired teachers) purely on\ncontractual basis for teaching below mentioned courses to B.Sc. (Hons.) Ag. Part I at College of Agriculture,\nPathredi, Kotputli.\nN. Course ualification\n1 MATH-111 1 (1+0) PG Degree in For theory class Rs.400/- per lecture with\n(Introductory relevant Maximum of 20000/- per semester (50\nMathematics subject lectures :\nInterested eligible candidates are invited to appear on the date and time as mentioned below with all the\noriginal documents and one set of self-attested documents in support of their claim to age, qualification,\nexperience etc.\nSubmission of Bio-Data:- 10.12.2026 (up to 10.00 A.M.)\nDate/Time of Interview:- 10.12.2026 (10.30 A.M onward)\nVenue: Dean Office, College of Agriculture, Kotputli (Pathredi, Kotputli)\nTerms and Condition:\n1. Required guest/outsources facuity will be engaged purely on contractual basis for one semester only\n(Sem. I Session 2026-27) ;\n2. The candidate should not be more than 65 years old.\n3. The selected candidates have no right io claim for regular appointment on any post, if advertised by\nthe university.\n4. If the performance of selected candidate is found unsatisfactory, service contract can be withdrawal\nwithout prior notice. ,\n5. No TA/DA will be paid to the candidate to attend the interview.\n6. Retired persons are requested to submit their PPO.\n7. The candidate should have a postgraduate (PG) degree in the relevant subject with either NET\nqualification or a PhD degree. N ye see\nIE\nCopy to the following for information :- DEAN .\n1. P.S. to the Hon'ble Vice-Chancellor, SKNAU, Jobner C.O.A., Kotp utli\n2. The Registrar, S(NAU, Jobner z i-Behror\n3. Dean & Faculty Chaisman, SENCOA, Jobner Distt.-Kotputli mal\n4. The Comptroller, SKNAU, Jobner |\n5. The Treasury Officer, SKNAU, Jobner\n6. The Incharge, CIMCA, SKNAU, Jobner for uploading the Notice on university website for\nwide publicity\n7. In-Charge, Student Section, COA, Kotputli. Db—\n8. Notice Board EAN\nDEAN\nC.0.A., Kotputil\npistt.-Kotputli-Behror"
-    },
-    {
-      "source": "Google News",
-      "title": "UPESSC directed to clarify reservation migration process in assistant professor recruitment drive",
-      "org": "India Today",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPR281ejFQS2tTdTh2Nnd0MWh4akVwUWVIOHZ3RGUydkhLTlRxRV9VQjVTVVJpeGh1a25UTktFNUdQT2xodFlmUlZ1RTc2NU1Sc1M5elNZRUhNTG9VZzd2N001eWlmMmQ1VE5FV0NkZGI3RFN0U0hESm5MaXF6ZWhlSG11cXFqMnVLTXB0NlV0VFZqTDFlN3dzSUpoMTBhWVVXR3hyWDlhTFg5TDVDUDN4cTQ5cG9uRVgtYXB0T1RKQVJYRnNVNE0wdVVhVzl3VktzQS11dnpPTnNlZWxfTjNMSEYxNDA?oc=5",
-      "region": "UP-NCR",
-      "postedAt": "2026-12-04",
-      "lastDate": null,
-      "query": "\"assistant professor\" management recruitment Delhi",
-      "subjectMatch": false,
-      "preferred": true,
-      "matchScore": 64,
-      "matchReasons": [
-        {
-          "ok": null,
-          "text": "Subject not stated: check the ad"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": null,
-          "text": "UP-NCR, outside core NCR"
-        },
-        {
-          "ok": true,
-          "text": "Government institution: UGC pay scale"
-        },
-        {
-          "ok": null,
-          "text": "Scored from the title only"
-        }
-      ],
-      "id": "c3a5fe61430a",
-      "firstSeen": "2026-12-04",
-      "openings": null,
-      "institution": {
-        "name": "UP Education Service Selection Commission",
-        "website": "https://upessc.up.gov.in",
-        "type": "Government",
-        "note": "Recruits for government and aided colleges in UP; working conditions depend on the college you are posted to.",
-        "reviews": null
-      },
-      "seats": null,
-      "notices": [],
-      "adText": null
     },
     {
       "source": "Official site",
@@ -2564,7 +2564,7 @@
       "region": "Delhi",
       "postedAt": "2026-11-19",
       "lastDate": null,
-      "query": "\"assistant professor\" recruitment Haryana",
+      "query": "\"assistant professor\" recruitment Jaipur",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,
@@ -2936,7 +2936,7 @@
       "region": "Delhi",
       "postedAt": "2026-12-03",
       "lastDate": null,
-      "query": "\"assistant professor\" commerce recruitment",
+      "query": "\"assistant professor\" management recruitment Delhi",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,

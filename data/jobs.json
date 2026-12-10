@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:14:23.228Z",
+  "updatedAt": "2026-12-10T02:21:25.105Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -7,11 +7,11 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 53
+      "count": 59
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,14 +19,165 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "googleNews": {
       "ok": true,
-      "count": 592
+      "count": 602
     }
   },
   "jobs": [
+    {
+      "source": "FreeJobAlert",
+      "title": "KNC: Assistant Professor (on Guest Basis) – 1 Posts",
+      "org": "KNC",
+      "url": "https://www.freejobalert.com/articles/knc-assistant-professor-on-guest-basis-recruitment-2026-3089123",
+      "region": "Delhi",
+      "sourceState": "delhi",
+      "postedAt": "2026-12-09",
+      "lastDate": "2026-12-22",
+      "qualification": "M.Phil/Ph.D, Graduate",
+      "advtNo": "KNC/2026",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 48,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": false,
+          "text": "Guest post: a step down from your permanent job"
+        }
+      ],
+      "id": "7413aef51efb",
+      "firstSeen": "2026-12-10",
+      "openings": 1,
+      "institution": null,
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://www.du.ac.in/uploads/new-web/09122026_Advertisement-Guest-Mathematics.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "7 Tefal! NEHRU COLLEGE\nBACT AER Chics aeigh KAMALA NEI a\n(fecett favafacare ) LD> (University of De’ ne ;\nbgp 2 SF x i ith ‘A’ Grade\nbai ele NS fb ype ‘Ss rust Kraft ar, Now Deb 90048\naTTeT Slfdt APT, Ae feeett-110049 A August Kranti Marg,\n:011- at Phone : 011-26494881\nStuy : 011-26494881 (=) : .\n$-Fel : office@kne.du.ac.in —— —— Email : office@knc.du.ac.in\nqaaee : www.kne.du.ac.in aT ie Website : www.knc.du.ac.in\nmac 7 et hl nl\nAdvt. No. KNC/2026/ December 09, 2026\nAdvertisement for the post of Assistant Professor on guest basis\nThere will be a Walk-in interview for the post of Assistant Professor on Guest basis in the\nfollowing department, in the Committee Room of the College.\nSr Department | No. of | Category of Post/s Date & Time of the\nNo. Post/s interview .\n1. 1-OBC 22.12.2026 at 11.00 am\nQualification and Eligibility:\nThe qualifications and eligibility for appointment of Assistant Professor (on Guest Basis)\nshall be the same as those prescribed for the regular appointment of Assistant Professor\nunder the UGC Regulations and the norms/ guidelines of the University of Delhi.\nAs per the University rules, the minimum API score prescribed for shortlisting is:\n¢ 55 for UR/EWS/OBC candidates.\ne 50 for SC/ST/PWBD candidates.\nHonorarium:\nThe honorarium of Assistant Professor (on Guest Basis) shall be %1,500/- per lecture, subject\nto a maximum of %50,000/- per month. Benefits of Allowances, Pension, Gratuity, Leave etc.\nare not admissible to Assistant Professor (on Guest basis) as admissible to regular teachers.\nImportant Instructions:\n1. Candidates must bring a duly signed Resume, API Score Calculation Sheet, and all\noriginal certificates / testimonials, including caste/category / PwBD certificates (where\napplicable), at the time of the interview.\n2. The College reserves the right to cancel or postpone the interview, increase or\ndecrease the number of vacancies, change the category or nature of the posts\nadvertised, or not fill any or all of the vacancies without assigning any reason.\n3. No TA/DA shall be admissible for attending the interview.\n4. Candidates must report 30 minutes before the scheduled time of the interview for\nverification of documents and API score.\n) je\nProf. (Dr.) Pavitra Bhardwaj\nPrincipal"
+    },
+    {
+      "source": "FreeJobAlert",
+      "title": "Lady Irwin College: Assistant Professor – 1 Posts",
+      "org": "Lady Irwin College",
+      "url": "https://www.freejobalert.com/articles/lady-irwin-college-assistant-professor-recruitment-2026-3089122",
+      "region": "Delhi",
+      "sourceState": "delhi",
+      "postedAt": "2026-12-09",
+      "lastDate": "2026-12-28",
+      "qualification": "Post Graduate",
+      "advtNo": "–",
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 70,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Well-regarded institution"
+        }
+      ],
+      "id": "31b73af3950a",
+      "firstSeen": "2026-12-10",
+      "openings": 1,
+      "institution": null,
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://www.du.ac.in/uploads/new-web/09122026_Walk-in-Interview-Psychology-Guest%20faculty%20.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "EGE LADY IRWIN COLLEGE\n (University of Deihi)\nfroRI s, 1 fel - 110001 Sikandra Road, New Delhi-110001\n T\n Email : director@lic.du.ac.in\n -d: director@lic.du.ac. in\n NOTICE\n Date: 09.12.2026\n Walk-in interview for guest appointment of Assistant professor(s) for the academic session 2026-27.\n Following is the vacant positions.\n S. No. Department Vacant Position Date & Time of Interview\n 1. Department of Human\n 1(OBC) Monday, 28h Dec. 2026\n Development & Childhood Studies 9:30 am\n (Psychology)\n Note:\n 1. Please bring your resume together with all the certificates/testimonials with you.\n 2. Candidates belonging to SC/ST/OBC/ Persons With Benchmark with Disabilities categories should\n keep ready a\n self- attested copy of certificate issued by Competent Authority in the prescribed format as stipulated by the\n Government of India. The OBC Candidates who belong to the 'Non-Creamy Layer and whose caste appears in the\n Central List or the OBCs only, shall be eligible to be considered for appointment under the OBC category\n (Validity\n period of OBC certificate in respect of 'non-creamy layer status of the Candidates as per DOPT Office\n Memorandum No. 360362/2013-Estt. (Res l) dated 31 March 2016). The non-creamy layer certificate should issued\n after 31st March 2026.\n3. Qualifications for guest faculty shall be the same as those prescribed for appointment of regular\n Assistant professor\n of Universities/College in UGC regulations.\n4. The concerned faculty would be paid honorarium@ 1500/- per lecture subject to a maximum of\n Rs. 50,000/- per\n month (in accordance with UGC letter No. F.25-1/2018(PS/Misc.) dated 28.01.2019).\n5. The College/University teachers are permitted to take classes as guest faculty in another institute/college subiject to\n the condition that such allocation of additional classes to the concerned faculty is over and above the prescribed\n workload as notified vide Notification No. Estab-T/workload/2022/1883 dated 14.11.2022 in his/her\n College/University.\n 6. The faculty concerned will be required to take a No Objection Certificate and a certificate to the effect that the\n teacher is already taking classes as per the prescribed workload as notified vide notification No, Estab\n T/workload/2022/1883 dated 14. 11.2022 from the parent institution.\n 7. The said faculty shall be permitted to take upto 04 credit course as Guest Faculty in a Semester and only in one\n institute/college other than parent institute/college.\n8. Retired teachers may also be considered for appointment as Guest Faculty subject to a maximum age limit of 70.\n9. Number of posts can vary depending upon the workload. 10. No TADA shall be paid for attending the interview.\nNla 4aana\nProf. Neelima Asthana\nDirector\nLady Irwin College"
+    },
+    {
+      "source": "Official site",
+      "title": "Teaching Staff",
+      "org": "GJUST Hisar",
+      "url": "https://gjust.ac.in/Page/Index_Department_Downloads/Teaching_Staff/3504",
+      "region": "Haryana",
+      "postedAt": null,
+      "lastDate": null,
+      "official": true,
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 62,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": null,
+          "text": "Haryana, outside core NCR"
+        },
+        {
+          "ok": true,
+          "text": "Well-regarded institution"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "84e69f097273",
+      "firstSeen": "2026-12-10",
+      "openings": null,
+      "institution": {
+        "name": "GJUST Hisar",
+        "website": "https://gjust.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://gjust.ac.in/portal/upload/Official_Website_Notice.pdf",
+          "inApp": true
+        },
+        {
+          "url": "https://gjust.ac.in/portal/upload/Reservation%20Roster%20of%20Teaching%20Staff_09December2026_15-15-33-17.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "Pt. Deendayal Upadhyaya Computer & Informatics Centre (PDUCIC)\n Guru Jambheshwar University of Science & Technology, Hisar\n (Established by State Legislature Act 17 of 1995)\n ‘A+’ Grade NAAC Accredited\n NOTICE\nIt is hereby informed to all students and stakeholders that the following are the only official\ndomains of websites of Guru Jambheshwar University of Science & Technology (GJUST),\nHisar:\n  gjust.ac.in\n  ddegjust.ac.in\n  gjuonline.ac.in\n  gjust.digitaluniversity.ac\n  gjust.org (for email services only)\nStudents, faculty members and the general public are strictly advised to use only the above\nofficial websites for any communication, admission-related activities, fee payments and\naccessing University’s other information.\nAll are cautioned to remain alert and careful while dealing with any other websites or domain\nnames that may appear similar to the University’s official ones. The University shall not be\nresponsible for any loss, fraud or misrepresentation arising from interactions or transactions\ncarried out through unauthorized or fake domains.\nStudents and the public are advised to verify the authenticity of any communication claiming\nto be from GJUST, Hisar before taking any action.\n Director, PDUCIC"
+    },
     {
       "source": "FreeJobAlert",
       "title": "CVS: Assistant Professor – 10 Posts",
@@ -2413,7 +2564,7 @@
       "region": "Delhi",
       "postedAt": "2026-11-19",
       "lastDate": null,
-      "query": "\"assistant professor\" recruitment Jaipur",
+      "query": "\"assistant professor\" recruitment Haryana",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,
@@ -2778,6 +2929,48 @@
       "adText": null
     },
     {
+      "source": "Google News",
+      "title": "VDU Faculty Recruitment 2026 – Walkin for 37 Head of the Department, Assistant Professor Posts",
+      "org": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMkh5VXpxcUs2b2xSeHM2Rzl4b1lwNURtTl91MzQ5QmhjYmVuNFhkaUV1LWx4eU1sWGZ2Rk8ybndweF9iWmxUWVdHczFlV25fVG5FcVNHYUFzWjk0UGRjWUtTTGYxbWE2OFVicDI3Y2daTjRnbF9Jbk5WdVBuZEQwejNWRWRFc0dPUUplSHhmejFpWk51enhxdkNPXzIwTDQ1UHV5dnZETjBqNDZqeWc?oc=5",
+      "region": "Delhi",
+      "postedAt": "2026-12-03",
+      "lastDate": null,
+      "query": "\"assistant professor\" commerce recruitment",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 63,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "ba7f75c19cf8",
+      "firstSeen": "2026-11-18",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": null
+    },
+    {
       "source": "LinkedIn",
       "title": "Business Administration Assistant Professor",
       "org": "Selection Search",
@@ -2974,48 +3167,6 @@
       "seats": null,
       "notices": [],
       "adText": "ABOUT RISHIHOOD UNIVERSITY Rishihood is India’s first national transformation university. It prepares learners to solve the big problems of tomorrow. Our transformative education is built on three pillars: Personal Impact – developing physical, intellectual, emotional, and spiritual strength. Professional Impact – building real-world skills through industry-integrated, practice-based learning. Public Impact – fostering interdisciplinary thinking and a commitment to nation-building. At Rishihood, we nurture leaders who will transform themselves, their professions, and the nation. POSITION | Assistant Professor / Associate Professor – Programming & Data Structures Purpose SASTech, the Sajjan Agarwal School of Technology, is Rishihood University's deep tech school, built on a ₹100 crore endowment, India's first of its kind, with a mandate to build the country's technological sovereignty in AI, robotics, and other critical systems. Rishihood's broader mission is nation building through education, producing builders and ethical leaders, not just degree holders. The B.Tech in CS and Data Science is an established programme with students across several batches, and our faculty team is growing with it. Every student begins with programming, and what they learn there decides how confident they feel for the rest of the degree. Students who get this foundation right find machine learning, systems and data courses far easier, and walk into internships and placements with real confidence. You will take ownership of this foundation, and grow the area through research and new courses. We are looking for a full time faculty member for the whole Programming and Data Structures area, not a single course, joining as an Assistant Professor or Associate Professor depending on experience. This is a teaching and research role. Teaching is the core, and you will have the freedom to start or continue research in your area. You will teach students who arrive with very different levels of prior experience, and you will be expected to teach across the area as the programme grows. As you grow, you will take on Track Lead responsibilities: shaping the curriculum for the area, helping build the faculty team, and bringing real industry problems into the classroom. Responsibilities Teach Problem Solving and Programming (including the CS Minor course), with problem solving at the centre of every class, in Python and C++ or Java. Teach Data Structures and Algorithms (DSA I and II), covering"
-    },
-    {
-      "source": "Google News",
-      "title": "VDU Faculty Recruitment 2026 – Walkin for 37 Head of the Department, Assistant Professor Posts",
-      "org": "FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMkh5VXpxcUs2b2xSeHM2Rzl4b1lwNURtTl91MzQ5QmhjYmVuNFhkaUV1LWx4eU1sWGZ2Rk8ybndweF9iWmxUWVdHczFlV25fVG5FcVNHYUFzWjk0UGRjWUtTTGYxbWE2OFVicDI3Y2daTjRnbF9Jbk5WdVBuZEQwejNWRWRFc0dPUUplSHhmejFpWk51enhxdkNPXzIwTDQ1UHV5dnZETjBqNDZqeWc?oc=5",
-      "region": "Delhi",
-      "postedAt": "2026-11-14",
-      "lastDate": null,
-      "query": "\"assistant professor\" management recruitment Delhi",
-      "subjectMatch": false,
-      "preferred": false,
-      "matchScore": 63,
-      "matchReasons": [
-        {
-          "ok": null,
-          "text": "Subject not stated: check the ad"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": true,
-          "text": "Delhi NCR"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        },
-        {
-          "ok": null,
-          "text": "Scored from the title only"
-        }
-      ],
-      "id": "ba7f75c19cf8",
-      "firstSeen": "2026-11-18",
-      "openings": null,
-      "institution": null,
-      "seats": null,
-      "notices": [],
-      "adText": null
     },
     {
       "source": "LinkedIn",

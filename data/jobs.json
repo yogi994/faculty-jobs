@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T19:21:21.131Z",
+  "updatedAt": "2026-12-11T10:10:04.183Z",
   "sourceStatus": {
     "delhiUniversity": {
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "error": "https://rec.uod.ac.in/: HTTP 403; curl: curl: (22) The requested URL returned error: 403"
     },
     "watchlist": {
       "ok": true,
-      "count": 18
+      "count": 0
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 56
+      "count": 60
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,14 +19,141 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 25
+      "count": 27
     },
     "googleNews": {
       "ok": true,
-      "count": 587
+      "count": 584
     }
   },
   "jobs": [
+    {
+      "source": "FreeJobAlert",
+      "title": "NIFTEM: Assistant Professor – 1 Posts",
+      "org": "NIFTEM",
+      "url": "https://www.freejobalert.com/articles/niftem-assistant-professor-recruitment-2026-apply-online-3075473",
+      "region": "Haryana",
+      "sourceState": "haryana",
+      "postedAt": "2026-12-11",
+      "lastDate": "2026-12-25",
+      "qualification": "M.Phil/Ph.D, Any Post Graduate",
+      "advtNo": "AES-17011/8/2026-Conf_hall",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 64,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": null,
+          "text": "Haryana, outside core NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        }
+      ],
+      "id": "c37bcd51dd5d",
+      "firstSeen": "2026-12-11",
+      "openings": 1,
+      "institution": {
+        "name": "NIFTEM Kundli",
+        "website": "https://niftem.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/niftem-reviews",
+          "scope": "all staff",
+          "count": 22,
+          "overall": 3.8,
+          "culture": 3.3,
+          "workLife": 3.5,
+          "jobSecurity": 3.1,
+          "salary": 3.3,
+          "careerGrowth": 3.1,
+          "skillDevelopment": 4.2,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "Beautiful and green campus. Helpful people and regular extracurricular activities.",
+            "You have highly sophisticated instrument Good place",
+            "Excellent for those who want to kick-start their career in food technology and expect better opportunities and career growth in food technology field"
+          ],
+          "dislikes": [
+            "The position in temporary",
+            "Neither dislikes for the office",
+            "Poor life quality outside campus. No proper amenities."
+          ]
+        }
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://niftem.ac.in/storage/careers/openings/NUDzF9gUYTpsDtfoB1uAx4uigRvuotsBEg5dCN8v.pdf",
+          "inApp": true
+        },
+        {
+          "url": "https://niftem.ac.in/storage/careers/openings/LYOEmdCiR6iwh1vznXVjZqTJ4GN1IohKiP2Yy2iJ.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "रा य खा य ौ यो गक उ यमशीलता एवं बंधन सं थान\n खा य सं करण उ योग मं ालय, भारत सरकार के अधीन) रा !य मह#व का सं थान(\n National Institute of Food Technology Entrepreneurship and Management\n (An Institute of National Importance under Ministry of Food Processing Industries, Government of India)\nस यमेव जयते\n Advertisement No. AES-17011/8/2026-Conf_hall Date: 23/10/2026\n Advertisement for Contractual Position\n NIFTEM has opening for teaching position purely on Contract Basis for Indian Nationals for the\n department detailed below. Applicants with good academic record, teaching/research experience and\n working in related areas of research are encouraged to apply.\n Total Emoluments for Position: Rs. 70,900/- per month (All Inclusive)\n Details of the Position with Qualifications, Specialisations & Desirable qualifications etc. are as\n under:\n Department Name of No. of Qualifications, Specialisation & Desirable Qualifications\n the Position etc.\n Position\n Postharvest Assistant 01 Essential Qualifications:\n Technology Professor 1. Master’s Degree with 55% Marks (or an equivalent\n Bioprocessing grade in a point-scale wherever the grading system is\n followed) from and Indian University, or an\n and\n equivalent degree from an accredited foreign\n Environmental University in any of the following specialization:\n Sciences\n (PHTBES) Life Sciences and other allied Sciences, Food Science and\n Technology, Agricultural Process Engineering, Basic and\n Applied Sciences, Agriculture Science, Bio-process\n Engineering, Chemical Engineering, Food Biotechnology,\n Microbiology.\n (One of the degree should be in above specialization at\n Masters/ Ph.D Level\n i. Ph. D. in any of the above-mentioned subjects.\n ii. In addition to the above qualifications, the candidate\n must have cleared the National Eligibility Test (NET)\n conducted by the UGC, CSIR, ICMR, ICAR, DBT or\n similar test accredited by the UGC like SLET/SET or\n who are or have been awarded a Ph.D. Degree in\n accordance with the University Grands Commission\n (Minimum Standards and Procedure for Award of\n M.Phill./ Ph.D. Degree) Regulations. 2009 or 2016 and\n their amendments from time to time as the case may be.\n Desirable:\n  Experience in any/of the above fields as evident from\n research work, Publications, patents etc.\n  Having experience in Microbial Engineering.\n An excellent academic record throughout, in addition to\n proven tract record of outstanding research ability in food\n sector, candidate should have published minimum 5 research\n papers in referred journals as per UGC guidelines with\n minimum cumulative impact factor of 10.\n\fGeneral Instructions:\n 1. The Position is purely on Contract basis initially for One Year and extendable as per requirement of the\n Institute.\n 2. The application form can be downloaded from the website www.niftem.ac.in.\n 3. The eligible and interested persons are required to apply and send the application in the prescribed format\n for the above said posts along with the relevant enclosures to recruitmentniftem@gmail.com till\n 12/11/2026.\n 4. Applicants are requested to send the copies of all certificates, marksheets, evidence of teaching, research,\n Ph.D., NET certificates, copies of reprints of published articles, certificate containing the record of date of\n birth etc along with the prescribed application form.\n 5. Incomplete application form without photograph, signatures and other documents shall be summarily\n rejected. NIFTEM shall not entertain any correspondence in case of incomplete information and\n evidences.\n 6. No correspondence regarding consideration of late applications will be entertained.\n 7. The prescribed essential qualifications are the minimum and the mere possession of the same does not\n entitle candidates to be called for interview. Where the number of applications received in response to an\n advertisement is large and it will not be convenient or possible to interview to a reasonable limit on the\n basis of qualifications / experience higher than the minimum prescribed in the advertisement.\n 8. Short-listing of the candidates will be done largely on the pattern prescribed by UGC in Appendix-\n II Table-3(A) and the relevant experience will also be given due weightage.\n 9. The eligibility of the candidates will be determined on the basis of qualifications / experience /\n publications etc. acquired by them up to the last date fixed for receipt of applications.\n 10. NIFTEM reserves the right to Not to fill up any of the advertised position(s) / modify/ withdraw/ cancel\n any communication made to the candidate(s) at any stage in the process of selection in case any\n inadvertent mistake is detected even after issue of appointment letter.\n 11. The last date for submission of applications in all respects shall be 12/11/2026.\n 12. An undertaking to be given by the candidate mentioning that ‘the publications submitted by them are\n free from any plagiarism and if any plagiarism is found later, their candidature / selection shall stand\n rejected/ cancelled.\n 13. As per the UGC communication dated 21st September 2016, “if the M.Phil/Ph.D. degree is awarded by a\n Foreign University, the Indian Institution considering such a degree shall refer the issue to a Standing\n Committee constituted by the concerned institution for the purpose of determining the equivalence of\n the degree awarded by the foreign University”.\n 14. In case of any difficulty in submitting application, please contact at 0130-228-1020.\nNo request for change of position(s) and update of new information in the application form will be\nentertained after the last date of application.\nOnly SMS alert/ email shall be sent for calling the shortlisted candidates for interview."
+    },
+    {
+      "source": "Google News",
+      "title": "MDU Rohtak Recruitment 2026: 13 Teaching Posts, Walk-in 16 Dec",
+      "org": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nQTdzZ3ZpLW5GV1o1bWJ3T1B0dldXYS1EZW9reDUtS3pFeUpOWmdoWTJIalRYbmliX3RsczR6NjJZOTdjX3FUSU9Ubzg0YXZqWE1aZWhhcmxZUnQ4a1JNclFOa1c3b0VvZEVUellYei05cGQ0d0NZbklvZw?oc=5",
+      "region": "Delhi",
+      "postedAt": "2026-12-07",
+      "lastDate": null,
+      "query": "RPSC assistant professor",
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 72,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "b7b2caf5c241",
+      "firstSeen": "2026-12-11",
+      "openings": null,
+      "institution": {
+        "name": "Maharshi Dayanand University",
+        "website": "https://mdu.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [],
+      "adText": null
+    },
     {
       "source": "FreeJobAlert",
       "title": "KNC: Assistant Professor (on Guest Basis) – 1 Posts",
@@ -1823,59 +1950,6 @@
     },
     {
       "source": "Official site",
-      "title": "Notice- Regarding Submission of Deficient Documents for the post of Assistant Professor in the School of Heritage Research & Management (SHRM) in Archaeology/ Conservation and Museology discipline und",
-      "org": "Ambedkar University Delhi",
-      "url": "https://aud.delhi.gov.in/sites/default/files/2026-11/shrm-shortfall.pdf",
-      "region": "Delhi",
-      "postedAt": null,
-      "lastDate": "2026-12-07",
-      "official": true,
-      "subjectMatch": true,
-      "preferred": true,
-      "matchScore": 88,
-      "matchReasons": [
-        {
-          "ok": true,
-          "text": "Management / business: close to your field"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": true,
-          "text": "Delhi NCR"
-        },
-        {
-          "ok": true,
-          "text": "Government institution: UGC pay scale"
-        },
-        {
-          "ok": null,
-          "text": "Scored from the title only"
-        }
-      ],
-      "id": "a0142c0f372d",
-      "firstSeen": "2026-11-30",
-      "openings": null,
-      "institution": {
-        "name": "Ambedkar University Delhi",
-        "website": "https://aud.ac.in",
-        "type": "Government",
-        "note": null,
-        "reviews": null
-      },
-      "seats": null,
-      "notices": [
-        {
-          "url": "https://aud.delhi.gov.in/sites/default/files/2026-11/shrm-shortfall.pdf",
-          "inApp": true
-        }
-      ],
-      "adText": "‘ Si. ham, sidsep2 feraferencta feech a2 Dr. B.R. Ambedkar University Delhi\noO Established by the Act of Legislative Aaseab of National Capital Territory of Delhi\nRECRUITMENT AND PROMOTION CELL\nRef No.: AUD/55-1(156)/Rect./2026/ 1/#6 Date: 30.11.2026\n| NOTICE\nSubmission of Deficient Documents for the post of Assistant Professor in the School of\nHeritage Research & Management (SHRM) in Archaeology/ Conservation and Museology\ndiscipline under SC & EWS Categories.\n| Reference : ADVT. NO. AUD/55-1(49)/Rect./2025 dated 03.12.2025\n| As per preliminary screening of the applications received for the post of Assistant Professor\nin School of Heritage Research & Management (SHRM) in Archaeology/ Conservation and\nMuseology discipline under SC & EWS Categories with reference to Advt. No. AUD/55-\n1(49)/Rect./2025 dated 03.12.2025, the discrepancies/shortfall of documents noticed in respect of\napplicants are detailed in Annexure—I and Annexure-II. Candidates are advised to check their status\nagainst their Application Form Number in the respective Annexures.\nCandidates who have not yet submitted the hard copy of their online application form, along\nwith all supporting enclosures as indicated in Annexure~—I and Annexure-II, are required to submit\nthe same physically or by speed post/registered post to the Recruitment & Promotion Cell, Room\nNo. 31A, Dr. B. R. Ambedkar University Delhi, Kashmere Gate Campus, Delhi—110006, latest by\n07.12.2026.\nCandidates who are required to submit certain documents, as indicated against their\napplication form number in Annexure-I and Annexure- II are required to submit the same by email\nto careers@aud.ac.in latest by 07.12.2026. Candidates submitting information/documents by\nemail are required to clearly mention their application number, name and post applied (with\ndiscipline) in the subject line of the email and submit all relevant documents (application form,\neducational certificates, mark sheets, experience certificates, research papers, etc., as applicable) in\n: a single PDF document.\nIf the required information/documents are not received by 07.12.2026, it shall be presumed\nthat the applicant has nothing to submit and the candidature of such applicant shall be assessed\naccordingly. No further request/correspondence shall be entertained after the last date of submission\nof information/documents in this regard.\nDeputy Registrar\nRecruitment & Promotion Cell\n. 3. Gam. sso feratcencra eect & >» Dr. B.R. Ambedkar University Delhi\n‘- Established by the Act of Legistative ionut of National Capital Territory of Delhi\nAnnexure-I\nNOTICE\nDISCREPANCIES / DEFICIENT DOCUMENTS FOR THE POST OF ASSISTANT\nPROFESSOR IN SCHOOL OF HERITAGE RESEARCH & MANAGEMENT (SHRM) IN\n_ ARCHAEOLOGY/ CONSERVATION AND MUSE DISCIPLINE UNDER SC CATEGORY\nADVT. NO. AUD/55-1(49)/Rect./2025 DATED 03.12.2025\nDocuments Required/ Documents to be submitted.\neS CAUT14826 | Submit the Ph.D. degree.\n; CAUT14827 Submit copy! proof of research publication at 4.1 Serial No. (2)\nof application form.\n; CAUT14863 Submit capiealproot of research publications mentioned at 4.1\nof application form..\nSubmit the experience certificate, clearly mentioning the\n4 CAUT14937 | position held, pay scale, and duration of the service from\nOctober 2024 to May 2025.\na. CAUTI5107 Submit e hard copy of the application form along with all\nsupporting documents.\n| CAUT15469 | Submit NET & JRF Award Certificate\n1.) Submit the Ph.D. compliance certificate as per UGC\nRegulations (as Annexure-I mentioned in the advertisement).\nCAUT15578\n2.) Submit the experience certificate, clearly mentioning the\nposition held, pay scale, and duration of the service. ;\nbmi d f icati i\nCAUTI5703 Submit é hard copy of the application form along with all\nsupporting documents.\nCAUT16097 Submit a hard copy of the application form along with all\n12 supporting documents.\ndi Alanz. sidsenz eraferencra eect &e Dr, BR. Ambedkar University Delhi\n€ Y\nm Established by the Act ef Legistative Assembly of National Capital Territory of Dethi\nDocuments Required/ Documents to be submitted.\na CAUT16109 Submit copies/proof of research publications mentioned at 4.1\nof application form..\nit a hard 1 icati i\ncanrien Submi a hard copy 0 the application form along with all\nsupporting documents.\n15 | CAUT16233 Master's degree not in a0 athe discipline as per point 13.3 of\nthe advertisement. Submit, if you have any relevant proof.\nCAUT16506 Submit 4 hard copy of the application form along with all\n17 supporting documents.\nSubmit a hard f th lication f i ith all\n19 _| CAUTI6746 ubmi * ard copy of the application form along wi\nsupporting documents.\n| ter's d t i llied discipli i 3 of\nzs CAUT16883 Master's ingrer not in ane “ iscipline as per point 13.3 0\nthe advertisement. Submit, if you have any relevant proof.\nbmit a hard f th lication f 1 i\n| - CAUT16940 Submi x ard copy of the application form along with all\n| supporting documents.\nMaster's degree not in an allied discipline as per point 13.3 of\n24 LATTICE the advertisement. Submit, if you have any relevant proof.\nter's d t i lied discipli i Sof\ni CAUTI7585 Master's legree not in an a li iscipline as per point 13.3 0\nthe advertisement. Submit, if you have any relevant proof. :\nMaster's degree not in an allied discipline as per point 13.3 of\nCAUT17676 : aot\n28 “ the advertisement. Submit, if you have any relevant proof.\n1.) Submit the experience certificate, clearly mentioning the\nposition held, pay scale, and duration of the service.\n| 29 CAUT17786 | 2.) Submit a valid caste certificate issued by the competent\n| authority of GNCTD (as per Clause 13 of \"Other Instructions\"\n| in the advertisement).\n(Za\n|\n. 3. dam, sidsep ferateencta feccit & Dr, B.R. Ambedkar University Delhi <\ni a Established by the Act of Legislative Assembly of National Capital Territory. of Dethi\nDocuments Required/ Documents to be submitted. j\nSubmit a clarification along with documentary proof (e.g.,\nGazette notification / Class X certificate) regarding the\nCAUT17968 | :"
-    },
-    {
-      "source": "Official site",
       "title": "Advertisement Guest Faculty",
       "org": "Mohanlal Sukhadia University",
       "url": "https://mlsu.ac.in/jobs.php?action=show_News&cat=600",
@@ -2564,7 +2638,7 @@
       "region": "Delhi",
       "postedAt": "2026-11-19",
       "lastDate": null,
-      "query": "\"assistant professor\" recruitment Jaipur",
+      "query": "\"assistant professor\" recruitment Haryana",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,
@@ -3937,7 +4011,7 @@
       "org": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2w0Z2FaT0lnTE50Y3VUQTV5TFY4djFMWHlqalRDSDQ4V2REaEx0RzlzWks1RnkxNUlzRURETjJzVnVuN0pHQ3RndVZkSDZLRk52aEs1bVV3aTltUnVaNEU2Mm9OdGVUbzd6RkF1SkRSYnFPeUc0V0szbVBzcUpnMnUzTUYtRmx4c2FkYWVyLWM4MlNk?oc=5",
       "region": "Delhi",
-      "postedAt": "2026-12-09",
+      "postedAt": "2026-12-07",
       "lastDate": null,
       "query": "\"assistant professor\" management recruitment Delhi",
       "subjectMatch": false,

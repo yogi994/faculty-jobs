@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:10:04.183Z",
+  "updatedAt": "2026-12-12T05:11:10.304Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -7,7 +7,7 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "freeJobAlert": {
       "ok": true,
@@ -15,18 +15,182 @@
     },
     "facultyFeeds": {
       "ok": true,
-      "count": 220
+      "count": 200
     },
     "linkedin": {
       "ok": true,
-      "count": 27
+      "count": 26
     },
     "googleNews": {
       "ok": true,
-      "count": 584
+      "count": 589
     }
   },
   "jobs": [
+    {
+      "source": "FreeJobAlert",
+      "title": "SRCASW: Assistant Professor (Guest Faculty) – 1 Posts",
+      "org": "SRCASW",
+      "url": "https://www.freejobalert.com/articles/srcasw-assistant-professor-guest-faculty-recruitment-2026-3089868",
+      "region": "Delhi",
+      "sourceState": "delhi",
+      "postedAt": "2026-12-11",
+      "lastDate": "2026-12-21",
+      "qualification": "Post Graduate",
+      "advtNo": "SRCASW/NOTICE",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 48,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": false,
+          "text": "Guest post: a step down from your permanent job"
+        }
+      ],
+      "id": "01e63a150878",
+      "firstSeen": "2026-12-12",
+      "openings": 1,
+      "institution": null,
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://www.du.ac.in/uploads/new-web/11122026-rajguru-Guest-psychology.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "www.rajgurucollege.com\nES SHAHEED RAJGURU COLLEGE OF APPLIED SCIENCES FOR WOMEN\n(face) fagatdencre) (UNIVERSITY OF DELHI)\n; ia ans ager Uapera, (Rice Sexi Peelta GH aT) ~—- Vasundhara Enclave, (Adjoining Chilla Sports Complex)\n; feeait - 410096 Delhi - 110096\nGRATT 2 22623503 ,22623505 Phone(s) : 22623503,22623505\nSes elo 4x48 / RT} 22623504 PhoneiFax : 22623504\ndat Gd. / Ref. No. srcaswi..NOTICE«... fain / pate...ifldtess\nNOTICE\nApplications are invited for appointment of Assistant Professor on Guest Lecture basis for the academic session\n2026-27. Last date for the same will be 21.12.2026.\n| S. No. Department Vacant Position Email id |\n1 Psychology 1UR psychology _tic@rajguru.du.ac.in\nNotes:-\n1. Please bring your resume together with all the certificates/testimonials with you.\n2, Candidates belonging to SC/ST/OBC/Persons with Benchmark Disabilities categories should keep ready a self-\nattested copy of certificate issued by Competent Authority in the prescribed format as stipulated by the\nGovernment of India. The OBC Candidates who belong to the ‘Non-Creamy Layer’ and whase caste appears in\nthe Central List of the OBCs only, shall be eligible to be considered for appointment under the OBC category\n(Validity period of OBC certificate in respect of ‘non-creamy layer’ status of the Candidates as per DOPT Office\nMemorandum No. 36036/2/2013-Estt. (Res 1) dated 31 March 2016). The non-creamy layer certificate should\nissued after 31° March 2026.\n3. Qualifications for guest faculty shall be the same as those prescribed for appointment of regular Assistant\nProfessor of Universities/College in UGC regulations.\n4. The concerned faculty would be paid honorarium @ 1500/- per lecture subject to a maximum of Rs. 50,000/- per\nmonth (in accordance with UGC letter No, F.25-1/2018(PS/Misc.) dated 28.01.2019}.\n5. The College/University teachers are permitted to take classes as guest faculty in another institute/college subject\nto the condition that such allocation of additional classes to the concerned faculty is over and above the\nprescribed workload as notified vide Notification No. Estab T/workload/2022/1883 dated 14.11.2022 in his/her —\nCollege/University.\n6. The faculty concerned will be required to take a “No Objection Certificate and a certificate to the effect that the\nteacher is already taking classes as per the prescribed workload as notified vide notification No. Estab-\nT/workload/2022/1883 dated 14.11.2022 from the parent institution.\n7. The said faculty shall be permitted to take upto 04 credit course as Guest Faculty in a Semester and only in one\ninstitute/college other than parent institute/college.\n8. Retired teachers may also be considered for appointment as Guest Faculty subject to a maximum age limit of 70\nyears.\n9. Number of posts can vary depending upon the workload.\n10. No TA/DA shail be paid for attending the interview.\n(Professor Payal Mago)\nPrincipal. Ss Pee\nVosuinihars bicave, Raw Bolt. 110086"
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor",
+      "org": "St.Francis Hospital And College of Nursin",
+      "url": "https://www.linkedin.com/jobs/view/4499702380",
+      "region": "Rajasthan",
+      "location": "Ajmer Tehsil, Rajasthan, India",
+      "postedAt": "2026-12-11",
+      "lastDate": null,
+      "summary": "Ajmer Tehsil, Rajasthan, India",
+      "details": "Company Description St. Francis Hospital and College of Nursing is a healthcare and academic institution committed to advancing quality patient care and professional nursing education. The organization integrates clinical practice with classroom learning to prepare nursing students for modern healthcare environments. Faculty members work closely with hospital teams to ensure that teaching is grounded in real-world, evidence-based practice. The institution values integrity, compassion, and academic excellence, and encourages collaborative work among staff, students, and clinical professionals. Role Description The Assistant Professor role at St. Francis Hospital and College of Nursing is a full-time, on-site position located in Ajmer Tehsil. The Assistant Professor will design and deliver lectures, clinical demonstrations, and tutorials for nursing students, ensuring content aligns with regulatory standards and institutional curricula. Responsibilities include developing lesson plans, evaluating student performance through examinations and practical assessments, and providing academic advising and mentorship. The role also involves contributing to curriculum development, participating in faculty meetings and committees, and supporting accreditation and quality assurance activities. The Assistant Professor is expected to engage in scholarly activities, maintain up-to-date knowledge of clinical and educational best practices, and collaborate with hospital staff to coordinate effective clinical placements. Qualifications Advanced nursing qualification (e.g., Master’s in Nursing or equivalent) and current eligibility to practice as a registered nurse as per applicable regulations. Demonstrated experience in teaching or clinical instruction in nursing or a related healthcare field, preferably in a college or hospital-based program. Strong knowledge of nursing theory, clinical skills, and evidence-based practice, with the ability to integrate classroom and clinical learning. Effective communication, presentation, and interpersonal skills, with a student-centered and inclusive teaching approach. Ability to work collaboratively with faculty, administrators, and clinical teams, and to contribute to curriculum development and academic governance. Commitment to professional development, ethical practice, and maintaining compliance with regulatory and accreditation standards. Basic proficiency with educational and hospital information systems, and comfort using technol",
+      "applyUrl": null,
+      "applyEmail": null,
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 30,
+      "matchReasons": [
+        {
+          "ok": false,
+          "text": "Ad is for another subject (nursing)"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "a68e96009847",
+      "firstSeen": "2026-12-12",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": "Company Description St. Francis Hospital and College of Nursing is a healthcare and academic institution committed to advancing quality patient care and professional nursing education. The organization integrates clinical practice with classroom learning to prepare nursing students for modern healthcare environments. Faculty members work closely with hospital teams to ensure that teaching is grounded in real-world, evidence-based practice. The institution values integrity, compassion, and academic excellence, and encourages collaborative work among staff, students, and clinical professionals. Role Description The Assistant Professor role at St. Francis Hospital and College of Nursing is a full-time, on-site position located in Ajmer Tehsil. The Assistant Professor will design and deliver lectures, clinical demonstrations, and tutorials for nursing students, ensuring content aligns with regulatory standards and institutional curricula. Responsibilities include developing lesson plans, evaluating student performance through examinations and practical assessments, and providing academic advising and mentorship. The role also involves contributing to curriculum development, participating in faculty meetings and committees, and supporting accreditation and quality assurance activities. The Assistant Professor is expected to engage in scholarly activities, maintain up-to-date knowledge of clinical and educational best practices, and collaborate with hospital staff to coordinate effective clinical placements. Qualifications Advanced nursing qualification (e.g., Master’s in Nursing or equivalent) and current eligibility to practice as a registered nurse as per applicable regulations. Demonstrated experience in teaching or clinical instruction in nursing or a related healthcare field, preferably in a college or hospital-based program. Strong knowledge of nursing theory, clinical skills, and evidence-based practice, with the ability to integrate classroom and clinical learning. Effective communication, presentation, and interpersonal skills, with a student-centered and inclusive teaching approach. Ability to work collaboratively with faculty, administrators, and clinical teams, and to contribute to curriculum development and academic governance. Commitment to professional development, ethical practice, and maintaining compliance with regulatory and accreditation standards. Basic proficiency with educational and hospital information systems, and comfort using technol"
+    },
+    {
+      "source": "FacultyPlus",
+      "title": "Adjunct Faculty Recruitment Gurugram University, Gurugram",
+      "org": "Adjunct Faculty Recruitment Gurugram University, Gurugram",
+      "url": "https://www.facultyplus.com/adjunct-faculty-recruitment-gurugram-university-gurugram/",
+      "region": "Haryana",
+      "postedAt": "2026-11-06",
+      "lastDate": null,
+      "summary": "Gurugram University, Gurugram, Haryana has announced a walk-in interview for 3 Adjunct Faculty posts in the Department of Education. The notice invites practitioners, academicians, scholars, policymakers and professionals, both serving and retired, with expertise in education and related fields. Pay",
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 61,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Gurugram: your first choice"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        },
+        {
+          "ok": false,
+          "text": "Adjunct post: a step down from your permanent job"
+        }
+      ],
+      "id": "e2f4b9613ba9",
+      "firstSeen": "2026-12-12",
+      "openings": null,
+      "institution": {
+        "name": "Gurugram University",
+        "website": "https://gurugramuniversity.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/gurugram-university-reviews",
+          "scope": "all staff",
+          "count": 4,
+          "overall": 2.7,
+          "culture": 2.3,
+          "workLife": 4.9,
+          "jobSecurity": 2.8,
+          "salary": 2.3,
+          "careerGrowth": 2.6,
+          "skillDevelopment": 2.7,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "Being a state government University employee enjoy all benefits which a state govt. Employee enjoys plus no transfer for lifetime."
+          ],
+          "dislikes": [
+            "Exploitation of employees. There is lot of corruption in recruitment process."
+          ]
+        }
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://gurugramuniversity.ac.in/Notice/AdvtNo._AFT-3_2026.pdf",
+          "inApp": false
+        }
+      ],
+      "adText": "Jobs by DesignationAdjunct Faculty JobsArts and ScienceEducationFaculty PlusHaryanaGurugramJobs by LocationTeaching jobs\n Gurugram University, Gurugram, Haryana has announced a walk-in interview for 3 Adjunct Faculty posts in the Department of Education. The notice invites practitioners, academicians, scholars, policymakers and professionals, both serving and retired, with expertise in education and related fields. Pay is a daily honorarium of Rs. 2,000 to Rs. 4,000 depending on the level. The interview is on 12 November 2026 at 10:00 AM. This Adjunct Faculty Recruitment is a good chance for education experts to teach and guide students at a state university.\nDate Posted: 6th November 2026\nInstitution Name: Gurugram University, Gurugram\nAdvertisement/Notification No.: Advt. No. AFT-03/2026\nInstitution Profile: Gurugram University aspires to be one of the most prestigious universities in Haryana, serving as a microcosm of the Indian nation by welcoming students from every region, background and social stratum of society. The University has commenced its academic journey from the campus of the newly constructed Rao Tula Ram College of Science and Commerce. With a broad spectrum of academic programmes across diverse disciplines, Gurugram University (GU) is steadily progressing towards becoming a globally recognized institution.\nEmployment Type: Adjunct (engagement of one semester of 6 months up to six semesters of 3 years)\nPost Name/Designation: The university is hiring for the following posts\nDepartment\nPost Name\nSpecialization\nNo. of Posts\nEducation\nAdjunct Faculty\nEducation\n3\nTotal\n3\nTotal Vacancies: 3 (the number of positions may increase or decrease as per university requirement)\nRequired Educational Qualifications for Adjunct Faculty: Candidates should have\nQualification as prescribed by UGC or the respective statutory body\nRecognition by relevant bodies in their field\nExpertise in education, educational administration, educational psychology, teacher education, curriculum development, educational technology, research or educational policy\nFor candidates from industry, domain knowledge of significant value is enough, and the prescribed qualification is not an essential condition\nAge Limit: Engagement beyond 65 years is discouraged, except for persons with an exceptionally brilliant academic or industrial background.\nCandidate Profile: The university is looking for candidates who\nAre reputed practitioners, industry professionals, scientists, academicians, scholars or policymakers, serving or retired\nCan bring an external and real world perspective to classroom teaching\nCan guide students, advise faculty on research and take part in departmental activities\nPay Scale/Pay Level:\nStatus\nRemuneration per Day\nCeiling per Month\nProfessor/Equivalent\nRs. 4,000\nRs. 80,000\nAssociate Professor/Equivalent\nRs. 3,000\nRs. 60,000\nAssistant Professor/Equivalent\nRs. 2,000\nRs. 40,000\nTravel cost is given as per entitlement, up to six times per academic year, along with free lodging and boarding in the university guest house. Adjunct faculty work at the university for at least 2 days per visit.\nSelection Process: Candidates will be selected through the following stages\nWalk-in interview at the university\nRecommendation by the selection committee after department level review\nApproval by the competent authority\nJob Location: Gurugram, Haryana\nImportant Dates:\nActivity\nDate\nNotification Date\nNot Specified\nApplication Start Date\nNot Specified\nWalk-in/Interview Date\n12 November 2026, 10:00 AM (report at least half an hour early)\nVenue\nGurugram University, Sector-87, Gurugram\nApply Mode: Walk-In\nHow to Apply for this Post?\nThere is no online form for this opportunity. Eligible candidates should report at the venue on the interview date with the filled application form and original documents. Late arrivals will not be allowed to appear.\nApplication Procedure: Candidates need to follow the steps given below to apply for this post\nCheck that you meet the UGC qualification requirements, or the industry expertise criteria\nDownload the application form from the university website and fill it in\nKeep your original documents and one set of self-attested copies ready\nReach the venue at least half an hour before 10:00 AM on 12 November 2026\nAppear for the walk-in interview\nDocuments Required: Candidates should keep the following documents ready (Kindly Read the Notification)\nFilled application form\nOriginal degrees and educational certificates\nOne set of self-attested copies of all documents\nProof of professional experience and recognition\nAge proof/Date of birth certificate\nRecent passport-size photograph\nImportant Links:\nLink Type\nDetails\nOfficial Notification\nGurugram University Adjunct Faculty Recruitment Notification (This link is taken from the institution official website)\nInstitution Official Website\nwww.gurugramuniversity.ac.in\nApplication Link\nNot Applicable – apply via walk-in only\nDisclaimer for Candidates: Candidates are requested to carefully read and review the official notification before applying, as the information above is presented for general reference only and the official advertisement shall be treated as final and authoritative in case of any discrepancy.\nInstitution address:\nGurugram University,\nSector-51,\nGurugram,\nHaryana – 122003,\nIndia.\nBenefits of Joining Gurugram University:\nChance to share your expertise with students at a state university\nDaily honorarium of Rs. 2,000 to Rs. 4,000 depending on your level\nTravel support and free guest house lodging and boarding\nFlexible engagement from 6 months up to 3 years\nOpportunity to work with faculty on teaching, research and industry links\nFrequently Asked Questions for Adjunct Faculty Recruitment\nWho has issued this notice?\nGurugram University, Gurugram, Haryana.\nWhat is the advertisement number?\nAdvt. No. AFT-03/2026.\nHow many posts are available?\nThere are 3 posts in the Department of Education.\nWho can apply?\nPractitioners, academicians, schola"
+    },
     {
       "source": "FreeJobAlert",
       "title": "NIFTEM: Assistant Professor – 1 Posts",
@@ -1715,61 +1879,6 @@
     },
     {
       "source": "FreeJobAlert",
-      "title": "MLSU: Visiting Faculty – 1 Posts",
-      "org": "MLSU",
-      "url": "https://www.freejobalert.com/articles/mlsu-visiting-faculty-recruitment-2026-walkin-3086140",
-      "region": "Rajasthan",
-      "sourceState": "rajasthan",
-      "postedAt": "2026-12-01",
-      "lastDate": "2026-12-08",
-      "qualification": "Post Graduate, Diploma",
-      "advtNo": "Visual Arts/UCSSH/MLSU/2026/8871",
-      "subjectMatch": false,
-      "preferred": false,
-      "matchScore": 31,
-      "matchReasons": [
-        {
-          "ok": null,
-          "text": "Subject not stated: check the ad"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": false,
-          "text": "Rajasthan: you want to move to NCR"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        },
-        {
-          "ok": false,
-          "text": "Visiting post: a step down from your permanent job"
-        }
-      ],
-      "id": "7367ba243962",
-      "firstSeen": "2026-12-01",
-      "openings": 1,
-      "institution": {
-        "name": "Mohanlal Sukhadia University",
-        "website": "https://mlsu.ac.in",
-        "type": "Government",
-        "note": null,
-        "reviews": null
-      },
-      "seats": null,
-      "notices": [
-        {
-          "url": "https://mlsu.ac.in/jobs_data/1218_ilovepdf_merged%20(3).pdf",
-          "inApp": true
-        }
-      ],
-      "adText": "DEPARTMENT OF VISUAL ARTS, UCSSH\n MOHANLAL SUKHADIA UNIVERSITY, UDAIPUR\n No. Visual Arts/UCSSH/MLSU/2026/8871 Date. 30.11.2026\n NOTIFICATION\n A walk in interview to engage visiting faculty for temporary posts under\nRUSA 2.0 Project entitled Skill Development Centre at Department of Visual arts,\nUCSSH, MLSU on 08.12.2026 at 11:30 am.\n Six Months Diploma Courses:-\n 1. Certificate in Traditional Art Appreciation\n 2. Certificate in Academic Art Study\n 3. Certificate in Multimedia Design\n 4. Certificate in Video Graphy and Editing\n The engagement shall be on temporary basis and can be terminated at any\ntime without notice. Eligibility, Minimum qualification Diploma, PG/ Graduation in\nspecific subject. Age limit is max. 60 years experience in specific format. For\ndetailed advertisement terms - conditions and prescribed performa visit University\nwebsite. www.mlsu.ac.in\n Dr. Dharmveer Vashistha\n Head\n\f DEPARTMENT OF VISUAL ARTS\n MOHANLAL SUKHADIA UNIVERSITY, UDAIPUR\n APPLICATION FORM FOR EMPANELMENT/ ENGAGEMENT OF GUEST FACULTY\n (PERIOD BASIS) FOR THE SESSION 2026-27\nInstruction:\n1. Application duly filled should be submitted to the Department of Visual Arts,\n M.L.Sukhadia University, Udaipur 313001 (Raj.).\n2. The application will not be entertained after last date.\n AFFIX\n3. No T.A./D.A. shall be paid for attending interview, if conducted.\n4. Self-attested copies of mark sheets, certificates, proof of payment/D.D. etc., PHOTO\n must be enclosed with the application.\n5. Incomplete form will be rejected without any notice.\nPART - A\n(To be filled in the candidate’s own handwriting)\n1. Name of the Subject/Course applied for\n2. Advertisement No. & Date\n3. Category (please tick) (i) Retired teacher from University/College\n (ii) Teacher working in other institution\n (iii) Others\n4. Name of Candidate in BLOCK LETTERS\n5. Category (General/ SC/ST/OBC (Non-\n Creamy layer), EWS, PWD. (attach\n certificate)\n6. (a) Father’s Name\n\f (b) Husband’s Name if applicable\n7. Date of Birth\n8. Permanent address in Full\n Pin Code :\n Telephone No.\n Mobile No.\n Email :\n9. Present Address (if different from above)\n10. Education Qualifications\nExamination Board/University Year Subjects/Specialization Division Marks in %\npassed /CGPA\nSecondary\nSenior\nSecondary\nGraduation\nPost -\nGraduation\nM.Phil.\nPh. D. Title :\nJRF/NET/\nSLET/etc.\n\f11. Experience in Specific Field (attach certificates)\nS. No. Organization Post held From To Classes Taught\nPart – B\nDECLARATION\nI hereby declare that all the entries in this form are true to the best of my knowledge and belief that I have\nnot concealed any fact.\nI hereby agree to undertake teaching assignments allotted to me on period basis as per rates of honorarium\napproved by the University. I will abide by all conditions and will submit required, affidavit at the time of\nallotment of classes on period basis.\nDate SIGNATURE OF THE CANDIDATE\nPlace Name :"
-    },
-    {
-      "source": "FreeJobAlert",
       "title": "IIIT Delhi: Assistant Professor – 3 Posts",
       "org": "IIIT Delhi",
       "url": "https://www.freejobalert.com/articles/iiit-delhi-assistant-professor-recruitment-2027-3086068",
@@ -2638,7 +2747,7 @@
       "region": "Delhi",
       "postedAt": "2026-11-19",
       "lastDate": null,
-      "query": "\"assistant professor\" recruitment Haryana",
+      "query": "\"assistant professor\" recruitment Jaipur",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,

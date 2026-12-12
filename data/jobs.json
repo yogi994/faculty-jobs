@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:11:10.304Z",
+  "updatedAt": "2026-12-12T23:50:16.946Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -7,7 +7,7 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "freeJobAlert": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "facultyFeeds": {
       "ok": true,
-      "count": 200
+      "count": 220
     },
     "linkedin": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "googleNews": {
       "ok": true,
-      "count": 589
+      "count": 575
     }
   },
   "jobs": [
@@ -3119,7 +3119,7 @@
       "region": "Delhi",
       "postedAt": "2026-12-03",
       "lastDate": null,
-      "query": "\"assistant professor\" management recruitment Delhi",
+      "query": "faculty recruitment commerce management university Delhi NCR",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,

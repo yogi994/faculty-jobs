@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13T11:28:53.998Z",
+  "updatedAt": "2026-12-14T03:16:52.157Z",
   "sourceStatus": {
     "delhiUniversity": {
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "error": "https://rec.uod.ac.in/: HTTP 403; curl: curl: (22) The requested URL returned error: 403"
     },
     "watchlist": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 60
+      "count": 62
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,11 +19,11 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 23
+      "count": 25
     },
     "googleNews": {
       "ok": true,
-      "count": 563
+      "count": 577
     }
   },
   "jobs": [
@@ -1409,55 +1409,6 @@
       "seats": null,
       "notices": [],
       "adText": null
-    },
-    {
-      "source": "FreeJobAlert",
-      "title": "SKNAU: Guest Faculty – 1 Posts",
-      "org": "SKNAU",
-      "url": "https://www.freejobalert.com/articles/sknau-guest-faculty-recruitment-2026-3087744",
-      "region": "Rajasthan",
-      "sourceState": "rajasthan",
-      "postedAt": "2026-12-04",
-      "lastDate": "2026-12-10",
-      "qualification": "M.Phil/Ph.D, Post Graduate",
-      "advtNo": "F./Estt./COA/KTP/2026/870",
-      "subjectMatch": false,
-      "preferred": false,
-      "matchScore": 31,
-      "matchReasons": [
-        {
-          "ok": null,
-          "text": "Subject not stated: check the ad"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": false,
-          "text": "Rajasthan: you want to move to NCR"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        },
-        {
-          "ok": false,
-          "text": "Guest post: a step down from your permanent job"
-        }
-      ],
-      "id": "2bc0f46a85d9",
-      "firstSeen": "2026-12-04",
-      "openings": 1,
-      "institution": null,
-      "seats": null,
-      "notices": [
-        {
-          "url": "https://www.sknau.ac.in/uploads/tenders/8/1796381050_doc.pdf",
-          "inApp": false
-        }
-      ],
-      "adText": "Download Mobile APP\n This Job is Expired\n Applications closed on 10 December 2026. The original recruitment details are preserved below.\n Similar Jobs You Can Apply For\n All\n M.Phil/Ph.D\n Any Post Graduate\n ITI Budgam Guest Faculty Recruitment 2026 – Apply Offline\n Diploma · B.Voc · Last Date: 18 Dec 2026\n Hyderabad University Guest Faculty Recruitment 2026 – Apply Online\n M.Phil/Ph.D · Last Date: 20 Dec 2026\n UoH Guest Faculty (Education and Education Technology) Recruitment 2026 – Apply Online\n M.Phil/Ph.D · Post Graduate · Last Date: 20 Dec 2026\n CUK Guest Faculty Recruitment 2026 – Apply Online\n Post Graduate · M.Phil/Ph.D · Last Date: 13 Dec 2026\n NDUAT Guest Faculty (Veterinary Science & Animal Husbandry) Recruitment 2026 – Walkin\n BVSC · MVSC · Last Date: 16 Dec 2026\n Chengalpattu DHS Recruitment 2026 – Apply Offline for 113 DEO, Lab Technician and More Posts\n M.Phil/Ph.D · MBBS · Diploma · Last Date: 19 Dec 2026\n IIT Mandi Assistant Professor Recruitment 2026 – Apply Online\n M.Phil/Ph.D · Last Date: 30 Dec 2026\n IIIT Pune Recruitment 2026 – Apply Online for 3 NPDF, Senior Research Fellow Posts\n M.Phil/Ph.D · B.Tech/B.E · M.E/M.Tech · Last Date: 28 Dec 2026\n KBCNMU IPR Chair Recruitment 2026 – Apply Offline\n M.Phil/Ph.D · Last Date: 28 Dec 2026\n Maa Manikeshwari University Recruitment 2026 – Walkin for 12 Assistant Professor, Head of Department and More Posts\n M.Phil/Ph.D · B.Ed · M.Ed · Last Date: 22 Dec 2026\n GGDSD College Palwal Recruitment 2026 – Apply Online for 9 Teaching Staff Posts\n Post Graduate · Last Date: 22 Dec 2026\n AIIMS Jodhpur Recruitment 2026 – Walkin for 5 DEO, MTS and More Posts\n Post Graduate · 10TH · 12TH · Last Date: 21 Dec 2026\n NIPER Hyderabad Recruitment 2026 – Apply Online for 7 Assistant, Registrar and More Posts\n Post Graduate · 12TH · Graduate · Last Date: 10 Jan 2027\n Exim Bank Management Trainee and Manager Recruitment 2026 – Apply Online for 120 Posts (Last Date Extended)\n Any Post Graduate · CA · MBA/PGDM · Last Date: 20 Dec 2026\n AMU Assistant Professor Economics Recruitment 2026 – Apply Online\n Post Graduate · M.Phil/Ph.D · Last Date: 19 Dec 2026\n SKNAU Quick Summary\n 2026 · 1 Posts\n COMPANY NAME\n Sri Karan Narendra Agriculture University, Jobner\n POST NAME\n Guest Faculty\n QUALIFICATION\n M.Phil/Ph.D, Post Graduate\n VACANCY\n 1 Post\n AGE LIMIT\n 65 Years (Max)\n LAST DATE\n 10-12-2026\n Sri Karan Narendra Agriculture University, Jobner (SKNAU), Kotputli, Rajasthan, has invited applications for the post of Guest Faculty - MATH-111 (Introductory Mathematics) under Advt No. F./Estt./COA/KTP/2026/870. Selection is through a walk-in interview on 10 December 2026.\nThe post is for College of Agriculture, Pathredi, Kotputli. Qualification required: PG Degree in relevant subject; the terms and conditions add that the candidate should have a PG degree in the relevant subject with either NET qualification or a PhD degree. The pay is Rs.400 per lecture for theory class, maximum 20000 per semester (50 lectures). Selection is by walk-in interview. Eligibility, dates and the steps to apply are given below.\nSKNAU Guest Faculty - MATH-111 (Introductory Mathematics) Walk-in Interview Date, Time and Venue\nWalk-in Date10 December 2026\nVenueDean Office, College of Agriculture, Kotputli (Pathredi, Kotputli)\nKey Points\nWalk-in date: 10 December 2026\nVacancies: 1\nHow to apply: Attend the walk-in interview\nPay: Rs.400 per lecture for theory class, maximum 20000 per semester (50 lectures)\nFee: No application fee is mentioned in the notification\nAge limit: Maximum 65 years\nPlace: College of Agriculture, Pathredi, Kotputli\nSKNAU Guest Faculty - MATH-111 (Introductory Mathematics) Recruitment 2026 - Overview\nOrganisationSri Karan Narendra Agriculture University, Jobner (SKNAU), Kotputli, Rajasthan\nPost NameGuest Faculty - MATH-111 (Introductory Mathematics)\nNo of Posts1\nAdvt NoF./Estt./COA/KTP/2026/870\nJob TypeContract, Temporary\nPayRs.400 per lecture for theory class, maximum 20000 per semester (50 lectures)\nPlace of PostingCollege of Agriculture, Pathredi, Kotputli\nQualificationPG Degree in relevant subject; the terms and conditions add that the candidate should have a PG degree in the relevant subject with either NET qualification or a PhD degree.\nAge LimitMaximum 65 years\nApply ModeWalk-in\nWalk-in Date10 December 2026\nVenueDean Office, College of Agriculture, Kotputli (Pathredi, Kotputli)\nThe official notification does not specify the application fee.\nSKNAU Notification PDF 2026\nAdvt No. F./Estt./COA/KTP/2026/870 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important Links table below.\nDownload SKNAU notification PDF\nEligibility Criteria\nQualification: PG Degree in relevant subject; Postgraduate (PG) degree in the relevant subject with either NET qualification or a PhD degree\nAge limit: Maximum 65 years\nOther conditions:\nOpen to guest faculty (outsource faculty/retired teachers)\nTeaching MATH-111 (Introductory Mathematics) to B.Sc. (Hons.) Ag. Part I\nPay and Terms of Engagement\nEngaged purely on contractual basis for one semester only (Sem. I Session 2026-27)\nNo right to claim regular appointment on any post, if advertised by the university\nService contract can be withdrawn without prior notice if performance is found unsatisfactory\nImportant Dates\nEventDate\nDate of Notice4 December 2026\nSubmission of Bio-Data (up to 10.00 A.M.)10 December 2026\nWalk-in Interview (10.30 A.M onward)10 December 2026\nHow Will SKNAU Select Candidates?\nWalk-in interview\nWalk-in interview on 10.12.2026 from 10.30 A.M onward\nDocuments to Enclose\nBio-data\nAll original documents supporting age, qualification, experience etc.\nPPO (for retired persons)\nHow to Apply for SKNAU Recruitment 2026\nSubmit bio-data on 10.12.2026 up to 10.00 A.M.\nAppear for the interview on 10.12.2026 from 10.30 A.M onward at Dean Office, College of Agriculture, Kotputli (Pathredi, Kotputli).\nBring all original documents and"
     },
     {
       "source": "Official site",
@@ -3119,7 +3070,7 @@
       "region": "Delhi",
       "postedAt": "2026-12-03",
       "lastDate": null,
-      "query": "\"assistant professor\" management recruitment Delhi",
+      "query": "faculty recruitment commerce management university Delhi NCR",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,
@@ -4704,78 +4655,6 @@
         }
       ],
       "adText": "» BHAGINI NIVEDITA COLLEGE\na fecch feeafieurerr | University of Delhi ONL be 2\nei ay, fee aotpae, as Reat-110043 | Kair, Near Najafgarh, New Delhi-110043 '\naxars/Phone: 011-71631597 | $-ata/Email: bnc.kair@gmail.com | 44-21Sz/Website: www.bha ininiveditadu.ac.in\nSS ee Website: www.bhagininiveditady.ac.in\nHast F/Ref. No:.BaLe/ Aman.) 28]1S é | fectisr/Date:.2.<.\\.1.9,..2%9 2-6\nNOTICE\nWalk in interview for appointment of Assistant Professor on Guest Basis in the following\nDepartments/Subjects is scheduled as per given table: -\nSs. Department Date of Time No. of Posts ;\nNo. Interview and Catego\n1. | Home Science ,\n(Human Development and Childhood .\nStudies-HDCS)/ Human Development 02.11.2026 | 11:00 am 1-0\nand Family Empowerment HDFE)\nUR-Unreserved\nImportant Note(s):\n1. The qualifications for Guest Faculty shall be the same as those prescribed for\nappointment of regular Assistant Professors of Colleges under UGC Regulations. As per\nthe University rules minimum API Score prescribed for shortlisting is 55 marks.\n2 The guest Faculty will be paid honorarium of Rs.1500/- per lecture subject to a maximum\nof Rs.50,000/- per month (in accordance with UGC letter No.F.25-1/2018(PS/MISC.)\ndated 28.01.2019 received from the Registrar, University of Delhi letter\nNo.Estab(T)/V/Guest Teacher/10 dated 10.04.2019).\n3 The College reserves right to change the number and/or nature of the post and/or not to\nfill any or all the posts advertised without assigning any reason.\n4, All candidates are required to carry their C.V. along with other testimonials/publications,\nete.\n5. Candidates are required to report the college before half an hour on the above-mentioned\ndate and time. Candidates reporting after the scheduled time will not be entertained.\n6. No TA/DA will be paid for attending the interview.\n7. Any addendum/corrigendum, if any, will be published on the college website.\nCandidates are required to visit the website regularly. ‘\n; pele\n(Prof. Ruby Mishra)\nPrincipal Oe\nofa Rateen ara\ng!ni Nivedita College\n\\ Feet atreners\nte ree Delhi)\nKair, New bai 42043"
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Assistant Professor – Marketing",
-      "org": "School of Inspired Leadership",
-      "url": "https://www.linkedin.com/jobs/view/4484169634",
-      "region": "Haryana",
-      "location": "Gurugram, Haryana, India",
-      "postedAt": "2026-10-29",
-      "lastDate": null,
-      "summary": "Gurugram, Haryana, India",
-      "details": "Role Objective SOIL School of Business Design is seeking an academically accomplished and industry-relevant faculty member in Marketing with expertise in both foundational marketing disciplines and emerging areas of digital and technology-driven marketing. The incumbent will be responsible for delivering high-quality teaching, developing contemporary curricula, mentoring students, and contributing to impactful research. The ideal candidate should be capable of teaching core marketing courses while bringing specialized expertise in areas such as Growth Marketing, Digital Analytics, Marketing Technology (MarTech), Generative AI, Agentic Automation, Revenue Management, Digital Commerce, and AI-enabled customer experiences. The role requires a forward-looking educator who can bridge marketing theory, data-driven decision-making, emerging technologies, and real-world industry applications through experiential learning, live projects, case studies, and industry engagement. Key Responsibilities 1. Teaching Excellence & Curriculum Development Design, develop, and deliver engaging courses across foundational marketing disciplines, including Marketing Management, Consumer Behaviour, Brand Management, Market Research, and Strategic Marketing. Teach specialized, new-age marketing courses aligned with evolving industry practices and technological advancements. These may include: Growth Marketing & Digital Analytics: Growth strategy, performance marketing, marketing funnels, customer acquisition, conversion optimization, attribution, and data-driven campaign measurement. MarTech & AI-Driven Creator Economy: Marketing technology ecosystems, marketing automation, creator and influencer marketing, AI-enabled content strategies, and creator-led business models. AI-Driven Marketing: Generative AI & Agentic Automation: Applications of Generative AI in marketing, AI-powered campaign development, personalization, marketing workflows, and agentic automation in marketing operations. Pricing Strategies & Revenue Management: Pricing frameworks, customer willingness to pay, price optimization, revenue management, and data-driven pricing decisions. Digital Commerce Strategy: Retail Media & Lifecycle Marketing: Digital commerce strategy, retail media networks, customer lifecycle management, retention, loyalty, and customer lifetime value. Immersive Retail & AI: AI-enabled retail experiences, immersive commerce, virtual shopping experiences, personalization, and emerging applications o",
-      "applyUrl": null,
-      "applyEmail": null,
-      "subjectMatch": false,
-      "preferred": false,
-      "matchScore": 77,
-      "matchReasons": [
-        {
-          "ok": true,
-          "text": "Management area (marketing): partly your field"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": true,
-          "text": "Gurugram: your first choice"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        }
-      ],
-      "id": "b34302ec130b",
-      "firstSeen": "2026-11-15",
-      "openings": null,
-      "institution": {
-        "name": "School of Inspired Leadership (SOIL)",
-        "website": "https://soil.edu.in",
-        "type": "Private",
-        "note": null,
-        "reviews": {
-          "source": "AmbitionBox",
-          "url": "https://www.ambitionbox.com/reviews/school-of-inspired-leadership-reviews",
-          "scope": "all staff",
-          "count": 6,
-          "overall": 4.3,
-          "culture": 2.9,
-          "workLife": 4,
-          "jobSecurity": 3,
-          "salary": 4.2,
-          "careerGrowth": 4.1,
-          "skillDevelopment": 3.9,
-          "praised": [],
-          "criticised": [],
-          "likes": [
-            "The institute is open to innovation and readily adopts cutting edge courses. Colleagues are from various cultural background we work happily in collaboration.",
-            "Good work environment and culture. Teammates are supportive and the management is transparent. I always do my work sincerely and honestly.",
-            "Learning, work environment"
-          ],
-          "dislikes": [
-            "poorest top management - nano level",
-            "I dislike who is doing wrong work, who is doing their work not sincerely. In my work",
-            "As an academic I have no dislikes. Yes, we have to take responsibility of student development and that can, at times, eat into your private time."
-          ]
-        }
-      },
-      "seats": null,
-      "notices": [],
-      "adText": "Role Objective SOIL School of Business Design is seeking an academically accomplished and industry-relevant faculty member in Marketing with expertise in both foundational marketing disciplines and emerging areas of digital and technology-driven marketing. The incumbent will be responsible for delivering high-quality teaching, developing contemporary curricula, mentoring students, and contributing to impactful research. The ideal candidate should be capable of teaching core marketing courses while bringing specialized expertise in areas such as Growth Marketing, Digital Analytics, Marketing Technology (MarTech), Generative AI, Agentic Automation, Revenue Management, Digital Commerce, and AI-enabled customer experiences. The role requires a forward-looking educator who can bridge marketing theory, data-driven decision-making, emerging technologies, and real-world industry applications through experiential learning, live projects, case studies, and industry engagement. Key Responsibilities 1. Teaching Excellence & Curriculum Development Design, develop, and deliver engaging courses across foundational marketing disciplines, including Marketing Management, Consumer Behaviour, Brand Management, Market Research, and Strategic Marketing. Teach specialized, new-age marketing courses aligned with evolving industry practices and technological advancements. These may include: Growth Marketing & Digital Analytics: Growth strategy, performance marketing, marketing funnels, customer acquisition, conversion optimization, attribution, and data-driven campaign measurement. MarTech & AI-Driven Creator Economy: Marketing technology ecosystems, marketing automation, creator and influencer marketing, AI-enabled content strategies, and creator-led business models. AI-Driven Marketing: Generative AI & Agentic Automation: Applications of Generative AI in marketing, AI-powered campaign development, personalization, marketing workflows, and agentic automation in marketing operations. Pricing Strategies & Revenue Management: Pricing frameworks, customer willingness to pay, price optimization, revenue management, and data-driven pricing decisions. Digital Commerce Strategy: Retail Media & Lifecycle Marketing: Digital commerce strategy, retail media networks, customer lifecycle management, retention, loyalty, and customer lifetime value. Immersive Retail & AI: AI-enabled retail experiences, immersive commerce, virtual shopping experiences, personalization, and emerging applications o"
     }
   ]
 }

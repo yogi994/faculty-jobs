@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T20:32:00.509Z",
+  "updatedAt": "2026-12-15T18:08:41.866Z",
   "sourceStatus": {
     "delhiUniversity": {
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "error": "https://rec.uod.ac.in/: HTTP 403; curl: curl: (22) The requested URL returned error: 403"
     },
     "watchlist": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 58
+      "count": 67
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,14 +19,367 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 24
+      "count": 22
     },
     "googleNews": {
       "ok": true,
-      "count": 608
+      "count": 629
     }
   },
   "jobs": [
+    {
+      "source": "FreeJobAlert",
+      "title": "Ram Lal Anand College: Guest Faculty – 2 Posts",
+      "org": "Ram Lal Anand College",
+      "url": "https://www.freejobalert.com/articles/ram-lal-anand-college-guest-faculty-microbiology-recruitment-2026-3090842",
+      "region": "Delhi",
+      "sourceState": "delhi",
+      "postedAt": "2026-12-15",
+      "lastDate": "2026-12-20",
+      "qualification": "Post Graduate",
+      "advtNo": "RLAC/Notice/2026",
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 55,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Well-regarded institution"
+        },
+        {
+          "ok": false,
+          "text": "Guest post: a step down from your permanent job"
+        }
+      ],
+      "id": "114562144683",
+      "firstSeen": "2026-12-15",
+      "openings": 2,
+      "institution": null,
+      "seats": {
+        "subjects": [],
+        "totals": {
+          "UR": 2
+        },
+        "ocr": false
+      },
+      "notices": [
+        {
+          "url": "https://rlacollege.edu.in/uploads/focus/RLAC-notice.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "jkeyky vkuan d‚yst NAAC Accredited A+\n ISO 21001 : 2018 Certified ISO 9001: 2015 Certified,\n NIRF Rank 90 (2025)\n fnYyh fo'ofo|ky;\n csfuVks gqvkjst jksM] ubZ fnYyh&110021 (bafM;k)\n Tel.No.:011-24112557\n Ram Lal Anand College E-mail : rlac.du@gmail.com\n University of Delhi rlaoffice11@gmail.com\n Benito Juarez Road, New Delhi-110021 (India) Website : www.rlacollege.edu.in\nRLAC/Notice/2026/ 11.12.2026\n NOTICE\nOnline applications are invited for the post of Guest Faculty at the web link\nhttps://docs.google.com/forms/d/e/1FAIpQLSer6l8klfEixOscxPyKc9eMEj3DLy91xOgWewvGv5q9m9n\n84w/viewform in the following department, The last date for receipt of application is\n20.12.2026:\n Department No. of Vacancy\n Microbiology 02 (UR-02)\nRetired teachers up to the age of 70 years may also be considered for the position of Guest Faculty.\nCandidates will only be considered if they do not hold any other teaching assignments\nPlease note that:\n • The college will draw a panel of candidates in order of merit to fill the Guest vacancies.\n • College reserves the right to change or not fill the above notified post.\n • Number of vacancies can change as per the requirement.\n • Qualifications for Guest Faculty shall be the same as those prescribed for appointment of regular Assistant\n Professor in Colleges of University of Delhi in accordance with UGC regulations.\n The appointments made will confirm in accordance with the latest terms and conditions issued by\n the UGC/ University of Delhi.\n PRINCIPAL"
+    },
+    {
+      "source": "FreeJobAlert",
+      "title": "GGSIPU: Professor, Associate & Assistant Professor – 3 Posts",
+      "org": "GGSIPU",
+      "url": "https://www.freejobalert.com/articles/ggsipu-recruitment-2026-professor-associate-professor-3090806",
+      "region": "Delhi",
+      "sourceState": "delhi",
+      "postedAt": "2026-12-15",
+      "lastDate": "2027-01-04",
+      "qualification": "Post Graduate",
+      "advtNo": "GGSIPU/USAP/2026-27/13850",
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 72,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        }
+      ],
+      "id": "0f8594ca4939",
+      "firstSeen": "2026-12-15",
+      "openings": 3,
+      "institution": {
+        "name": "GGSIP University",
+        "website": "https://www.ipu.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://www.ipu.ac.in/Pubinfo2027/nt151226175926_65a5dc5647b67cce.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "F-\n ~\\ Guru Gobind Singh lndraprastha University\n IIV\n t:1,•ltll (.,(.11\\l;\"r,IU .\")l~(.,11\n University School of Architecture and Planning\n INDll/\\1:'KASTllA\n U N I ~ .. !:,,\\\\~\n I T Y\n East Delhi Campus, Surajmal Vihar New Delhi - 110 092\n Ref. No. GGSIPU/USAP/2026-27/ f 38'50 Dated: I5/12/2026\n ADVERTISEMENT FOR THE VISITING FACULTY IN USAP\n The University School of Architecture & Planning (USAP) in East Delhi Campus, Guru Gobind Singh lndraprastha\n University has the following ongoing programs- B.Arch, M.Arch (U.D), M.Plan (MURP) and Ph.D with 400 plus\n students.\n USAP invites applications from the qualified and motivated candidates at the professor, Associate & Assistant\n Professor level. •\n Eligibility Conditions/ Qualifications: As per University Norms (COAi AICTE/ UGC Regulations,· as applicable\n according to the course).\n Age Limit: As per (UGC/ Regulations/ University norms).\n Date and Timing oflnterview: 07/01/2027 (Thursday)\n Reporting time for candidates - 09:00 AM\n Dean Office, 8-Block Room No. B-2 I 4, Second Floor, USAP, East Delhi Campus, Guru Go bind Singh Indrapra~tha,\n University, Surajmal Vihar, Delhi 110092.\n Mode. Documentation Verification/ Walk-in-Interview in offline mode.\n Interested candidates to fill in the Google form by 12:00PM on 04/01/2027 (Monday) at the\n URL:- https://forms.gle/1 nDGwbAE6ADLPUys7\n ·~\n Candidates may ensure their eligibility~ criteria,._mentioned in the advertisement.\n '\n GENERAL INSTRUCTIONS/ GUIDELINES AND IMPORTANT NOTE:\n 1. No TA/DA shall be permissible for attending the interview.\n 2. The candidates should carry all their original document and testimonials for verification. One copy of self attested\n certificates of all educational qualifications reprints of research pub Iications, teaching and working experience .. ,;,.,\n certificates, detailed biodata are required for submission to USAP Office. The candidature of the applicant shaU b~H..~\\\n subjected to the verification of documents. •\n 3. The number of vacancies may vary at the discretion of the University. The University r.eserves the right not to fill\n some or all the vacancies. The university reserves the right to withdraw advertised posts at any time without\n assigning any reason. Any consequential vacancies arising at the time of the interview may also be filled up by the\n available candidates.\n 4. Guest/ Visiting employment in the University shall be governed by the rules and regulations as notified by the ·,'.· ·,\n University. .\n Canvassing in any form ·shall be treated as disqualification.\n Any dispute will be subject to the Courts/ Tribunals having jurisdiction over Delhi.\n '\n ~_j,lQ_~ ~\n ~~o;;JJaja Lugani S~~hi\n Dea.Q, UM:~ :•·\\-.)\n Copy to:-\n 1. Directo1~ Jn-Charge, East Delhi Campus, GGSIP University.\n 2. Head/ In-Charge, UITS, with a request to upload on the University website.\n 3. AR to Hon'ble Vice Chancellor for kind information to Hon'ble Vice Chancellor, GGSIPU\n 4. AR to Registrar for kind information to Registrar, GGSIPU\n 5. Guard File.\n Ms. Kanteshwari\n Section Officer, USAP"
+    },
+    {
+      "source": "FacultyTick",
+      "title": "Senthil Public School Invites Application for the Post of Teaching Faculty Recruitment Job Opportunity 2026",
+      "org": "Senthil Public School Invites Application for the Post of Teaching Faculty Recruitment Job Opportunity 2026",
+      "url": "https://facultytick.com/2026/12/15/senthil-public-school-invites-application-for-the-post-of-teaching-faculty-recruitment-job-opportunity-2026/",
+      "region": "Delhi",
+      "postedAt": "2026-12-15",
+      "lastDate": null,
+      "summary": "Senthil Public School in Tamil Nadu is seeking passionate educators for secondary and senior secondary teaching positions across various disciplines. Ideal candidates will have a postgraduate degree, B.Ed, and experience in CBSE schools. Discover how to apply and secure your role in shaping future m",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 63,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "79694964a4d6",
+      "firstSeen": "2026-12-15",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": "HomeSCHOOLSenthil Public School Invites Application for the Post of Teaching Faculty Recruitment...\nSCHOOL\nSenthil Public School Invites Application for the Post of Teaching Faculty Recruitment Job Opportunity 2026\n10\n Admin\nDecember 15, 2026 \nBiologyCBSEChemistryComputer ScienceEnglishFNDHome ScienceMathematicsPhysicsSecondary TeachersSenior Secondary TeachersTamil NaduTeaching\nLocation:Tamilnadu\n FacebookXWhatsAppTelegramPinterestLinkedinReddItEmailPrintTumblr\nApplications are invited from interested and eligible candidates for the following Positions. Interested Eligible candidates fulfilling the criteria may submit their applications in the prescribed format along with the detailed CV / As per the Norms.\n🏢 NAME OF THE INSTITUTION\nSENTHIL PUBLIC SCHOOL\n🏫 ABOUT INSTITUTION\nSenthil Public School, located in Tamil Nadu, is committed to providing quality education and fostering a nurturing environment for students. The school is known for its dedication to academic excellence and holistic development.\n💼 DESIGNATION / JOB POSITION\nSecondary & Senior Secondary Teachers\n🎯 DEPARTMENT / DISCIPLINE / SPECIALIZATION\nEnglish\nMathematics\nPhysics\nChemistry\nBiology\nHome Science / FND\nComputer Science\n🎓 QUALIFICATION & EXPERIENCE / REQUIREMENT\nQualifications & experience as prescribed by Norms.\nThe candidates should possess a Postgraduate degree with a B.Ed and a minimum of 3 years of experience in CBSE schools. Preference will be given to candidates with this experience.\n🏆 SALARY / REMUNERATION / PAY SCALE ₹\nAs Per Norms. Salary is not a constraint for deserving candidates.\n💺 JOB LOCATION\nSalem, Dharmapuri, Krishnagiri – Tamil Nadu\n📝 HOW TO APPLY\nInterested candidates can attend the walk-in interview on 27th December 2026, from 9 A.M to 4 P.M at Hotel Udupi International, Vadasery, Nagercoil. If unable to attend, candidates can send their resume to the provided WhatsApp numbers or email address. The HR team will schedule an interview at your convenience.\nInterested and eligible candidates are invited to submit their applications, including an updated Curriculum Vitae, copies of relevant certificates, and a passport-sized photograph, to the specified email address.\n📅 IMPORTANT DATE\nThe last date for receiving applications is On or Before 27th December 2026\n📫 CONTACT INFORMATION\n📧 EMAIL \nprincipal.krishnagiri@gmail.com\n📠 PHONE NUMBER\n+91 86085 21888, 97862 37767, 94444 29737\n📌 ADDRESS FOR COMMUNICATION\nSenthil Public School, salem-636302\n📣 OFFICIAL SOURCE / REFERENCE\nSenthil Public School invites applications from eligible candidates for the Teaching Faculty positions\nTeaching Faculty positions Recruitment : View Official Notification\nTagsBiologyCBSEChemistryComputer ScienceEnglishFNDHome ScienceMathematicsPhysicsSecondary TeachersSenior Secondary TeachersTamil NaduTeaching\nModified date: December 15, 2026 \nYou will not be charged to receive job alerts in your email — it’s completely FREE.\nWhy wait? Subscribe now and never miss an update! \nFind More OpportunitiesStart building your career today—explore job openings in all states and stay connected with the latest opportunities and events through Faculty Tick\nSearch Job by Location\nDisclaimer: Faculty Tick strives to ensure that the information provided on its website (facultytick.com) is accurate, reliable, and up-to-date. However, we do not make any warranties, express or implied, regarding the completeness, accuracy, reliability, suitability, or availability of any information, products, services, or related graphics contained on the website for any purpose.\nAny reliance you place on such information is strictly at your own risk. Faculty Tick will not be liable for any loss or damage including, without limitation, indirect or consequential loss or damage, or any loss or damage whatsoever arising from loss of data or profits arising out of, or in connection with, the use of this website.\nWhile we endeavor to keep the website running smoothly, Faculty Tick takes no responsibility and will not be liable for the website being temporarily unavailable due to technical issues beyond our control.\nWe make every effort to keep the content on facultytick.com current. If you find any content that appears to be inaccurate, outdated, or in need of correction, please email us at info@facultytick.com. We appreciate your help in improving the quality of the information we provide.\nIf you have any questions about this disclaimer or need further information, please feel free to contact us at: info@facultytick.com\nPrevious articleMeenakshi Sundararajan Engineering College Applications are invited for the post of Professor, Associate Professor and Assistant Professor Teaching Faculty Recruitment Job Role 2026Next articleISBM University Applications are invited for the post of Professor, Associate Professor and Assistant Professor Teaching and Non Teaching Job Role 2026\nRELATED POST\n SCHOOL \n Shree Niketan Schools Invites Application for the Post of Teaching Faculty Recruitment Job Vacancy 2026\n Admin - December 15, 2026 \n SCHOOL \n Allwin Matric Higher Secondary School Invites Application for the Post of Teaching Faculty Recruitment Job 2026\n Admin - December 15, 2026 \n SCHOOL \n Delhi Public School Invites Application for the Post of Teaching and Non Teaching Faculty Recruitment Job Opportunity 2026\n Admin - December 7, 2026 \nRELATED TAG\n ARTS & SCIENCE \n Sangamner Nagarpalika Arts, D. J. Malpani Commerce and B. N. Sarda Science College Ahilyanagar Invited Online applications from eligible candidate for teaching posts of...\n December 15, 2026 \n ARTS & SCIENCE \n ISBM University Applications are invited for the post of Professor, Associate Professor and Assistant Professor Teaching and Non Teaching Job Role 2026\n December 15, 2026 \n ARTS & SCIENCE \n Meenakshi Sundararajan Engineering College Applications are invited for the post of Professor, Associate Professor and Assistant Professor Teaching Faculty Recruitment Job Role 2026\n December 15, 2026 \n SCHOOL \n S"
+    },
+    {
+      "source": "FacultyTick",
+      "title": "Shree Niketan Schools Invites Application for the Post of Teaching Faculty Recruitment Job Vacancy 2026",
+      "org": "Shree Niketan Schools Invites Application for the Post of Teaching Faculty Recruitment Job Vacancy 2026",
+      "url": "https://facultytick.com/2026/12/15/shree-niketan-schools-invites-application-for-the-post-of-teaching-faculty-recruitment-job-vacancy-2026/",
+      "region": "Delhi",
+      "postedAt": "2026-12-15",
+      "lastDate": null,
+      "summary": "Shree Niketan Schools in Tamil Nadu is seeking passionate educators for various teaching positions across multiple disciplines. With a focus on blending Indian roots with a global outlook, this is a unique opportunity to join a forward-thinking institution. Discover the qualifications needed and how",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 63,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "9e950d360dae",
+      "firstSeen": "2026-12-15",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": "HomeSCHOOLShree Niketan Schools Invites Application for the Post of Teaching Faculty Recruitment...\nSCHOOL\nShree Niketan Schools Invites Application for the Post of Teaching Faculty Recruitment Job Vacancy 2026\n11\n Admin\nDecember 15, 2026 \nAccountancyBiologyCBSEChemistryComputer ScienceEconomicsEnglishHindiKGTMathematicsMontessori / KGPGTPhysicsPRTSocial ScienceTamilTamil NaduTeachingTGT\nLocation:Tamilnadu\n FacebookXWhatsAppTelegramPinterestLinkedinReddItEmailPrintTumblr\nApplications are invited from interested and eligible candidates for the following Positions. Interested Eligible candidates fulfilling the criteria may submit their applications in the prescribed format along with the detailed CV / As per the Norms.\n🏢 NAME OF THE INSTITUTION\nSHREE NIKETAN SCHOOLS\n🏫 ABOUT INSTITUTION\nShree Niketan Schools is a progressive educational institution that emphasizes a blend of Indian roots and a global outlook. The school is committed to fostering an environment where learning, growth, and excellence are prioritized, preparing students for a bright future.\n💼 DESIGNATION / JOB POSITION\nKGT (Montessori / Trained KG Teachers)\nPGT\nTGT\nPRT\n🎯 DEPARTMENT / DISCIPLINE / SPECIALIZATION\nMathematics\nPhysics\nChemistry\nBiology\nEnglish\nTamil\nHindi\nSocial Science\nAccountancy\nEconomics\nComputer Science\n🎓 QUALIFICATION & EXPERIENCE / REQUIREMENT\nQualifications & experience as prescribed by Norms. Candidates with B.Ed. will be given preference.\nThe details of the required qualifications & experience along with other relevant information are available on the Institute Website.\n🏆 SALARY / REMUNERATION / PAY SCALE ₹\nAs Per Norms\n💺 JOB LOCATION\nShree Niketan Patasala, Tiruvallur, Tamil Nadu, India\n📝 HOW TO APPLY\nInterested and eligible candidates are invited to submit their applications, including an updated Curriculum Vitae, copies of relevant certificates, and a passport-sized photograph, to the specified email address.\nApplications should be sent to careers@shreeniketanschools.org. For further details, candidates can contact the provided phone numbers.\n https://maps.app.goo.gl/GUXHQ16MbN62WzA37\n📅 IMPORTANT DATE\nThe last date for receiving applications is On or Before 20.12.2026 (Sunday)\n📫 CONTACT INFORMATION\n📧 EMAIL \ncareers@shreeniketanschools.org\n📠 PHONE NUMBER\n99429 93754 / 73059 82117\n🌐 WEBSITE\nwww. shreeniketanschooI.edu.in\n📌 ADDRESS FOR COMMUNICATION\nShree Niketan Patasala, Shree Niketan Avenue, Post, Vedanaginallur, Thirupachur, Tiruvallur, Tamil Nadu 631203\n📣 OFFICIAL SOURCE / REFERENCE\nShree Niketan Schools invites applications from eligible candidates for the Teaching Faculty positions\nTeaching Faculty positions Recruitment : View Official Notification\nwww. shreeniketanschooI.edu.in\nTagsAccountancyBiologyCBSEChemistryComputer ScienceEconomicsEnglishHindiKGTMathematicsMontessori / KGPGTPhysicsPRTSocial ScienceTamilTamil NaduTeachingTGT\nModified date: December 15, 2026 \nYou will not be charged to receive job alerts in your email — it’s completely FREE.\nWhy wait? Subscribe now and never miss an update! \nFind More OpportunitiesStart building your career today—explore job openings in all states and stay connected with the latest opportunities and events through Faculty Tick\nSearch Job by Location\nDisclaimer: Faculty Tick strives to ensure that the information provided on its website (facultytick.com) is accurate, reliable, and up-to-date. However, we do not make any warranties, express or implied, regarding the completeness, accuracy, reliability, suitability, or availability of any information, products, services, or related graphics contained on the website for any purpose.\nAny reliance you place on such information is strictly at your own risk. Faculty Tick will not be liable for any loss or damage including, without limitation, indirect or consequential loss or damage, or any loss or damage whatsoever arising from loss of data or profits arising out of, or in connection with, the use of this website.\nWhile we endeavor to keep the website running smoothly, Faculty Tick takes no responsibility and will not be liable for the website being temporarily unavailable due to technical issues beyond our control.\nWe make every effort to keep the content on facultytick.com current. If you find any content that appears to be inaccurate, outdated, or in need of correction, please email us at info@facultytick.com. We appreciate your help in improving the quality of the information we provide.\nIf you have any questions about this disclaimer or need further information, please feel free to contact us at: info@facultytick.com\nPrevious articleAllwin Matric Higher Secondary School Invites Application for the Post of Teaching Faculty Recruitment Job 2026Next articleMeenakshi Sundararajan Engineering College Applications are invited for the post of Professor, Associate Professor and Assistant Professor Teaching Faculty Recruitment Job Role 2026\nRELATED POST\n SCHOOL \n Senthil Public School Invites Application for the Post of Teaching Faculty Recruitment Job Opportunity 2026\n Admin - December 15, 2026 \n SCHOOL \n Allwin Matric Higher Secondary School Invites Application for the Post of Teaching Faculty Recruitment Job 2026\n Admin - December 15, 2026 \n SCHOOL \n Delhi Public School Invites Application for the Post of Teaching and Non Teaching Faculty Recruitment Job Opportunity 2026\n Admin - December 7, 2026 \nRELATED TAG\n ARTS & SCIENCE \n Sangamner Nagarpalika Arts, D. J. Malpani Commerce and B. N. Sarda Science College Ahilyanagar Invited Online applications from eligible candidate for teaching posts of...\n December 15, 2026 \n ARTS & SCIENCE \n ISBM University Applications are invited for the post of Professor, Associate Professor and Assistant Professor Teaching and Non Teaching Job Role 2026\n December 15, 2026 \n SCHOOL \n Senthil Public School Invites Application for the Post of Teaching Faculty Recruitment Job Opportunity 2026\n December 15, 2026 \n ARTS & SCIENCE \n Meenakshi Sundararajan Engineering College Appli"
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor",
+      "org": "Yatharth Educational Services",
+      "url": "https://www.linkedin.com/jobs/view/4501470513",
+      "region": "Rajasthan",
+      "location": "Rajasthan, India",
+      "postedAt": "2026-12-15",
+      "lastDate": null,
+      "summary": "Rajasthan, India",
+      "details": "Yatharth Educational Services is looking for a dedicated full-time Assistant Professor to deliver engaging lectures, mentor students, and contribute to academic excellence and institutional growth. The ideal candidate combines strong subject knowledge with clear communication, student-centered teaching, and a commitment to ongoing research and academic development.",
+      "applyUrl": null,
+      "applyEmail": null,
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 30,
+      "matchReasons": [
+        {
+          "ok": false,
+          "text": "Ad is for another subject (communication)"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "7643d3c1b54d",
+      "firstSeen": "2026-12-15",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": "Yatharth Educational Services is looking for a dedicated full-time Assistant Professor to deliver engaging lectures, mentor students, and contribute to academic excellence and institutional growth. The ideal candidate combines strong subject knowledge with clear communication, student-centered teaching, and a commitment to ongoing research and academic development."
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Associate Professor/ Assistant Professor – Healthcare Informatics",
+      "org": "Amity University, Noida",
+      "url": "https://www.linkedin.com/jobs/view/4500712515",
+      "region": "UP-NCR",
+      "location": "Noida, Uttar Pradesh, India",
+      "postedAt": "2026-12-15",
+      "lastDate": null,
+      "summary": "Noida, Uttar Pradesh, India",
+      "details": "Amity University is a highly research-oriented, Innovation-driven and Inter-disciplinary University accredited by the NAAC with grade ' A+ ' and ranked 22nd by NIRF 2025. It has over 40,000 students at its campus in Noida (Delhi NCR) . The University is ranked amongst the top 3% universities globally and has the Highest US and UK accreditation . The large National and Global network of Amity Universities and Institutions provides immense opportunities for joint research and mobility. Amity University Noida invites applications for the post of Associate Professor/ Assistant Professor- Healthcare Informatics at Amity Institute of Public Health and Hospital Administration , Noida Established in the year 2012 as Amity Institute of Public Health and Hospital Administration. The Institute is committed to providing its students with a comprehensive education that prepares them for successful careers in public health and hospital administration incorporating disciplines of modern healthcare and in the futuristic and emerging frontier areas of health knowledge, learning and research and to develop the overall personality of students. M.Sc. Healthcare Informatics at Amity University The M.Sc. Healthcare Informatics program at Amity University is an interdisciplinary Programme that blends healthcare, information technology, and data analytics. Designed to meet the evolving needs of the global healthcare industry, the program equips students with the knowledge and technical skills to manage and analyze health data, develop and implement healthcare IT solutions, and support data-driven clinical and administrative decision-making. 1. Position: Associate Professor – Healthcare Informatics Essential Qualifications : Ph.D. in Healthcare Informatics, Health Information Management, Health IT, Biomedical Informatics, Public Health Informatics, Computer Science, or a closely related field. M.Sc. or Master’s degree in Healthcare Informatics/Health Information Technology/Computer Science/Health Management. Experience : Minimum 8 years of teaching/research/industry experience Strong research track record with good number of Publications in Scopus Indexed journals. Experience in curriculum development, research supervision, or project coordination. Roles & Responsibilities: Teach postgraduate-level courses in healthcare informatics, data analytics, EHR systems, AI in healthcare, etc. Guide postgraduate thesis and research projects. Lead research initiatives in digital health or me",
+      "applyUrl": null,
+      "applyEmail": null,
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 54,
+      "matchReasons": [
+        {
+          "ok": false,
+          "text": "Ad is for another subject (design)"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Well-regarded institution"
+        }
+      ],
+      "id": "aa2939a2a81d",
+      "firstSeen": "2026-12-15",
+      "openings": null,
+      "institution": {
+        "name": "Amity University",
+        "website": "https://www.amity.edu",
+        "type": "Private",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/amity-university-reviews/assistant-professor",
+          "scope": "Assistant Professors",
+          "count": 273,
+          "overall": 3.3,
+          "culture": 3.2,
+          "workLife": 3.5,
+          "jobSecurity": 3.9,
+          "salary": 2.8,
+          "careerGrowth": 2.7,
+          "skillDevelopment": 3.1,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "good work life balance, no pressure",
+            "Supportive peer group of other departments and well groomed students",
+            "Departmental staff is good. Students are very cooperative and interactive. Salary, even though in peanuts, comes on time."
+          ],
+          "dislikes": [
+            "very negative, lazy work culture",
+            "Rigid work culture and slow promotion and yet lack transparency",
+            "Not adequate number of leaves and too long working hours"
+          ]
+        }
+      },
+      "seats": null,
+      "notices": [],
+      "adText": "Amity University is a highly research-oriented, Innovation-driven and Inter-disciplinary University accredited by the NAAC with grade ' A+ ' and ranked 22nd by NIRF 2025. It has over 40,000 students at its campus in Noida (Delhi NCR) . The University is ranked amongst the top 3% universities globally and has the Highest US and UK accreditation . The large National and Global network of Amity Universities and Institutions provides immense opportunities for joint research and mobility. Amity University Noida invites applications for the post of Associate Professor/ Assistant Professor- Healthcare Informatics at Amity Institute of Public Health and Hospital Administration , Noida Established in the year 2012 as Amity Institute of Public Health and Hospital Administration. The Institute is committed to providing its students with a comprehensive education that prepares them for successful careers in public health and hospital administration incorporating disciplines of modern healthcare and in the futuristic and emerging frontier areas of health knowledge, learning and research and to develop the overall personality of students. M.Sc. Healthcare Informatics at Amity University The M.Sc. Healthcare Informatics program at Amity University is an interdisciplinary Programme that blends healthcare, information technology, and data analytics. Designed to meet the evolving needs of the global healthcare industry, the program equips students with the knowledge and technical skills to manage and analyze health data, develop and implement healthcare IT solutions, and support data-driven clinical and administrative decision-making. 1. Position: Associate Professor – Healthcare Informatics Essential Qualifications : Ph.D. in Healthcare Informatics, Health Information Management, Health IT, Biomedical Informatics, Public Health Informatics, Computer Science, or a closely related field. M.Sc. or Master’s degree in Healthcare Informatics/Health Information Technology/Computer Science/Health Management. Experience : Minimum 8 years of teaching/research/industry experience Strong research track record with good number of Publications in Scopus Indexed journals. Experience in curriculum development, research supervision, or project coordination. Roles & Responsibilities: Teach postgraduate-level courses in healthcare informatics, data analytics, EHR systems, AI in healthcare, etc. Guide postgraduate thesis and research projects. Lead research initiatives in digital health or me"
+    },
+    {
+      "source": "Official site",
+      "title": "Advertisement for visiting faculty member in USAP",
+      "org": "GGSIPU",
+      "url": "https://www.ipu.ac.in/Pubinfo2027/nt151226175926_65a5dc5647b67cce.pdf",
+      "region": "Delhi",
+      "postedAt": null,
+      "lastDate": null,
+      "official": true,
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 57,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        },
+        {
+          "ok": false,
+          "text": "Visiting post: a step down from your permanent job"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "701707e2a9f3",
+      "firstSeen": "2026-12-15",
+      "openings": null,
+      "institution": {
+        "name": "GGSIP University",
+        "website": "https://www.ipu.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://www.ipu.ac.in/Pubinfo2027/nt151226175926_65a5dc5647b67cce.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "F-\n ~\\ Guru Gobind Singh lndraprastha University\n IIV\n t:1,•ltll (.,(.11\\l;\"r,IU .\")l~(.,11\n University School of Architecture and Planning\n INDll/\\1:'KASTllA\n U N I ~ .. !:,,\\\\~\n I T Y\n East Delhi Campus, Surajmal Vihar New Delhi - 110 092\n Ref. No. GGSIPU/USAP/2026-27/ f 38'50 Dated: I5/12/2026\n ADVERTISEMENT FOR THE VISITING FACULTY IN USAP\n The University School of Architecture & Planning (USAP) in East Delhi Campus, Guru Gobind Singh lndraprastha\n University has the following ongoing programs- B.Arch, M.Arch (U.D), M.Plan (MURP) and Ph.D with 400 plus\n students.\n USAP invites applications from the qualified and motivated candidates at the professor, Associate & Assistant\n Professor level. •\n Eligibility Conditions/ Qualifications: As per University Norms (COAi AICTE/ UGC Regulations,· as applicable\n according to the course).\n Age Limit: As per (UGC/ Regulations/ University norms).\n Date and Timing oflnterview: 07/01/2027 (Thursday)\n Reporting time for candidates - 09:00 AM\n Dean Office, 8-Block Room No. B-2 I 4, Second Floor, USAP, East Delhi Campus, Guru Go bind Singh Indrapra~tha,\n University, Surajmal Vihar, Delhi 110092.\n Mode. Documentation Verification/ Walk-in-Interview in offline mode.\n Interested candidates to fill in the Google form by 12:00PM on 04/01/2027 (Monday) at the\n URL:- https://forms.gle/1 nDGwbAE6ADLPUys7\n ·~\n Candidates may ensure their eligibility~ criteria,._mentioned in the advertisement.\n '\n GENERAL INSTRUCTIONS/ GUIDELINES AND IMPORTANT NOTE:\n 1. No TA/DA shall be permissible for attending the interview.\n 2. The candidates should carry all their original document and testimonials for verification. One copy of self attested\n certificates of all educational qualifications reprints of research pub Iications, teaching and working experience .. ,;,.,\n certificates, detailed biodata are required for submission to USAP Office. The candidature of the applicant shaU b~H..~\\\n subjected to the verification of documents. •\n 3. The number of vacancies may vary at the discretion of the University. The University r.eserves the right not to fill\n some or all the vacancies. The university reserves the right to withdraw advertised posts at any time without\n assigning any reason. Any consequential vacancies arising at the time of the interview may also be filled up by the\n available candidates.\n 4. Guest/ Visiting employment in the University shall be governed by the rules and regulations as notified by the ·,'.· ·,\n University. .\n Canvassing in any form ·shall be treated as disqualification.\n Any dispute will be subject to the Courts/ Tribunals having jurisdiction over Delhi.\n '\n ~_j,lQ_~ ~\n ~~o;;JJaja Lugani S~~hi\n Dea.Q, UM:~ :•·\\-.)\n Copy to:-\n 1. Directo1~ Jn-Charge, East Delhi Campus, GGSIP University.\n 2. Head/ In-Charge, UITS, with a request to upload on the University website.\n 3. AR to Hon'ble Vice Chancellor for kind information to Hon'ble Vice Chancellor, GGSIPU\n 4. AR to Registrar for kind information to Registrar, GGSIPU\n 5. Guard File.\n Ms. Kanteshwari\n Section Officer, USAP"
+    },
     {
       "source": "FreeJobAlert",
       "title": "SRCASW: Assistant Professor (Guest Faculty) – 1 Posts",
@@ -476,7 +829,7 @@
       "url": "https://www.freejobalert.com/articles/cvs-recruitment-2026-assistant-professor-3088913",
       "region": "Delhi",
       "sourceState": "delhi",
-      "postedAt": "2026-12-09",
+      "postedAt": "2026-12-15",
       "lastDate": "2026-12-30",
       "qualification": "M.Phil/Ph.D, Post Graduate",
       "advtNo": "CVS/Recruit./TS/2026/01",
@@ -1094,51 +1447,6 @@
       "adText": "About the Role Tribhuvan College – Nalanda University Centre invites applications from dynamic, research-oriented and student-focused academicians for the position of Assistant Professor – Business Management & Sustainable Development . The selected candidate will contribute to teaching, research, curriculum development, student mentoring and institutional academic initiatives, with a strong focus on the intersection of business, management, sustainability and responsible development . Key Responsibilities Teach undergraduate and postgraduate courses in Business Management, Management Studies and Sustainable Development . Develop and deliver engaging, contemporary and industry-relevant lectures, case studies and learning activities. Conduct research and publish quality research papers in reputed peer-reviewed journals. Develop research proposals and participate in funded research and consultancy projects. Mentor students in academic projects, internships, research and career development. Develop courses and academic content related to Sustainable Business, ESG, CSR, Business Ethics, Corporate Governance and SDGs . Organise seminars, workshops, guest lectures, conferences and industry-academia interactions. Develop collaborations with industry, research institutions, NGOs and other academic institutions. Contribute to curriculum development, assessment and outcome-based education. Participate in institutional quality assurance, accreditation and academic development initiatives. Support the College’s vision of integrating knowledge, innovation, responsible leadership and sustainable development . Preferred Areas of Expertise Candidates with teaching/research expertise in one or more of the following areas are encouraged to apply: Business Management | Strategic Management | Sustainable Business | ESG | Corporate Sustainability | Sustainable Development | CSR | Business Ethics | Corporate Governance | Entrepreneurship | Social Entrepreneurship | Sustainable Finance | Green Management | Circular Economy | Sustainable Supply Chain | Sustainability Reporting | Responsible Management Eligibility Master’s degree with at least 55% marks/equivalent grade in Management, Business Administration, Commerce, Economics, Sustainable Development or a relevant discipline. Ph.D. in Management, Business Administration, Sustainable Development or a related discipline is preferred/required as applicable under prevailing UGC and university norms. NET/SLET/SET or equivalent quali"
     },
     {
-      "source": "FreeJobAlert",
-      "title": "SKNAU: Outsource Faculty – 1 Posts",
-      "org": "SKNAU",
-      "url": "https://www.freejobalert.com/articles/sknau-outsource-faculty-recruitment-2026-3088065",
-      "region": "Rajasthan",
-      "sourceState": "rajasthan",
-      "postedAt": "2026-12-05",
-      "lastDate": "2026-12-11",
-      "qualification": "Post Graduate, M.Sc",
-      "advtNo": "F. ( )/COAKGB/SS/2025/1583",
-      "subjectMatch": false,
-      "preferred": false,
-      "matchScore": 46,
-      "matchReasons": [
-        {
-          "ok": null,
-          "text": "Subject not stated: check the ad"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": false,
-          "text": "Rajasthan: you want to move to NCR"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        }
-      ],
-      "id": "19837930ecc9",
-      "firstSeen": "2026-12-06",
-      "openings": 1,
-      "institution": null,
-      "seats": null,
-      "notices": [
-        {
-          "url": "https://www.sknau.ac.in/uploads/tenders/9/1796461262_doc.pdf",
-          "inApp": false
-        }
-      ],
-      "adText": "Download Mobile APP\n This Job is Expired\n Applications closed on 11 December 2026. The original recruitment details are preserved below.\n Similar Jobs You Can Apply For\n All\n Any Post Graduate\n M.Sc\n SKNAU COA Jhilai Guest/Outsource Faculty Recruitment 2026 – Walkin\n M.Sc · Last Date: 16 Dec 2026\n GGDSD College Palwal Recruitment 2026 – Apply Online for 9 Teaching Staff Posts\n Post Graduate · Last Date: 22 Dec 2026\n AIIMS Jodhpur Recruitment 2026 – Walkin for 5 DEO, MTS and More Posts\n Post Graduate · 10TH · 12TH · Last Date: 21 Dec 2026\n NIPER Hyderabad Recruitment 2026 – Apply Online for 7 Assistant, Registrar and More Posts\n Post Graduate · 12TH · Graduate · Last Date: 10 Jan 2027\n Exim Bank Management Trainee and Manager Recruitment 2026 – Apply Online for 120 Posts (Last Date Extended)\n Any Post Graduate · CA · MBA/PGDM · Last Date: 20 Dec 2026\n AMU Assistant Professor Economics Recruitment 2026 – Apply Online\n Post Graduate · M.Phil/Ph.D · Last Date: 19 Dec 2026\n Chengalpattu DHS Recruitment 2026 – Apply Offline for 113 DEO, Lab Technician and More Posts\n M.Sc · MBBS · Diploma · Last Date: 19 Dec 2026\n MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online\n M.Sc · B.Tech/B.E · M.E/M.Tech · Last Date: 28 Dec 2026\n IIIT Pune Recruitment 2026 – Apply Online for 3 NPDF, Senior Research Fellow Posts\n M.Sc · M.Phil/Ph.D · B.Tech/B.E · Last Date: 28 Dec 2026\n NIMS System Administrator Recruitment 2026 – Apply Offline\n M.Sc · B.Tech/B.E · MCA · Last Date: 27 Dec 2026\n AIIMS Kalyani Recruitment 2026 – Apply Online for 3 MTS, Laboratory Technician and More Posts\n M.Sc · 12TH · B.Sc · Last Date: 20 Dec 2026\n SKNAU Quick Summary\n 2026 · 1 Posts\n COMPANY NAME\n College of Agriculture, Kishangarhbas (SKN Agriculture University)\n POST NAME\n Outsource Faculty\n QUALIFICATION\n Post Graduate, M.Sc\n VACANCY\n 1 Post\n AGE LIMIT\n 65 Years (Max)\n LAST DATE\n 11-12-2026\n College of Agriculture, Kishangarhbas (SKN Agriculture University) (SKNAU), Rajasthan, has invited applications for the post of Outsource Faculty (MATH-111) under Advt No. F. ( )/COAKGB/SS/2025/1583. Selection is through a walk-in interview on 11 December 2026.\nThe post is for College of Agriculture, Kishangarhbas. Qualification required: M. Sc./ Post graduation in relevant subjects or equivalent degree; preference to NET/Ph. D Degree holders. The pay is Rs. 600 per theory class and Rs. 800 per practical class; maximum Rs. 9000 (theory) and Rs. 12000 (practical) for classes for one credit hour. Selection is by interview. Eligibility, dates and the steps to apply are given below.\nSKNAU Outsource Faculty (MATH-111) Walk-in Interview Date, Time and Venue\nWalk-in Date11 December 2026\nThe venue is given in the official notification (see the link below).\nKey Points\nWalk-in date: 11 December 2026\nVacancies: 1\nHow to apply: Attend the walk-in interview\nPay: Rs. 600 per theory class and Rs. 800 per practical class; maximum Rs. 9000 (theory) and Rs. 12000 (practical) for classes for one credit hour\nFee: No application fee is mentioned in the notification\nAge limit: Maximum 65 years\nPlace: College of Agriculture, Kishangarhbas\nSKNAU Outsource Faculty (MATH-111) Recruitment 2026 - Overview\nOrganisationCollege of Agriculture, Kishangarhbas (SKN Agriculture University) (SKNAU), Rajasthan\nPost NameOutsource Faculty (MATH-111)\nNo of Posts1\nAdvt NoF. ( )/COAKGB/SS/2025/1583\nJob TypeContract\nPayRs. 600 per theory class and Rs. 800 per practical class; maximum Rs. 9000 (theory) and Rs. 12000 (practical) for classes for one credit hour\nPlace of PostingCollege of Agriculture, Kishangarhbas\nQualificationM. Sc./ Post graduation in relevant subjects or equivalent degree; preference to NET/Ph. D Degree holders\nAge LimitMaximum 65 years\nApply ModeWalk-in\nWalk-in Date11 December 2026\nThe official notification does not specify the application fee.\nSKNAU Notification PDF 2026\nAdvt No. F. ( )/COAKGB/SS/2025/1583 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important Links table below.\nDownload SKNAU notification PDF\nEligibility Criteria\nQualification: M. Sc./ Post graduation in relevant subjects or equivalent degree\nAge limit: Maximum 65 years\nOther conditions:\nNo TA/DA will be paid for attending the interview.\nRetired persons must submit their PPO.\nDesirable:\nPreference to NET/Ph. D Degree holders\nPay and Terms of Engagement\nEngaged purely on contractual basis for one semester only (Sem. I, Session 2026-27)\nNo right to claim regular appointment on any post advertised by the university\nService contract can be withdrawn without prior notice if performance is unsatisfactory\nImportant Dates\nEventDate\nNotice Date5 December 2026\nSubmission of Biodata (up to 11:00 AM)11 December 2026\nInterview (up to 1:00 PM)11 December 2026\nHow Will SKNAU Select Candidates?\nInterview\nInterview on 11-12-2026, up to 1:00 PM\nDocuments to Enclose\nBiodata\nAll related original documents\nExperience certificate\nOne set of self-attested documents supporting age, qualification and experience\nPPO (retired persons)\nHow to Apply for SKNAU Recruitment 2026\nAppear at Dean Office, COA, Kishangarh Bas, Khairthal-Tijara on 11-12-2026.\nSubmit biodata by 11:00 AM on 11-12-2026.\nBring all related original documents, experience certificate, etc.\nBring one set of self-attested documents supporting age, qualification and experience.\nOther Points to Note\nThe Dean reserves all rights to assign or not assign lectures to the guest faculty engaged\nSKNAU Outsource Faculty (MATH-111) Recruitment 2026 - Important Links\nLink DescriptionLink\nOfficial Notification PDFDownload SKNAU notification PDF\nWalk-in DetailsWalk-in details for SKNAU Recruitment 2026\nOfficial WebsiteVisit SKNAU official websiteJoin WhatsAppClick HereJoin TelegramClick HereDownload AppClick Here\nHave a question about this job? Ask about eligibility, fees or documents and get replies.Ask a Question →Preparing for this exam? Practise "
-    },
-    {
       "source": "LinkedIn",
       "title": "Faculty – Assistant Professor Management Programs",
       "org": "Om Kothari Group of Educational Institutes",
@@ -1676,85 +1984,6 @@
       "seats": null,
       "notices": [],
       "adText": "Amity Institute of Defence Technology (AIDT), Amity University Uttar Pradesh, Noida, invites applications from highly motivated and qualified academicians with a strong academic and technical background in the following areas: Position: Assistant Professor Areas of Specialization / Subject Expertise: Combat Vehicle Dynamics Combat Vehicle Engineering Testing and Evaluation of Weapon Systems Engines for Combat Vehicles Essential Qualification: B.Tech/BE + M.Tech/ME/MS + Ph.D (Mandatory) in its relevant discipline from a premier Institution. Strong subject knowledge, research and technical expertise in the above-mentioned areas. Ability to undertake teaching, research, project guidance and other academic responsibilities. Candidates with relevant teaching, research experience, publications and a strong academic background in Defence Technology and Combat Vehicle Engineering will be preferred. How to Apply: Interested candidates may submit their updated CV to nareshs@amity.edu mentioning the subject line: “Application for Assistant Professor- Defence Technology ” Location: Amity University Uttar Pradesh, Sector-125, Noida- 201313. Contact Person: Naresh Kumar | GM-HR, Amity University, Noida | 0120-4392792"
-    },
-    {
-      "source": "FreeJobAlert",
-      "title": "SVSU: Skill Assistant Professor – 10 Posts",
-      "org": "SVSU",
-      "url": "https://www.freejobalert.com/articles/svsu-skill-assistant-professor-recruitment-2026-3083225",
-      "region": "Haryana",
-      "sourceState": "haryana",
-      "postedAt": "2026-11-20",
-      "lastDate": "2026-12-11",
-      "qualification": "B.Tech/B.E, M.Phil/Ph.D, M.E/M.Tech, MCA",
-      "advtNo": "SVSU/2026/Estt./T-60",
-      "subjectMatch": false,
-      "preferred": false,
-      "matchScore": 24,
-      "matchReasons": [
-        {
-          "ok": false,
-          "text": "Ad is for another subject (mca)"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": null,
-          "text": "Haryana, outside core NCR"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        },
-        {
-          "ok": false,
-          "text": "Skill assistant post: a step down from your permanent job"
-        }
-      ],
-      "id": "8180c94a3556",
-      "firstSeen": "2026-12-02",
-      "openings": 10,
-      "institution": {
-        "name": "Shri Vishwakarma Skill University",
-        "website": "https://svsu.ac.in",
-        "type": "Government",
-        "note": null,
-        "reviews": {
-          "source": "AmbitionBox",
-          "url": "https://www.ambitionbox.com/reviews/shri-vishwakarma-skill-university-reviews",
-          "scope": "all staff",
-          "count": 19,
-          "overall": 3.8,
-          "culture": 3.3,
-          "workLife": 3.8,
-          "jobSecurity": 3.2,
-          "salary": 3.6,
-          "careerGrowth": 3.3,
-          "skillDevelopment": 3.7,
-          "praised": [],
-          "criticised": [],
-          "likes": [
-            "All work process are online platform.",
-            "Great leadership as VC of the university",
-            "It has been an excellent experience."
-          ],
-          "dislikes": [
-            "Salary doesn't come on time. Accounts take lot of months in payments. The staff are not aligned to leadership. Lot of work pressure for working ppl so balance is missing.",
-            "The top leadership is excellent with lot of innovation but the support staff number is less. Therefore the work load is quite high. Coping is not easy and at times taxing.",
-            "Totally bureaucratic, no role clarify, Management is not concerned about the well being of employees and students so started offline classes. Delayed remuneration, no feedback from or to the employee"
-          ]
-        }
-      },
-      "seats": null,
-      "notices": [
-        {
-          "url": "https://svsu.ac.in/wp-content/uploads/2026/11/Advertisement_merged.pdf",
-          "inApp": false
-        }
-      ],
-      "adText": "Download Mobile APP\n This Job is Expired\n Applications closed on 11 December 2026. The original recruitment details are preserved below.\n Similar Jobs You Can Apply For\n All\n B.Tech/B.E\n M.Phil/Ph.D\n M.E/M.Tech\n SVSU Consultant Senior Recruitment 2026 – Walkin\n Post Graduate · Last Date: 23 Dec 2026\n MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online\n B.Tech/B.E · M.E/M.Tech · M.Sc · Last Date: 28 Dec 2026\n IIIT Pune Recruitment 2026 – Apply Online for 3 NPDF, Senior Research Fellow Posts\n B.Tech/B.E · M.Phil/Ph.D · M.E/M.Tech · Last Date: 28 Dec 2026\n NIMS System Administrator Recruitment 2026 – Apply Offline\n B.Tech/B.E · M.Sc · MCA · Last Date: 27 Dec 2026\n IIITDM Jabalpur Project Assistant (ME) Recruitment 2026 – Apply Online\n B.Tech/B.E · M.E/M.Tech · Last Date: 20 Jan 2027\n CUK Junior Engineer Recruitment 2026 – Apply Online\n B.Tech/B.E · Diploma · Last Date: 17 Dec 2026\n Chengalpattu DHS Recruitment 2026 – Apply Offline for 113 DEO, Lab Technician and More Posts\n M.Phil/Ph.D · MBBS · Diploma · Last Date: 19 Dec 2026\n IIT Mandi Assistant Professor Recruitment 2026 – Apply Online\n M.Phil/Ph.D · Last Date: 30 Dec 2026\n IIIT Pune Recruitment 2026 – Apply Online for 3 NPDF, Senior Research Fellow Posts\n M.Phil/Ph.D · B.Tech/B.E · M.E/M.Tech · Last Date: 28 Dec 2026\n KBCNMU IPR Chair Recruitment 2026 – Apply Offline\n M.Phil/Ph.D · Last Date: 28 Dec 2026\n Maa Manikeshwari University Recruitment 2026 – Walkin for 12 Assistant Professor, Head of Department and More Posts\n M.Phil/Ph.D · B.Ed · M.Ed · Last Date: 22 Dec 2026\n MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online\n M.E/M.Tech · B.Tech/B.E · M.Sc · Last Date: 28 Dec 2026\n IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online\n M.E/M.Tech · Last Date: 25 Dec 2026\n IIIT Pune Recruitment 2026 – Apply Online for 3 NPDF, Senior Research Fellow Posts\n M.E/M.Tech · M.Phil/Ph.D · B.Tech/B.E · Last Date: 28 Dec 2026\n IIITDM Jabalpur Project Assistant (ME) Recruitment 2026 – Apply Online\n M.E/M.Tech · B.Tech/B.E · Last Date: 20 Jan 2027\n IUST Assistant Professor Recruitment 2026 – Apply Online for 48 Posts\n M.E/M.Tech · Post Graduate · B.Tech/B.E · Last Date: 25 Dec 2026\n SVSU Quick Summary\n 2026 · 10 Posts\n COMPANY NAME\n Shri Vishwakarma Skill University\n POST NAME\n Skill Assistant Professor\n QUALIFICATION\n B.Tech/B.E, M.Phil/Ph.D, M.E/M.Tech, MCA\n VACANCY\n 10 Posts\n LAST DATE\n 11-12-2026\n Shri Vishwakarma Skill University (SVSU), Palwal, Haryana, has invited applications for 10 posts of Skill Assistant Professor (Computer Science & Engg./IT) under Advt No. SVSU/2026/Estt./T-60. Applications are to be sent offline and must reach the organisation by 11 December 2026.\nThe post is for Shri Vishwakarma Skill University, Dudhola, Palwal, Haryana. Qualification required: B.E./B.Tech./B.S. and M.E./M.Tech./M.S. or Integrated M.Tech. in relevant branch with first class or equivalent in any one of the degrees; OR Ph.D. in Computer Science & Engineering along with MCA, with the existing AICTE qualifications for Assistant Professor in Engineering and Technology. The pay is Academic Pay Level APL-10 as per 7th CPC. The application fee is Rs. 1000 for Male candidates of Gen. category including DESM of Haryana; Male/Female candidates of General category and all reserved categories of other states. Selection is by written Test (50 marks), teaching Skills (30 marks) and interview (20 marks). Eligibility, dates and the steps to apply are given below.\nKey Points\nLast date: 11 December 2026\nVacancies: 10\nHow to apply: Offline, by post or in person as the notification says\nFee: Male candidates of Gen. category including DESM of Haryana; Male/Female candidates of General category and all reserved categories of other states: Rs. 1000; All Female candidates of Gen. category including Female DESM of Haryana only: Rs. 250; Male and Female candidates of DSC/OSC/BCA/BCB/ESM/EWS categories of Haryana only: Rs. 250\nPay: Academic Pay Level APL-10 as per 7th CPC\nAge limit: As per UGC norms (retirement age 60 years) (as on last date of receipt of application)\nPlace: Shri Vishwakarma Skill University, Dudhola, Palwal, Haryana\nSVSU Skill Assistant Professor (Computer Science & Engg./IT) Recruitment 2026 - Overview\nOrganisationShri Vishwakarma Skill University (SVSU), Palwal, Haryana\nPost NameSkill Assistant Professor (Computer Science & Engg./IT)\nNo of Posts10\nAdvt NoSVSU/2026/Estt./T-60\nJob TypeFull Time\nPayAcademic Pay Level APL-10 as per 7th CPC\nPlace of PostingShri Vishwakarma Skill University, Dudhola, Palwal, Haryana\nQualificationB.E./B.Tech./B.S. and M.E./M.Tech./M.S. or Integrated M.Tech. in relevant branch with first class or equivalent in any one of the degrees; OR Ph.D. in Computer Science & Engineering along with MCA, with the existing AICTE qualifications for Assistant Professor in Engineering and Technology.\nAge LimitAs per UGC norms (retirement age 60 years) (as on last date of receipt of application)\nApply ModeOffline\nLast Date11 December 2026\nSend Application ToThe Assistant Registrar (Estt.), Takshashila Bhawan (Admin Block), Shri Vishwakarma Skill University, Dudhola, Palwal, Haryana-121102\nSVSU Notification PDF 2026\nAdvt No. SVSU/2026/Estt./T-60 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important Links table below.\nDownload SVSU notification PDF\nEligibility Criteria\nQualification: B.E./B.Tech./B.S. and M.E./M.Tech./M.S. or Integrated M.Tech. in relevant branch with first class or equivalent in any one of the Degrees; OR Ph.D. in Computer Science & Engineering along with MCA, along with existing qualifications as prescribed by AICTE for Assistant Professor in Engineering and Technology\nAge limit: As per UGC norms (retirement age 60 years) (as on last date of receipt of application)\nOther conditions:\nMust be a citizen of India\nMust have knowledge of Hindi/Sanskrit as one of the subjects at mat"
     },
     {
       "source": "LinkedIn",
@@ -3068,7 +3297,7 @@
       "org": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMkh5VXpxcUs2b2xSeHM2Rzl4b1lwNURtTl91MzQ5QmhjYmVuNFhkaUV1LWx4eU1sWGZ2Rk8ybndweF9iWmxUWVdHczFlV25fVG5FcVNHYUFzWjk0UGRjWUtTTGYxbWE2OFVicDI3Y2daTjRnbF9Jbk5WdVBuZEQwejNWRWRFc0dPUUplSHhmejFpWk51enhxdkNPXzIwTDQ1UHV5dnZETjBqNDZqeWc?oc=5",
       "region": "Delhi",
-      "postedAt": "2026-12-03",
+      "postedAt": "2026-12-14",
       "lastDate": null,
       "query": "faculty recruitment commerce management university Delhi NCR",
       "subjectMatch": false,
@@ -4073,7 +4302,7 @@
       "region": "Delhi",
       "postedAt": "2026-12-07",
       "lastDate": null,
-      "query": "\"assistant professor\" management recruitment Delhi",
+      "query": "\"assistant professor\" commerce recruitment",
       "subjectMatch": false,
       "preferred": true,
       "matchScore": 72,

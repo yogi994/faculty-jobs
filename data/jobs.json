@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:01:02.384Z",
+  "updatedAt": "2026-12-17T20:26:25.005Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -7,11 +7,11 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 5
+      "count": 0
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 68
+      "count": 61
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,11 +19,11 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "googleNews": {
       "ok": true,
-      "count": 619
+      "count": 579
     }
   },
   "jobs": [
@@ -2296,7 +2296,7 @@
       "postedAt": "2026-12-03",
       "lastDate": null,
       "summary": "Gurugram, Haryana, India",
-      "details": "Job Description – Assistant Professor / Associate Professor Department: Centre for Academic Excellence and Professional Studies (CEAPS) Location: SGT University, Gurugram Experience: 7–8 years or above Qualification: PhD Mandatory Job Purpose The position will be responsible for facilitating academic quality initiatives across non-medical faculties, with a strong emphasis on pedagogy, faculty development, academic reviews, mentoring and continuous improvement in teaching-learning practices. The incumbent will work closely with Deans, HODs, faculty members and academic leadership to strengthen academic standards, enhance teaching effectiveness and promote a culture of academic excellence across the University. Key Roles & Responsibilities Facilitate academic quality initiatives, classroom pedagogy assessments and continuous improvement practices across non-medical faculties. Plan, design and conduct Faculty Development Programmes (FDPs), workshops and training sessions for faculty members. Identify faculty training needs and develop training modules on teaching methodologies, pedagogy, mentoring, research and academic practices. Mentor faculty members and facilitate the adoption of innovative teaching-learning methodologies to improve classroom engagement and student learning outcomes. Possess a sound understanding of credit-based systems, curriculum design, development, structuring and implementation. Facilitate training on Outcome-Based Education (OBE), Bloom's Taxonomy, CO-PO mapping, assessment methodologies and curriculum delivery. Oversee student feedback mechanisms, analyse feedback and prepare academic quality reports with actionable recommendations. Facilitate academic reviews and monitor the effectiveness of teaching-learning practices across faculties. Promote the implementation of academic policies, university guidelines and quality assurance practices. Facilitate academic collaborations, institutional branding initiatives and extension activities. Coordinate with Deans, HODs and academic leadership to monitor faculty development and academic quality initiatives. Educational Qualifications Bachelor's and Master's degrees along with a PhD in a relevant non-medical discipline. Academic background in Basic Sciences, Engineering or Management, Psychology, Behavioral Sciences, HR & OB. Candidates eligible for appointment at the Assistant Professor, Associate Professor, as per applicable UGC and regulatory norms. Desired Experience & Competencies 7–8 ",
+      "details": "Job Description – Assistant Professor / Associate Professor - Trainings Department: Centre for Academic Excellence and Professional Studies Location: SGT University, Gurugram Experience: 7–8 years or above Qualification: PhD Mandatory Job Purpose The position will be responsible for facilitating academic quality initiatives across non-medical faculties, with a strong emphasis on pedagogy, faculty development, academic reviews, mentoring and continuous improvement in teaching-learning practices. The incumbent will work closely with Deans, HODs, faculty members and academic leadership to strengthen academic standards, enhance teaching effectiveness and promote a culture of academic excellence across the University. Key Roles & Responsibilities • Facilitate academic quality initiatives, classroom pedagogy assessments and continuous improvement practices across non-medical faculties. • Plan, design and conduct Faculty Development Programmes (FDPs), workshops and training sessions for faculty members. • Identify faculty training needs and develop training modules on teaching methodologies, pedagogy, mentoring, research and academic practices. • Mentor faculty members and facilitate the adoption of innovative teaching-learning methodologies to improve classroom engagement and student learning outcomes. • Possess a sound understanding of credit-based systems, curriculum design, development, structuring and implementation. • Facilitate training on Outcome-Based Education (OBE), Bloom's Taxonomy, CO-PO mapping, assessment methodologies and curriculum delivery. • Oversee student feedback mechanisms, analyse feedback and prepare academic quality reports with actionable recommendations. • Facilitate academic reviews and monitor the effectiveness of teaching-learning practices across faculties. • Promote the implementation of academic policies, university guidelines and quality assurance practices. • Facilitate academic collaborations, institutional branding initiatives and extension activities. • Coordinate with Deans, HODs and academic leadership to monitor faculty development and academic quality initiatives. Educational Qualifications • Bachelor's and Master's degrees along with a PhD in a relevant non-medical discipline. • Academic background in Basic Sciences, Engineering or Management, Psychology, Behavioral Sciences, HR & OB. • Candidates eligible for appointment at the Assistant Professor, Associate Professor, as per applicable UGC and regulatory norms. Desire",
       "applyUrl": null,
       "applyEmail": null,
       "subjectMatch": false,
@@ -3750,7 +3750,7 @@
       "region": "Delhi",
       "postedAt": "2026-12-14",
       "lastDate": null,
-      "query": "faculty recruitment commerce management university Delhi NCR",
+      "query": "\"assistant professor\" management recruitment Delhi",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,

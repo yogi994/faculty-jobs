@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:29:10.926Z",
+  "updatedAt": "2026-12-17T15:01:02.384Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -7,11 +7,11 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 0
+      "count": 5
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 63
+      "count": 68
     },
     "facultyFeeds": {
       "ok": true,
@@ -23,10 +23,172 @@
     },
     "googleNews": {
       "ok": true,
-      "count": 581
+      "count": 619
     }
   },
   "jobs": [
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor (SOMC) - Data Visualization",
+      "org": "K.R. Mangalam University",
+      "url": "https://www.linkedin.com/jobs/view/4503480034",
+      "region": "Haryana",
+      "location": "Gurugram, Haryana, India",
+      "postedAt": "2026-12-17",
+      "lastDate": null,
+      "summary": "Gurugram, Haryana, India",
+      "details": "Desired Candidate Profile: Job Title: Assistant Professor - Data Visualization Department: Management Position Overview: The Assistant Professor will be integral in teaching, research, and service within the department. The role encompasses delivering educational content, conducting pertinent research, and providing service to the department. Specialization: Data Visualization Teaching Subjets: Data Visualization using Power BI / Tableau Key Responsibilities: Teaching: Instruct in the areas of Management at various academic levels. Create and maintain course materials and curricula. Evaluate students’ assignments and performance. Research: Perform research in Management, targeting publication in acclaimed journals. Seek external funding to facilitate research activities. Mentorship: Provide academic and career mentorship to students. Oversee student projects and research efforts. Service: Engage in departmental and university service, including committee participation. Community and Industry Engagement. Partner with industry and community stakeholders to foster collaborative initiatives. Minimum Qualifications: Ph.D. in Management or a related field. Demonstrable ability or potential for research and teaching excellence. Effective communication and interpersonal skills. Preferred Qualifications: A track record of publications in academic journals. Experience in securing research funding. Relevant industry experience. Interested Candidates can visit our website and they can send the resume on this mail id: Website - K. R. Mangalam University Email ID - krmujobs@krmangalam.edu.in",
+      "applyUrl": null,
+      "applyEmail": "krmujobs@krmangalam.edu.in",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 79,
+      "matchReasons": [
+        {
+          "ok": true,
+          "text": "Ad asks for management / business"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Gurugram: your first choice"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "97466482709d",
+      "firstSeen": "2026-12-17",
+      "openings": null,
+      "institution": {
+        "name": "K.R. Mangalam University",
+        "website": "https://www.krmangalam.edu.in",
+        "type": "Private",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/k-r-mangalam-university-reviews/assistant-professor",
+          "scope": "Assistant Professors",
+          "count": 146,
+          "overall": 4.6,
+          "culture": 4.4,
+          "workLife": 4.4,
+          "jobSecurity": 4.4,
+          "salary": 4.2,
+          "careerGrowth": 4.3,
+          "skillDevelopment": 4.6,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "overall working environment, infrastructure and facilities good. very good transportation facility for students and educators. Good Appraisal each year and also promotion policy is there.",
+            "Good work life balance and opportunities for career growth",
+            "Work Life Balance, Clarity of work, Research environment"
+          ],
+          "dislikes": [
+            "Salary could be more. nO MEDICAL INSURANCE AND MPAID MATERNITY/PATERNITY LEAVES FOR EMPLOYEES.",
+            "Disparity in salary according to experience. Lack of employee retention. Students selection worst. Low salary and more work load. Sudden unplanned late working hours.",
+            "far from my place but they provide bus facility"
+          ]
+        }
+      },
+      "seats": null,
+      "notices": [],
+      "adText": "Desired Candidate Profile: Job Title: Assistant Professor - Data Visualization Department: Management Position Overview: The Assistant Professor will be integral in teaching, research, and service within the department. The role encompasses delivering educational content, conducting pertinent research, and providing service to the department. Specialization: Data Visualization Teaching Subjets: Data Visualization using Power BI / Tableau Key Responsibilities: Teaching: Instruct in the areas of Management at various academic levels. Create and maintain course materials and curricula. Evaluate students’ assignments and performance. Research: Perform research in Management, targeting publication in acclaimed journals. Seek external funding to facilitate research activities. Mentorship: Provide academic and career mentorship to students. Oversee student projects and research efforts. Service: Engage in departmental and university service, including committee participation. Community and Industry Engagement. Partner with industry and community stakeholders to foster collaborative initiatives. Minimum Qualifications: Ph.D. in Management or a related field. Demonstrable ability or potential for research and teaching excellence. Effective communication and interpersonal skills. Preferred Qualifications: A track record of publications in academic journals. Experience in securing research funding. Relevant industry experience. Interested Candidates can visit our website and they can send the resume on this mail id: Website - K. R. Mangalam University Email ID - krmujobs@krmangalam.edu.in"
+    },
+    {
+      "source": "Google News",
+      "title": "SVNIT Recruitment 2026: Applications Open for 17 Assistant Professor Positions",
+      "org": "Udaipur Kiran",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZm4zdkFQRWQ5UzM3WlZYczdGVGpwdHlvYnZsOURnYXRodzFFbDNlNWRwcEdnSG1zQUpFdHlRdjN0UjlsYTZGdHNPQUZ4S1ZQUWJVVG42VV85czhVTXQtdU1uYnRjal9PNTlYMGgzTEVIdkNWbHAxT21xMGd0TXFBanV6VEpmSTh0QnpXUXRxZnFaLW9UdTk0eXRvVlVDQ3BPT2xPb2dB?oc=5",
+      "region": "Rajasthan",
+      "postedAt": "2026-12-17",
+      "lastDate": null,
+      "query": "\"assistant professor\" recruitment Rajasthan",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 46,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "b683c3ff27ca",
+      "firstSeen": "2026-12-17",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": null
+    },
+    {
+      "source": "Official site",
+      "title": "Faculty of Interdisciplinary Studies",
+      "org": "South Asian University",
+      "url": "https://www.sau.int/faculty-of-interdisciplinary-studies-fids/faculty-members/",
+      "region": "Delhi",
+      "postedAt": null,
+      "lastDate": null,
+      "official": true,
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 70,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Well-regarded institution"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "00f42e18ca62",
+      "firstSeen": "2026-12-17",
+      "openings": null,
+      "institution": {
+        "name": "South Asian University",
+        "website": "https://www.sau.int",
+        "type": "Government",
+        "note": null,
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [],
+      "adText": "HomeQuick Links\nFee Payment for Winter Sem 2026Misc ReceiptsFaculty MembersAdministrative OfficialFaculty LoginFaculty LoginAdmission PortalApply For SAU Internet loginApply For SAU Email ID FormGuest House Booking\n Intranet\nImportant LinksEofficeERP LoginPassword Change / ResetPhoneBookRoom BookingSAU DocumentsBonafide CertificatesManagement Proceedings\nContactTenders \n +91 (11) 35656500\n SOUTH ASIAN UNIVERSITY\n A University Established by SAARC Nations\n SOUTH ASIAN UNIVERSITY\n A University established by SAARC Nations\n HOMEABOUT SAU\nOverviewVisionPresidentVice PresidentsKey University FunctionariesUniversity AdministrationPast Presidents\nADMISSIONSFACULTIES & DEPARTMENTS\nSAU - Virtual CampusFaculty of Arts and DesignFaculty of Chemical Sciences (FCS)Faculty of EconomicsFaculty of Legal StudiesFaculty of Physical Sciences (FPS) \nFaculty of International Studies (FIS)\nDepartment of International RelationsDepartment of Public Policy and Governance \nFaculty of Life Sciences & BiotechnologyFaculty of Engineering and Technology (FET)\nDepartment of Computer Science and Engineering \nFaculty of Social Sciences (FSS)\nDepartment of SociologyCommunication for Sustainable Development \nFaculty of ManagementFaculty of Mathematical Sciences (FMS)\nDepartment of Mathematics \nInterdisciplinary Centre of Climate Change & SustainabilityFaculty of Interdisciplinary Studies (FIDS) \nRESEARCH & CENTER\nResearch & DevelopmentInstitute of South Asian StudiesInterdisciplinary Centre on Climate ChangeSAU Centre for Research & Innovative LearningSouth Asia Enterprise Impact Centre (SAEIC)Center of Quantum Computing Policy Research and Capacity BuildingSAARC-SAU Centre for Precision Nutrition & Health (CPNH)Centre for International Collaboration and Outreach (CICO)High-Performance Computing (HPC) Facility\nSTUDENT LIFE\nStudying@SAU\nSAU DegreeSouth Asia IntroductionProctorial CommitteeRevised SAU Regulations (2024) pertaining to StudentsAlumni AssociationVidyalaxmi Portal \nLiving@SAU\nHostelsSupport ContactsForeign Students RegistrationAnti Ragging PolicyAnti-Sexual Harassment PolicyGrievance RedressalDiscipline & ConductRevised Scholarship Policy 2025 \nNotices & Downloads\nNoticesForm DownloadsPhD NotificationsAcademic Calendar \nLab & Library\nLabsLibrary \nMEDIA\nMedia\nSAU ConnectGalleryPress ReleasesFeatures Media CoveragesAnnual ReportsMedia Downloads \nFilms\nConvocation \nRESEARCH\nDepartment of Computer ScienceDepartment of MathematicsFaculty of EconomicsDepartment of International RelationsDepartment of SociologyDepartment of International RelationsFaculty of Legal StudiesFaculty of Life Sciences & Biotechnology\nPEOPLE\nAcademic\nFaculty of EconomicsFaculty of Social Sciences (FSS)\nDepartment of Sociology \nFaculty of Engineering and Technology (FET)\nDepartment of Computer Science and Engineering \nFaculty of Mathematical Sciences (FMS)\nDepartment of Mathematics \nFaculty of International Studies (FIS)\nDepartment of International Relations \nFaculty of Legal StudiesFaculty of Life Sciences & BiotechnologyFaculty of ManagementFaculty of Arts, Media & DesignFaculty of Interdisciplinary StudiesFaculty of Physical SciencesFaculty of Chemical SciencesCentre for Climate Change & SustainabilitySAU - Virtual Campus \nNon Academic\nAdministrationAdmissions & ExaminationsDiscipline & SecurityEngineering & MaintainanceStores & PurchaseFinanceGuest HouseHostelsInformation & Communication Technology (ICT)Health CentrePolicy & LegalLibrary ServicesMedia & Public RelationsResearch & DevelopmentStudents WelfareTraining & Placement \nPLACEMENTSCAREER\nRolling Advertisement for Regular Faculty PositionsRolling Advertisement for the Position of Professors for the new initiativesAdvertisement for Non-Teaching Positions \nRolling Advertisement for Faculty Position of Assistant Professor (Non-Tenure Track)Advertisement for Research Positions \nALUMNI \n Faculty of Interdisciplinary Studies (FIDS)\n Dinesh Kumar\n Professor, Dean - FIDS\n PhD\n Senthil Kumar Venugopal\n Professor\n PhD (All India Institute of Medical Sciences, New Delhi, 2000)\n Ritu Gaur\n Professor | Vice-President (Strategy and Innovation)\n PhD (National Institute of Immunology, New Delhi, 2001)\n Rinkoo D Gupta\n Professor | Dean (FLSB)\n PhD (Banaras Hindu University, 2005)\n Vivek Dixit\n Assistant Professor (SG)\n PhD (Faculty of Medical Sciences, University of Delhi, India)\n Jyotsna Sharma\n Associate Professor (Senior Grade) | Associate Dean\n Ph.D. (Jawaharlal Nehru University, New Delhi)\n Ankita Gaur\n Assistant Professor\n Ph. D. (Indian Institute of Technology, Delhi)\n Priti Saxena\n Associate Professor\n PhD (National Institute of Immunology, New Delhi, 2008)\n Trapti Aggarwal\n Assistant Professor\n PhD from Department of Chemistry, University of Delhi, Delhi in 2014\n Pankaj Jain\n Professor | Dean- FMS, FPS, FCS\n PhD (University of Delhi, 1996)\n Amey S. Deshpande\n Assistant Professor\n Ph.D. (S.P. Pune University, 2017)\n Preeti Bhandari\n Assistant Professor\n Ph.D. (Jamia Millia Islamia, New Delhi)\n Sonam Dhamija\n Assistant Professor\n PhD (Medical School Hannover, Hannover, Germany, 2011)\n Information\n Department Home\n Faculty Members\n Staff Members\n Events\n Faculty Corner\n Students Corner\n Teaching Fellow\n Diaries\n Contact Us\n Programmes\n BS-MS\n Courses"
+    },
     {
       "source": "FacultyPlus",
       "title": "Faculty Vacancy 2026 at Indian Institute of Information Technology Kota (IIIT Kota), Rajasthan",
@@ -3216,7 +3378,7 @@
       "region": "Delhi",
       "postedAt": "2026-11-19",
       "lastDate": null,
-      "query": "\"assistant professor\" commerce recruitment",
+      "query": "\"assistant professor\" recruitment Haryana",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,
@@ -3588,7 +3750,7 @@
       "region": "Delhi",
       "postedAt": "2026-12-14",
       "lastDate": null,
-      "query": "\"assistant professor\" management recruitment Delhi",
+      "query": "faculty recruitment commerce management university Delhi NCR",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,
@@ -4519,7 +4681,7 @@
       "region": "Delhi",
       "postedAt": "2026-12-07",
       "lastDate": null,
-      "query": "\"assistant professor\" management recruitment Delhi",
+      "query": "\"assistant professor\" commerce recruitment",
       "subjectMatch": false,
       "preferred": true,
       "matchScore": 72,

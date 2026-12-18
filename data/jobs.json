@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T20:26:25.005Z",
+  "updatedAt": "2026-12-18T03:50:01.561Z",
   "sourceStatus": {
     "delhiUniversity": {
-      "ok": false,
-      "error": "https://rec.uod.ac.in/: HTTP 403; curl: curl: (22) The requested URL returned error: 403"
+      "ok": true,
+      "count": 3
     },
     "watchlist": {
       "ok": true,
@@ -19,14 +19,86 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 24
+      "count": 21
     },
     "googleNews": {
       "ok": true,
-      "count": 579
+      "count": 544
     }
   },
   "jobs": [
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor",
+      "org": "Faculty Of Computer Science And Applications VGU Jaipur",
+      "url": "https://www.linkedin.com/jobs/view/4500077661",
+      "region": "Rajasthan",
+      "location": "Jaipur, Rajasthan, India",
+      "postedAt": "2026-12-08",
+      "lastDate": null,
+      "summary": "Jaipur, Rajasthan, India",
+      "details": "Department Law Location Jaipur Experience 1-4 Years Type Full Time Job Description Job Title: Assistant Professor – Law Experience: 1 – 4 Years Specializations: Corporate Law, Taxation Law, Law & Technology, Cyber Law Role Overview We are seeking a motivated and emerging legal academician with 1–4 years of teaching & research to join our university. The candidate will deliver engaging undergraduate courses, contribute to scholarly research, and mentor students across Corporate Law, Taxation Law, Law & Technology, and Cyber Law. Key Responsibilities Classroom Instruction: Deliver interactive lectures, tutorials, and practical workshops in Corporate Law, Taxation Law, Cyber Law, and Law & Technology using case-study and application-oriented pedagogy. Course & Content Support: Assist in updating course outlines, preparing teaching materials, and integrating recent statutory changes, judicial rulings, and emerging tech-law issues (such as data protection, AI regulation, and digital taxation) into classroom discussions. Research & Publications: Actively pursue legal research and publish articles in peer-reviewed, or Scopus-indexed journals. Student Engagement & Mentoring: Guide undergraduate students in research papers, moot court preparation, internships, and academic advising. Institutional & Co-curricular Support: Participate in departmental activities, legal aid initiatives, seminars, and academic documentation (NAAC/BCI compliance). Eligibility & Qualifications Education: Master’s degree in Law (LL.M.) from a recognized university, with specialization or strong academic focus in Corporate Law, Taxation Law, or Cyber/Technology Law. Mandatory Qualification: Must have qualified UGC-NET in Law or hold a Ph.D. in Law. Experience: 1–4 years of relevant experience in university/college teaching. Desirable: Early-career publications, experience in moot court coaching or legal clinics, and comfort with digital teaching platforms. Apply Now Assistant Professor Law Apply for This Position → 🔍 Check Application Status 📍 Jaipur, Rajasthan ✉ careers@vgu.ac.in 📞 1800 3131 415 ← All Openings",
+      "applyUrl": null,
+      "applyEmail": "careers@vgu.ac.in",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 30,
+      "matchReasons": [
+        {
+          "ok": false,
+          "text": "Ad is for another subject (law)"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "7e27397dd8da",
+      "firstSeen": "2026-12-18",
+      "openings": null,
+      "institution": {
+        "name": "Vivekananda Global University",
+        "website": "https://www.vgu.ac.in",
+        "type": "Private",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/vivekananda-global-university-reviews/assistant-professor",
+          "scope": "Assistant Professors",
+          "count": 25,
+          "overall": 2.9,
+          "culture": 2.5,
+          "workLife": 3.1,
+          "jobSecurity": 2.6,
+          "salary": 3.2,
+          "careerGrowth": 2.8,
+          "skillDevelopment": 2.8,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "Students from all cultural and religious background",
+            "I like in VGU stuff are very supportive",
+            "I learn many things to do work such as university."
+          ],
+          "dislikes": [
+            "Because of the poor leadership",
+            "Work environment is bad, very poor infrastructure, poor management, to much of work load (personally i did 26 hrs a weak, which is way above ugc norms).",
+            "Their management behaviour some time is not good."
+          ]
+        }
+      },
+      "seats": null,
+      "notices": [],
+      "adText": "Department Law Location Jaipur Experience 1-4 Years Type Full Time Job Description Job Title: Assistant Professor – Law Experience: 1 – 4 Years Specializations: Corporate Law, Taxation Law, Law & Technology, Cyber Law Role Overview We are seeking a motivated and emerging legal academician with 1–4 years of teaching & research to join our university. The candidate will deliver engaging undergraduate courses, contribute to scholarly research, and mentor students across Corporate Law, Taxation Law, Law & Technology, and Cyber Law. Key Responsibilities Classroom Instruction: Deliver interactive lectures, tutorials, and practical workshops in Corporate Law, Taxation Law, Cyber Law, and Law & Technology using case-study and application-oriented pedagogy. Course & Content Support: Assist in updating course outlines, preparing teaching materials, and integrating recent statutory changes, judicial rulings, and emerging tech-law issues (such as data protection, AI regulation, and digital taxation) into classroom discussions. Research & Publications: Actively pursue legal research and publish articles in peer-reviewed, or Scopus-indexed journals. Student Engagement & Mentoring: Guide undergraduate students in research papers, moot court preparation, internships, and academic advising. Institutional & Co-curricular Support: Participate in departmental activities, legal aid initiatives, seminars, and academic documentation (NAAC/BCI compliance). Eligibility & Qualifications Education: Master’s degree in Law (LL.M.) from a recognized university, with specialization or strong academic focus in Corporate Law, Taxation Law, or Cyber/Technology Law. Mandatory Qualification: Must have qualified UGC-NET in Law or hold a Ph.D. in Law. Experience: 1–4 years of relevant experience in university/college teaching. Desirable: Early-career publications, experience in moot court coaching or legal clinics, and comfort with digital teaching platforms. Apply Now Assistant Professor Law Apply for This Position → 🔍 Check Application Status 📍 Jaipur, Rajasthan ✉ careers@vgu.ac.in 📞 1800 3131 415 ← All Openings"
+    },
     {
       "source": "LinkedIn",
       "title": "Assistant Professor (SOMC) - Data Visualization",
@@ -5048,148 +5120,6 @@
       "seats": null,
       "notices": [],
       "adText": "Jobs by DesignationAdjunct Faculty JobsEngineering College JobsArchitecture Faculty JobCivil Faculty JobCSE Faculty JobECE Faculty JobEEE Faculty JobFaculty PlusJobs by LocationHaryanaKurukshetraMechanical Faculty JobScience and HumanitiesTeaching jobs National Institute of Technology Kurukshetra in Haryana has invited Indian nationals with excellent academic and professional records to apply for engagement as Adjunct Faculty in 13 departments, under Advertisement No. 35/2026. This Adjunct Faculty Recruitment is a rolling advertisement with no fixed closing date. The honorarium goes up to Rs. 1,80,000 per month for Adjunct Professors. The last date for the Fourth Round is 6 November 2026, 5:30 PM, and later applications are considered in the next round.     Date Posted: 6th November 2026 Institution Name: National Institute of Technology Kurukshetra (Under the Ministry of Education, Govt. of India) Advertisement/Notification No.: Advt. No. 35/2026 Institution Profile: The Institute changed over to the 4-year B.Tech. Degree courses with effect from the academic year 1985-86. The new courses was designated as B. Tech. The annual intake in B.Tech programme at present is 540. Special three-year degree courses in Civil, Electrical and Mechanical Engineering, designated as ‘Bachelor of Engineering for in-service engineering diploma holders were introduced from the session 1982-83. However, these courses were discontinued by the Govt. of Haryana in the year 2000. The 2-year M.Sc. (Engg.) degree courses in various disciplines were redesignated as M. Tech. degree courses with effect form the session 1983-84. Now the duration of the Courses is 2 years. The annual intake in M.Tech programme at present is 165. From the session 1987-88, the Institute introduced a four-year B. Tech. degree programme in Computer Engineering with an intake of 30 students. Employment Type: Adjunct Engagement (Honorarium Basis) Post Name/Designation: The Institute is engaging Adjunct Faculty in the following departments Department/School Subject/Specialization No. of Posts Civil Engineering Structural, Geotechnical, Water Resources, Environmental, Transportation Engineering, Surveying or any Civil Engineering specialization Not Specified Electrical Engineering Power System/High Voltage/Smart Grid/Micro Grid, Power Electronics & Drives/Power Quality, Control System/Computational Intelligence and Optimization Not Specified Mechanical Engineering Design, Thermal, Production Not Specified Electronics & Communication Engineering Electronic Device and Circuits, Signal and Image Processing, Microwave and RF Engineering, Computing and Expert Systems Not Specified Computer Engineering Algorithmic Computation, Computer Networks, Software Engineering, Nomadic & High Performance Computing, Pattern Recognition & Machine Learning, Database & Analytics, Image Processing & Computer Vision, Information Security Not Specified Physics Electronics/Instrumentation/Experimental Physics/Theoretical Physics Not Specified Chemistry Organic/Inorganic/Physical Chemistry Not Specified Mathematics and Computing Pure/Applied Mathematics, Statistics and/or Operational Research Not Specified Humanities & Social Sciences Language – English, Economics/Management/Psychology, preferably with Professional Ethics/IPR Not Specified Business Administration General/Operation Management, Information Technology, Human Resource Management, Marketing Management Not Specified Computer Applications Programming Languages & Web Development, Hardware Technologies, Graphics & Multimedia, Computing & Networks, AI/Soft Computing/Cloud Computing, Software Engineering, Database Management Not Specified Architecture and Planning Architecture, Urban Design, Landscape Architecture, Industrial/Product Design, Sustainable Architecture, Urban/Regional/City Planning, Housing, Transportation, Environmental and Infrastructure Planning Not Specified VLSI Design & Systems Engineering High Speed Interconnects, AI/ML in VLSI, Nano Scale devices & SOC Arch., RF Circuits, IOT & Cyber Physical Systems, Biomedical Signal Processing & Chip Design, Embedded AI Not Specified Required Educational Qualifications for Adjunct Faculty: Candidates should be An accomplished professional in their chosen field, comparable to at least the top one third of the regular faculty in professional expertise and reputation Someone whose association adds value to the academic programmes, students, Department or Institute A candidate from industry or a research organization with significant domain knowledge. A postgraduate or Ph.D. degree may not be essential Holding degrees and certificates from recognized Universities or Institutes Candidate Profile: The Institute is looking for candidates who are Serving or retired scientists, engineers, physicians, professionals, academicians and practitioners such as advocates, artists and bankers Policymakers, officials and managers with experience in reputed industries, PSUs, R&D organizations or academic institutions of the Central or State Government Civil servants (IAS/IPS or officials of Central/State Government) and professionals from professional councils and statutory bodies Persons working with reputed overseas academic, research and industrial organizations who have a demonstrated interest in Indian issues Required Experience: Normally at least 10 years of experience in the relevant field is desirable More than 5 years of experience can be considered in emerging and cutting-edge technologies Industry or research experience should be in Government, a Public Enterprise or a National Laboratory Experience in private industry is considered if the company is incorporated under the Indian Companies Act of 1956 Pay Scale/Pay Level: The honorarium depends on the designation Designation Maximum Honorarium Adjunct Professor Rs. 1,80,000 per month, or Rs. 8,000 per day, or Rs. 2,000 per hour Adjunct Fellow Rs. 1,20,000 per month, or Rs. 6,000 per day, or Rs. 1,500 per hour Sel"
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Assistant Professor",
-      "org": "JK Lakshmipat University, Jaipur",
-      "url": "https://www.linkedin.com/jobs/view/4484337858",
-      "region": "Rajasthan",
-      "location": "Jaipur, Rajasthan, India",
-      "postedAt": "2026-11-02",
-      "lastDate": null,
-      "summary": "Jaipur, Rajasthan, India",
-      "details": "About Organisation: Founded in 2011 by the 141-year-old J.K. Organisation (JKO), JK Lakshmipat University (JKLU) continues JKO's legacy of excellence and commitment to nation-building. Accredited with an 'A' grade by NAAC, JKLU is at the forefront of innovation, blending academia with industry through its interdisciplinary programs in engineering, management, and design. For more information, please visit www.jklu.edu.in Job Overview: The Institute of Engineering & Technology (IET) at JKLU is seeking dynamic and committed Faculty members at the Assistant Professor level, particularly in the domains of Machine Learning/ Artificial Intellegence and Cloud Computing. These positions are critical to strengthening IET’s growing focus on advanced computing, AI-driven innovation, and future-ready engineering education. The selected faculty members will contribute to the institute’s mission of delivering high-quality engineering education, advancing research, and nurturing an innovation-centric academic culture. They will play a pivotal role in undergraduate and postgraduate teaching, developing cutting-edge research agendas, mentoring industry-oriented projects, and supporting key institutional initiatives aligned with emerging technologies. These faculty opportunities are ideal for academicians who demonstrate deep expertise in statistics and its subfields, a commitment to continuous professional development, and a passion for fostering high-impact learning environments. The ideal candidates will showcase strong research orientation, experience with contemporary pedagogical approaches, and the ability to collaborate with industry, research bodies, and internal stakeholders to enhance the institute’s academic standing and societal impact. The roles offer substantial scope for academic leadership, interdisciplinary collaboration, and professional growth while contributing meaningfully to student success and IET’s long-term vision. Qualifications Educational Background: A PhD from a recognised institution in Computer Science only A strong record of scholarly research, including publications in peer-reviewed journals and contributions to the field. Why JKLU Industry-Leading Compensation: We benchmark faculty salaries with the Pay Commission of the Government of India. Inclusivity: We foster an inclusive environment that celebrates diversity and ensures equal opportunities for all faculty and staff. State-of-the-Art Facilities: JKLU ensures faculty members have access",
-      "applyUrl": "https://www.jklu.edu.in",
-      "applyEmail": null,
-      "subjectMatch": false,
-      "preferred": false,
-      "matchScore": 30,
-      "matchReasons": [
-        {
-          "ok": false,
-          "text": "Ad is for another subject (engineering)"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": false,
-          "text": "Rajasthan: you want to move to NCR"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        }
-      ],
-      "id": "89b9e0768e78",
-      "firstSeen": "2026-11-15",
-      "openings": null,
-      "institution": {
-        "name": "JK Lakshmipat University",
-        "website": "https://www.jklu.edu.in",
-        "type": "Private",
-        "note": null,
-        "reviews": {
-          "source": "AmbitionBox",
-          "url": "https://www.ambitionbox.com/reviews/jk-lakshmipat-university-reviews/assistant-professor",
-          "scope": "Assistant Professors",
-          "count": 6,
-          "overall": 1.1,
-          "culture": 1.3,
-          "workLife": 1.3,
-          "jobSecurity": 1.4,
-          "salary": 1.1,
-          "careerGrowth": 1.1,
-          "skillDevelopment": 1,
-          "praised": [],
-          "criticised": [],
-          "likes": [
-            "The University is open to innovation and readily adopts latest teaching methodology. I love the fact that I am a part of a team that fastest growing university in Rajasthan India.",
-            "There was nothing which can attract a person to work with the university for longer period. There was No HR policy which shows your direction as an employee and the objective of the university was not clear.",
-            "Salary credited alert is on time"
-          ],
-          "dislikes": [
-            "Its like underworld. Entry is easy but getting out is difficult. Either you will be terminated or you will be forced to stay by complicating the resignation acceptance and relieving process."
-          ]
-        }
-      },
-      "seats": null,
-      "notices": [],
-      "adText": "About Organisation: Founded in 2011 by the 141-year-old J.K. Organisation (JKO), JK Lakshmipat University (JKLU) continues JKO's legacy of excellence and commitment to nation-building. Accredited with an 'A' grade by NAAC, JKLU is at the forefront of innovation, blending academia with industry through its interdisciplinary programs in engineering, management, and design. For more information, please visit www.jklu.edu.in Job Overview: The Institute of Engineering & Technology (IET) at JKLU is seeking dynamic and committed Faculty members at the Assistant Professor level, particularly in the domains of Machine Learning/ Artificial Intellegence and Cloud Computing. These positions are critical to strengthening IET’s growing focus on advanced computing, AI-driven innovation, and future-ready engineering education. The selected faculty members will contribute to the institute’s mission of delivering high-quality engineering education, advancing research, and nurturing an innovation-centric academic culture. They will play a pivotal role in undergraduate and postgraduate teaching, developing cutting-edge research agendas, mentoring industry-oriented projects, and supporting key institutional initiatives aligned with emerging technologies. These faculty opportunities are ideal for academicians who demonstrate deep expertise in statistics and its subfields, a commitment to continuous professional development, and a passion for fostering high-impact learning environments. The ideal candidates will showcase strong research orientation, experience with contemporary pedagogical approaches, and the ability to collaborate with industry, research bodies, and internal stakeholders to enhance the institute’s academic standing and societal impact. The roles offer substantial scope for academic leadership, interdisciplinary collaboration, and professional growth while contributing meaningfully to student success and IET’s long-term vision. Qualifications Educational Background: A PhD from a recognised institution in Computer Science only A strong record of scholarly research, including publications in peer-reviewed journals and contributions to the field. Why JKLU Industry-Leading Compensation: We benchmark faculty salaries with the Pay Commission of the Government of India. Inclusivity: We foster an inclusive environment that celebrates diversity and ensures equal opportunities for all faculty and staff. State-of-the-Art Facilities: JKLU ensures faculty members have access"
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Assistant/Associate Professor- General Management & Strategy/ Finance & Accounting/ Business Analytics",
-      "org": "Jaipuria Institute of Management",
-      "url": "https://www.linkedin.com/jobs/view/4484349807",
-      "region": "Rajasthan",
-      "location": "Jaipur, Rajasthan, India",
-      "postedAt": "2026-11-02",
-      "lastDate": null,
-      "summary": "Jaipur, Rajasthan, India",
-      "details": "Faculty Vacancy in the area of General Management & Strategy/ Finance & Accounting/ Business Analytics at Jaipuria Institute of Management, Jaipur Campus. About the Company Jaipuria Institute of Management, a part of the renowned Jaipuria Group of Institutions, is dedicated to excellence in management education. With a legacy spanning over two decades, the Institute is recognized for its innovative pedagogy, industry-focused curriculum, and robust research ecosystem. Consistently ranked among India’s top business schools, Jaipuria is committed to nurturing leadership and fostering holistic development. All four campuses (Lucknow, Noida, Jaipur, and Indore) of Jaipuria Institute of Management are accredited with the AACSB and is recognized as BEST WORKPLACE IN EDUCATION AND TRAINING. Faculty Disciplines We are inviting applications for faculty positions in the discipline of General Management & Strategy/ Finance & Accounting/ Business Analytics for Jaipuria Institute of Management, Jaipur Campus: Specialization subjects : Finance/ Accounting/ Corporate Finance/Accounting for leases/Buyback of shares and bonus shares and its accounting treatment/Strategic Management /Design Thinking /Entrepreneurship/Business Analytics/ Programming for Business Analytics/ Machine learning / Algorithmic Trading/ Artificial Intelligence/ Python Programming Qualification : PhD with area specialization in Finance & Accounting/ Management / Business Analytics (PhD from Top 100 NIRF ranked Universities / Institutions or top 200 QS Global ranked Universities are preferred) . Eligibility Criteria Professor Applicants for the Professor position must demonstrate an outstanding research record, publications in reputed academic journals, and proven academic leadership skills. Minimum of 10 years of teaching/research experience with a top ranked Universities/Institution. Ph.D. degree from a top 100 NIRF-rated institute/ universities or a top 200 QS university. Associate Professor Applicants for the Associate Professor position must demonstrate an outstanding research record, publications in reputed academic journals, and proven academic leadership skills. Minimum of 8 years of teaching/research experience with a top ranked Universities/Institution. Ph.D. degree from a top 100 NIRF-rated universities/ institution or a top 200 QS university. Flexi Track for Faculty At Jaipuria Institute of Management, we understand the diverse aspirations of academicians. Our Flexible Faculty Tracks allow ",
-      "applyUrl": null,
-      "applyEmail": null,
-      "subjectMatch": true,
-      "preferred": false,
-      "matchScore": 66,
-      "matchReasons": [
-        {
-          "ok": true,
-          "text": "Commerce / finance / accounting: your teaching area"
-        },
-        {
-          "ok": true,
-          "text": "Assistant or Associate: you fit the Assistant level"
-        },
-        {
-          "ok": false,
-          "text": "Rajasthan: you want to move to NCR"
-        },
-        {
-          "ok": null,
-          "text": "Private institution: check the pay beats your current salary"
-        }
-      ],
-      "id": "181cbe4033c3",
-      "firstSeen": "2026-11-15",
-      "openings": null,
-      "institution": {
-        "name": "Jaipuria Institute of Management",
-        "website": "https://www.jaipuria.ac.in",
-        "type": "Private",
-        "note": null,
-        "reviews": {
-          "source": "AmbitionBox",
-          "url": "https://www.ambitionbox.com/reviews/jaipuria-institute-of-management-reviews/assistant-professor",
-          "scope": "Assistant Professors",
-          "count": 9,
-          "overall": 4.9,
-          "culture": 4.8,
-          "workLife": 4.7,
-          "jobSecurity": 4.9,
-          "salary": 4.9,
-          "careerGrowth": 1.6,
-          "skillDevelopment": 4.8,
-          "praised": [],
-          "criticised": [],
-          "likes": [
-            "They like people taking initiative",
-            "good culture and food nearby location",
-            "It's a very ethical organization which gives ample platform to grow and upskill."
-          ],
-          "dislikes": [
-            "Office politics is too much to handle",
-            "There's nothing I dislike about it. One area which it could explore is faculty exchange in foreign universities.",
-            "Student quality may be improved and more academic rigor would make it a better B School."
-          ]
-        }
-      },
-      "seats": null,
-      "notices": [],
-      "adText": "Faculty Vacancy in the area of General Management & Strategy/ Finance & Accounting/ Business Analytics at Jaipuria Institute of Management, Jaipur Campus. About the Company Jaipuria Institute of Management, a part of the renowned Jaipuria Group of Institutions, is dedicated to excellence in management education. With a legacy spanning over two decades, the Institute is recognized for its innovative pedagogy, industry-focused curriculum, and robust research ecosystem. Consistently ranked among India’s top business schools, Jaipuria is committed to nurturing leadership and fostering holistic development. All four campuses (Lucknow, Noida, Jaipur, and Indore) of Jaipuria Institute of Management are accredited with the AACSB and is recognized as BEST WORKPLACE IN EDUCATION AND TRAINING. Faculty Disciplines We are inviting applications for faculty positions in the discipline of General Management & Strategy/ Finance & Accounting/ Business Analytics for Jaipuria Institute of Management, Jaipur Campus: Specialization subjects : Finance/ Accounting/ Corporate Finance/Accounting for leases/Buyback of shares and bonus shares and its accounting treatment/Strategic Management /Design Thinking /Entrepreneurship/Business Analytics/ Programming for Business Analytics/ Machine learning / Algorithmic Trading/ Artificial Intelligence/ Python Programming Qualification : PhD with area specialization in Finance & Accounting/ Management / Business Analytics (PhD from Top 100 NIRF ranked Universities / Institutions or top 200 QS Global ranked Universities are preferred) . Eligibility Criteria Professor Applicants for the Professor position must demonstrate an outstanding research record, publications in reputed academic journals, and proven academic leadership skills. Minimum of 10 years of teaching/research experience with a top ranked Universities/Institution. Ph.D. degree from a top 100 NIRF-rated institute/ universities or a top 200 QS university. Associate Professor Applicants for the Associate Professor position must demonstrate an outstanding research record, publications in reputed academic journals, and proven academic leadership skills. Minimum of 8 years of teaching/research experience with a top ranked Universities/Institution. Ph.D. degree from a top 100 NIRF-rated universities/ institution or a top 200 QS university. Flexi Track for Faculty At Jaipuria Institute of Management, we understand the diverse aspirations of academicians. Our Flexible Faculty Tracks allow"
     }
   ]
 }

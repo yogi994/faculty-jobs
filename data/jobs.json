@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T03:50:01.561Z",
+  "updatedAt": "2026-12-18T10:27:42.942Z",
   "sourceStatus": {
     "delhiUniversity": {
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "error": "https://rec.uod.ac.in/: HTTP 403; curl: curl: (22) The requested URL returned error: 403"
     },
     "watchlist": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 61
+      "count": 65
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,14 +19,154 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 21
+      "count": 24
     },
     "googleNews": {
       "ok": true,
-      "count": 544
+      "count": 567
     }
   },
   "jobs": [
+    {
+      "source": "FreeJobAlert",
+      "title": "IHE: Guest Faculty – 14 Posts",
+      "org": "IHE",
+      "url": "https://www.freejobalert.com/articles/ihe-recruitment-2026-guest-faculty-3091842",
+      "region": "Delhi",
+      "sourceState": "delhi",
+      "postedAt": "2026-12-18",
+      "lastDate": "2026-12-28",
+      "qualification": "M.Sc, B.El.Ed, M.Phil/Ph.D",
+      "advtNo": "IHE/2026-2027/Admin",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 48,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": false,
+          "text": "Guest post: a step down from your permanent job"
+        }
+      ],
+      "id": "25cc29387345",
+      "firstSeen": "2026-12-18",
+      "openings": 14,
+      "institution": null,
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://www.du.ac.in/uploads/new-web/18122026-ihe-Guest_Advertisement.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "Institute of Home Economics\n (University of Delhi)\n इं ि ट ूट ऑफ होम इकोनॉिम स\n ( द ली िव िव ालय)\n NAAC GRADE ‘A++’ ACCREDITED\n Ref.No IHE/2026-2027/Admin/ Date: 17.12.2026\n Notice for Inviting Applications for the Appointment of Guest Faculty\n The Institute of Home Economics, University of Delhi, invites applications for the appointment of Guest Faculty in the\n various Departments for the academic session 2026-2027. Interested candidates are requested to complete the registration\n form through the link provided below on or before December 28, 2026, by 5:00 p.m.\n Link of Registration Form: https://forms.gle/9xm2aVX6RxGw5Bca7\nS.No Nomenclature of the Total Category Eligibility\n Post Post\n1. Fabric Apparel 03 01 OBC ● Minimum Qualification: Postgraduate degree in the relevant\n Science 01 UR discipline and allied disciplines with 55% marks and UGC\n 01 ST NET qualification.\n ● Desirable Qualification: Ph.D. in the relevant field.\n2. Microbiology 02 01 UR ● Minimum Qualification: Postgraduate degree in the relevant\n 01 SC discipline and allied disciplines with 55% marks and UGC\n NET qualification.\n ● Desirable Qualification: Ph.D. in the relevant field.\n3. Biochemistry 01 01 EWS ● Minimum Qualification: Postgraduate degree in the relevant\n discipline and allied disciplines with 55% marks and UGC\n NET qualification.\n ● Desirable Qualification: Ph.D. in the relevant field.\n4. B.El.Ed 05 01 PwBD ● Minimum Qualification: Post Graduate in Education and\n 01 UR postgraduate in Hindi/English with 55% marks and UGC\n NET qualification.\n Desirable Qualification: Ph.D. in the relevant field.\n 01 OBC ● Minimum Qualification: Postgraduate degree in Mathematics\n and UGC NET qualification.\n Desirable Qualification: Ph.D. in the relevant field.\n ● Minimum Qualification: Post Graduate in Education and post\n 01 UR graduate in Mathematics with 55% marks and UGC NET\n qualification.\n Desirable Qualification: Ph.D. in the relevant field.\n ___________________________________________________________________________________________\n _\n F-4, HAUZ KHAS ENCLAVE, NEW DELHI- 110016/ एफ-4, हौज़ खास ए लेव, नई द ली - 110016\n Phone/फोन : 011-26532402, Director’s Office/ िनदेशक का कायालय: 011-46018108\n Email/ ई मेल : Principal@ihe.du.ac.in Website/ वेबसाइट : www.ihe.du.ac.in"
+    },
+    {
+      "source": "FreeJobAlert",
+      "title": "HJU: Guest Faculty (Assistant Professor) – 14 Posts",
+      "org": "HJU",
+      "url": "https://www.freejobalert.com/articles/hju-recruitment-2026-guest-faculty-assistant-professor-3091815",
+      "region": "Rajasthan",
+      "sourceState": "rajasthan",
+      "postedAt": "2026-12-18",
+      "lastDate": "2027-01-02",
+      "qualification": "M.Phil/Ph.D",
+      "advtNo": "प.1(क)(17)/एचजेयू/प्रशा./संस्था/गै.फै/2453",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 31,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": false,
+          "text": "Guest post: a step down from your permanent job"
+        }
+      ],
+      "id": "1bdfde24d750",
+      "firstSeen": "2026-12-18",
+      "openings": 14,
+      "institution": null,
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://hju.ac.in/announcements/communique/Notification%20of%20Vidya%20Sambal%202026-27.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "HARIDEV JOSHI\n Etu+q frft sfh sr-g-qrT\n M-qTdq\n UNIVERS' TY OF\n JOURN ALISM AND\n MASS COMMUNICATION\n No. : e. 1 (o) (l) T yzdq/wn\n / spil/ t S /,L\\W\n fr{rn l1-UL*4\n ::THii ffi i\n ariousl.teaching subjects\n 1.. ryil,,,o x.i.3\"1'*i. ?l .To un e\n m r f Gu t\n ii:,:: en\n r o es\n Academic session 2026-z7in\n th. university. for. tlr.\n r,.,.*ill\"iJll#'t,,TJ,li;q:-&T\",110*i.ffi,.T:.1...,fr\n ^ii*,dev\n ::#[1.fl#i.i'f.:t*', Joshi-;;\";..ity or ro,,,uri,m:1.$,::\"T3\n and Mass\n The applications\n may be submitted in\n 4.00 PM in the office person\n of Coordinator (Academic or by post latest by 02.01.2027,\n University of Joumalism & Administration Haridev\n and Mass ), Joshi\n Scheme, Village Plot No.-7,\n Dahmi Kalan, Ajmer JDA Instituti onal\n Jaipur - 303007 (Rajasrhan).\n For details and fufther\n updates this regard, please\n Website http ://www.h visit the University\n i u.ac.in.\n r\n de vqr z, d-Ss HrieTrfuo qlqrr,\n Plot No. 7, iDA Institutional rrq T6+o-dt, 3r-qq-i\n Scheme, Village rls, uvgr-sosooz\n Dahmi Kalan,\n Ajmer Road, Jaipur_303007 lttwenfl\nHJU, A\n (Rajasthan)\n www.hju.ac.in\n enr AND ATI-IEO FIEI.OS\n ffiol\n\f NOTIFICATION\n (For Empanelmefi\n of Guest Faculty)\n ---r\n Session 2026_27\n Applications in the prescribed\n format are invited from\n of Guest Faculty under the eligible candidates\n for the Empanelment\n Vidya Sambal Yojana\n Mass in Haridev Joshi\n Jaipur for the Academic Uni versity of Journalism\n Session 2026-27 as and\n per the\n S.No. details:\n Subject Guest Faculty\n I Media Studies (Assistant\n 2 Electronic Media 05\n a\n J 03\n 4 01\n and Public Relations\n 5 New Media 03\n 02\n Total 74\n General Instructions:\n L In order to streamline the .\n yojana,,, teacl\n Haridev r\".r,i\n appricarions of subject\n u,i\"..,;il:r'i,ffi;:J:rrilffXl;Xli,li.;l:;,i;?:.:ffi:Jj\n .*p..r, und experie;.;r';;r\"ns\n as guest facurt\n ;fi-d[:,;::ii\\;;:;*r*x*:iy,;nffi\n 2. The qualificat. x?:,\"\":,1\"-iJ:i#]T:;\n other conditiorr^.iar\n guideiines\n ,#]\"ll,fl'jj'ff:i bL as per the uGc\n regurations\n and\n dated 1e 08'znlouna tt. stut.--coiJn,.n, vide retter\n 04076 dated 25.0g\n ai...tio,, Jr:,ffk1:*:::',tI\n --- \"r ulc'1Ls r.roverrnent vide letter No. F.1g\n .2026 (34) Edu_4/20;;_\n 3. The empanelm,\n th\" va.ious dxlff\n :l}x,'liffi} f:,k:ff 1:ll\"\n i*\"oth functioning of\n candidates sha,\n have no'crairnfol \",::i:\n session 2026_27.\n H,\n . l:':l* .rr\"r.r\"rt on require.*,;::::ffi:' permanent appointmen,\n \";;J::^:\"::emrc .Jlii. ;T,'#:\";\n 1 be ror onrv rorAcademic\n i#''r'i'.,\".::ffi.iiii*i:*ywi,\n ---- can be down loaded\n Session 2026-27\n fi\". ;;;\"'rrt...,r,\n 6. ljte:zlwww.rrju.ac.in\n - The applicants\n website:\n required to submtJ- filled application\n attested oo.u*.ut\"\n uffi\n forms arong with rerevant\n serf\n [\"*#\n Ajmer Road, Jaipur-303002\n lt,'tr',\n fn.Jr.rh.r)\n #iiffi# i:;fu nal Scheme, village\n ffi ffi :\n ,\n Dahmi Kalan,\n2\n\f 7' Interested candidates\n are required to\n application processing deposi, *:-,rr.r- (Rs.\n *t'9:n n.rurtuur\"i)rl, in the r25l- for Sc /ST\n ,\"* .ra.runa draftappricants)\n in favour\n as\n l::':::?r,rrff :,i\";l,.,'ff of\n tT'*,,, 0\".\":\"cted ;[:r;,.H:il,;,.1o,u,,c.mmunic,,,\",,-i\",,,,\n i. l}:,i',,*\"': without any notice.\n g,.,ttu\"uitpypffi i:ffi |,.ffi ::\"1;:,JLy.H::,T:;:::*T:,=,h.#?#;:l:,,\n fril:o,;::l.'n'\n teache*ank'i lo*il; ffi:rit rist or the ,r\",*o\n guest racurty\n i0. The teachers invited wi, be\n on guest faculty\n no administrarive will get the\n *o* Lri te assigned.,\",,, 1\n as the cou\n concerned sub;Jct,,\n .\"r,,.,.a.f,,:i;iffi\n ::l[::ff:1\"]::fi1:tr1\n .ontiruouJ;.:,:\"\" rvt o..r* ;i;. kept pe,nanentry on\n \" fr\"dffi?T'ffi:*';::T;,,ilffi:;;;i3? criteria may arso\n to maxrmum age be considered ror\n Rules. However\n their,.,t,,\"l:j, ::l::' Iimit of 65 ve,\n l:$*#[*\"lJ,\"lTriifl tHpr*:'l;*l'.\"\"#,H#,:::::\n .\"'.** ii;;;, to\n 13' rhe universitv\n any prior notice\n members' rhe Unive^ity urro\n ----- \",pu,\"i;,ff:\n IJffi:,T:T\n i\"r;#ffi#,::?::i,::Tio aspirants as\n suest racurty\n the notification ''eserves the right to arter\n /insert *vlJ....tions\n / additions in\n 14. Applications\n received for the\n en\n il:#,:ffi :'I#;;ffi 1;HTT:'l;'.il,X?:11fl :\"#?:'ffi 1.,'l:H,.j*,\n i5. The marks for\n Screenir, .n\",ia awarded\n Performanc. b;,h.;'#*.:?t committ.. u,\n on the basis of Academic\n Record and Research\n 16. rhe r*..ri*ry1#;::ng i,,e\n 0., Guidelines.\n ,, ;il-:;ff in.*ts rhe 0,\",,ffi:lilll,tr:x jxl,:Lffi:;,i.#H:dates in\n verificarion :lt:Tt,lt,11\n (r:3 ratio) wilt be\n calred for counserir\n cerrincate, Govr.\n issued ,o .u.o\n ,r;r;Xf.fi.i:il: :,yr.*igirli^ffi'f,.:l:.li:ffi.},\n tffi J;ff ILTJff :.n\",,.#k*lTi j*,:ffi\n 18' The remuneratill\n Edu-4/2024-04070\n w,r o. ,]fi,i,h. ..pun.;;;\n oatei 5tir.\\uu. o---' facurty\n facultv as per the\n r:l1ti:l#\n letter no. F.t8 (34)\n rr\n 19. MonthJy payment\n will be made to the\n verification orur. Guest Faculty orrly\n gr.rt a.uffi on the basis of\n satisfactory work\n ;t#.\".;;;;;;#:liffi :[T.l\"T::iix,*T#:i*\",,*.,.,,Academic\n ::^{ffi ifi\n 21' No other service\n \"^'\n benefits will be payable\n Ieave' gratuitv to guest facultv teqohon^,,,_\n and\n 22'The guest faculty\n ccler..^\"r roil,.sibre\n to\n like pension,\n .\n ailowances\n tt\n member ,,\" ,o ,.o\"rt\n hisrher\n \"..grturl'1ff:i..t\n o*\"r1,\n3 or before the date\n decided by the\n\f University failing\n which his\n 2 3 candidate need s,o .,u.nii / hr rff\n empanelment. \",.il.:TTH.ffi r#T.Xi:rrl*.T*r,:\n oanr details at the time\n of reporting for\n '- lfll'fl:#,1l;l:\" tn' universitv website\n time to time for turther\n informarion and other\n Qualifications & Eligibitify:\n Minimum Qualification\n for empanelment of\n Facultv Guest\n '::;,If:,,:;r;y:r_!i{i:i,a,p;;,,r\";;;;\";t L;:;;:#:;,,:F;::::,)l!,,0.2^:;:;\n ':r#fJ';f{r:;,:\"*iof i':*i\"#\"';3:\":{'^:'f;{:;'#i;!;,:Syll;;,;*r;,*i\n 1. The empanelment of\n Guest Faculty as Assistant\n ;f,\n prepared by the Professor, shall be\n S creening Committee. on the basis of merit\n 2. A minimum of 5 5% marks\n (or an equivalent grade\n system,is foll owed) in a pornt-scale, wherever\n at the Master 's level the grading\n University, or an equivalent with Good Academic\n degree from an accr"
+    },
+    {
+      "source": "Google News",
+      "title": "Haryana colleges and universities have 6,219 vacant teaching posts, assembly data shows",
+      "org": "EdexLive",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlJNZ3VzbnY3ZHhObWhIS0JzWUs5OXNFXzBXR3N0bzFxbzExNGNoUE9WVWJQQVZHTS1rQUFETzFPYkdXejFlV3dRX05lZkdpT1FWSnBJMUpETGJxb3h1NGNWR2drNG01eDFPNEswYWtyZHNZemZaazRiR2YzQk5RNGFHSDh6ZHV1dnEwM2g3Ni1ZT1FydWtQaURtb2hYaEhYalkzRk83WG9LWURPYWRnbC1uMlRzQdIBwwFBVV95cUxPVWJYZGI2SGw0ZHRycXZGS3RFR2ZBUjAxU2FxV3d2VE5ydEZnZXBlVkVOWkVlMXVBMjJrYzdTRVJNeGEtemp4cUI1RDhYRFdkSk9DT1hSV3NrR2IyRWdBZnZKeHIwOWxnbVBBSTFsbGt4RnJLNGp0VUlRZnBoMzVNOElCa0VxLWZtSmtGeU1YaFdCMDNodGdJNjNfOEhhOGtxVGNFTXlrLUdZQ2hsR1duZWVXaGJkTkVkOUdObTJOcGdKVlk?oc=5",
+      "region": "Haryana",
+      "postedAt": "2026-12-18",
+      "lastDate": null,
+      "query": "HPSC assistant professor",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 55,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": null,
+          "text": "Haryana, outside core NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "75ee3fcfbe2e",
+      "firstSeen": "2026-12-18",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": null
+    },
     {
       "source": "LinkedIn",
       "title": "Assistant Professor",
@@ -101,7 +241,7 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Assistant Professor (SOMC) - Data Visualization",
+      "title": "Assistant Professor (SOMC) - Data Analytics",
       "org": "K.R. Mangalam University",
       "url": "https://www.linkedin.com/jobs/view/4503480034",
       "region": "Haryana",
@@ -109,7 +249,7 @@
       "postedAt": "2026-12-17",
       "lastDate": null,
       "summary": "Gurugram, Haryana, India",
-      "details": "Desired Candidate Profile: Job Title: Assistant Professor - Data Visualization Department: Management Position Overview: The Assistant Professor will be integral in teaching, research, and service within the department. The role encompasses delivering educational content, conducting pertinent research, and providing service to the department. Specialization: Data Visualization Teaching Subjets: Data Visualization using Power BI / Tableau Key Responsibilities: Teaching: Instruct in the areas of Management at various academic levels. Create and maintain course materials and curricula. Evaluate students’ assignments and performance. Research: Perform research in Management, targeting publication in acclaimed journals. Seek external funding to facilitate research activities. Mentorship: Provide academic and career mentorship to students. Oversee student projects and research efforts. Service: Engage in departmental and university service, including committee participation. Community and Industry Engagement. Partner with industry and community stakeholders to foster collaborative initiatives. Minimum Qualifications: Ph.D. in Management or a related field. Demonstrable ability or potential for research and teaching excellence. Effective communication and interpersonal skills. Preferred Qualifications: A track record of publications in academic journals. Experience in securing research funding. Relevant industry experience. Interested Candidates can visit our website and they can send the resume on this mail id: Website - K. R. Mangalam University Email ID - krmujobs@krmangalam.edu.in",
+      "details": "Desired Candidate Profile: Job Title: Assistant Professor - Data Analytics Department: Management Position Overview: The Assistant Professor will be integral in teaching, research, and service within the department. The role encompasses delivering educational content, conducting pertinent research, and providing service to the department. Specialization: Data Analytics Teaching Subjects: Data Visualization using Power BI / Tableau Key Responsibilities: Teaching: Instruct in the areas of Management at various academic levels. Create and maintain course materials and curricula. Evaluate students’ assignments and performance. Research: Perform research in Management, targeting publication in acclaimed journals. Seek external funding to facilitate research activities. Mentorship: Provide academic and career mentorship to students. Oversee student projects and research efforts. Service: Engage in departmental and university service, including committee participation. Community and Industry Engagement. Partner with industry and community stakeholders to foster collaborative initiatives. Minimum Qualifications: Ph.D. in Management or a related field. Demonstrable ability or potential for research and teaching excellence. Effective communication and interpersonal skills. Preferred Qualifications: A track record of publications in academic journals. Experience in securing research funding. Relevant industry experience. Interested Candidates can visit our website and they can send the resume on this mail id: Website - K. R. Mangalam University Email ID - krmujobs@krmangalam.edu.in",
       "applyUrl": null,
       "applyEmail": "krmujobs@krmangalam.edu.in",
       "subjectMatch": false,

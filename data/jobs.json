@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:01:30.629Z",
+  "updatedAt": "2026-12-19T16:36:22.317Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -11,7 +11,7 @@
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 68
+      "count": 70
     },
     "facultyFeeds": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "googleNews": {
       "ok": true,
-      "count": 590
+      "count": 589
     }
   },
   "jobs": [
@@ -2695,7 +2695,7 @@
       "region": "UP-NCR",
       "postedAt": "2026-12-04",
       "lastDate": null,
-      "query": "UPESSC assistant professor",
+      "query": "\"assistant professor\" management recruitment Delhi",
       "subjectMatch": false,
       "preferred": true,
       "matchScore": 64,

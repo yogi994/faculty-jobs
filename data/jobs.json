@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:52:51.313Z",
+  "updatedAt": "2026-12-20T23:12:12.974Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -11,7 +11,7 @@
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 66
+      "count": 63
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,11 +19,11 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 20
+      "count": 21
     },
     "googleNews": {
       "ok": true,
-      "count": 543
+      "count": 546
     }
   },
   "jobs": [
@@ -78,7 +78,7 @@
       "region": "Rajasthan",
       "postedAt": "2026-12-20",
       "lastDate": null,
-      "query": "\"assistant professor\" recruitment Rajasthan",
+      "query": "\"assistant professor\" recruitment Jaipur",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 46,
@@ -1180,61 +1180,6 @@
     },
     {
       "source": "FreeJobAlert",
-      "title": "Ram Lal Anand College: Guest Faculty – 2 Posts",
-      "org": "Ram Lal Anand College",
-      "url": "https://www.freejobalert.com/articles/ram-lal-anand-college-guest-faculty-microbiology-recruitment-2026-3090842",
-      "region": "Delhi",
-      "sourceState": "delhi",
-      "postedAt": "2026-12-15",
-      "lastDate": "2026-12-20",
-      "qualification": "Post Graduate",
-      "advtNo": "RLAC/Notice/2026",
-      "subjectMatch": false,
-      "preferred": true,
-      "matchScore": 55,
-      "matchReasons": [
-        {
-          "ok": null,
-          "text": "Subject not stated: check the ad"
-        },
-        {
-          "ok": true,
-          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
-        },
-        {
-          "ok": true,
-          "text": "Delhi NCR"
-        },
-        {
-          "ok": true,
-          "text": "Well-regarded institution"
-        },
-        {
-          "ok": false,
-          "text": "Guest post: a step down from your permanent job"
-        }
-      ],
-      "id": "114562144683",
-      "firstSeen": "2026-12-15",
-      "openings": 2,
-      "institution": null,
-      "seats": {
-        "subjects": [],
-        "totals": {
-          "UR": 2
-        },
-        "ocr": false
-      },
-      "notices": [
-        {
-          "url": "https://rlacollege.edu.in/uploads/focus/RLAC-notice.pdf",
-          "inApp": true
-        }
-      ],
-      "adText": "jkeyky vkuan d‚yst NAAC Accredited A+\n ISO 21001 : 2018 Certified ISO 9001: 2015 Certified,\n NIRF Rank 90 (2025)\n fnYyh fo'ofo|ky;\n csfuVks gqvkjst jksM] ubZ fnYyh&110021 (bafM;k)\n Tel.No.:011-24112557\n Ram Lal Anand College E-mail : rlac.du@gmail.com\n University of Delhi rlaoffice11@gmail.com\n Benito Juarez Road, New Delhi-110021 (India) Website : www.rlacollege.edu.in\nRLAC/Notice/2026/ 11.12.2026\n NOTICE\nOnline applications are invited for the post of Guest Faculty at the web link\nhttps://docs.google.com/forms/d/e/1FAIpQLSer6l8klfEixOscxPyKc9eMEj3DLy91xOgWewvGv5q9m9n\n84w/viewform in the following department, The last date for receipt of application is\n20.12.2026:\n Department No. of Vacancy\n Microbiology 02 (UR-02)\nRetired teachers up to the age of 70 years may also be considered for the position of Guest Faculty.\nCandidates will only be considered if they do not hold any other teaching assignments\nPlease note that:\n • The college will draw a panel of candidates in order of merit to fill the Guest vacancies.\n • College reserves the right to change or not fill the above notified post.\n • Number of vacancies can change as per the requirement.\n • Qualifications for Guest Faculty shall be the same as those prescribed for appointment of regular Assistant\n Professor in Colleges of University of Delhi in accordance with UGC regulations.\n The appointments made will confirm in accordance with the latest terms and conditions issued by\n the UGC/ University of Delhi.\n PRINCIPAL"
-    },
-    {
-      "source": "FreeJobAlert",
       "title": "GGSIPU: Professor, Associate & Assistant Professor – 3 Posts",
       "org": "GGSIPU",
       "url": "https://www.freejobalert.com/articles/ggsipu-recruitment-2026-professor-associate-professor-3090806",
@@ -1355,6 +1300,61 @@
       "seats": null,
       "notices": [],
       "adText": "Amity University is a highly research-oriented, Innovation-driven and Inter-disciplinary University accredited by the NAAC with grade ' A+ ' and ranked 22nd by NIRF 2025. It has over 40,000 students at its campus in Noida (Delhi NCR) . The University is ranked amongst the top 3% universities globally and has the Highest US and UK accreditation . The large National and Global network of Amity Universities and Institutions provides immense opportunities for joint research and mobility. Amity University Noida invites applications for the post of Associate Professor/ Assistant Professor- Healthcare Informatics at Amity Institute of Public Health and Hospital Administration , Noida Established in the year 2012 as Amity Institute of Public Health and Hospital Administration. The Institute is committed to providing its students with a comprehensive education that prepares them for successful careers in public health and hospital administration incorporating disciplines of modern healthcare and in the futuristic and emerging frontier areas of health knowledge, learning and research and to develop the overall personality of students. M.Sc. Healthcare Informatics at Amity University The M.Sc. Healthcare Informatics program at Amity University is an interdisciplinary Programme that blends healthcare, information technology, and data analytics. Designed to meet the evolving needs of the global healthcare industry, the program equips students with the knowledge and technical skills to manage and analyze health data, develop and implement healthcare IT solutions, and support data-driven clinical and administrative decision-making. 1. Position: Associate Professor – Healthcare Informatics Essential Qualifications : Ph.D. in Healthcare Informatics, Health Information Management, Health IT, Biomedical Informatics, Public Health Informatics, Computer Science, or a closely related field. M.Sc. or Master’s degree in Healthcare Informatics/Health Information Technology/Computer Science/Health Management. Experience : Minimum 8 years of teaching/research/industry experience Strong research track record with good number of Publications in Scopus Indexed journals. Experience in curriculum development, research supervision, or project coordination. Roles & Responsibilities: Teach postgraduate-level courses in healthcare informatics, data analytics, EHR systems, AI in healthcare, etc. Guide postgraduate thesis and research projects. Lead research initiatives in digital health or me"
+    },
+    {
+      "source": "FreeJobAlert",
+      "title": "Ram Lal Anand College: Guest Faculty – 2 Posts",
+      "org": "Ram Lal Anand College",
+      "url": "https://www.freejobalert.com/articles/ram-lal-anand-college-guest-faculty-microbiology-recruitment-2026-3090842",
+      "region": "Delhi",
+      "sourceState": "delhi",
+      "postedAt": "2026-12-15",
+      "lastDate": "2026-12-20",
+      "qualification": "Post Graduate",
+      "advtNo": "RLAC/Notice/2026",
+      "subjectMatch": false,
+      "preferred": true,
+      "matchScore": 55,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Well-regarded institution"
+        },
+        {
+          "ok": false,
+          "text": "Guest post: a step down from your permanent job"
+        }
+      ],
+      "id": "114562144683",
+      "firstSeen": "2026-12-15",
+      "openings": 2,
+      "institution": null,
+      "seats": {
+        "subjects": [],
+        "totals": {
+          "UR": 2
+        },
+        "ocr": false
+      },
+      "notices": [
+        {
+          "url": "https://rlacollege.edu.in/uploads/focus/RLAC-notice.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "jkeyky vkuan d‚yst NAAC Accredited A+\n ISO 21001 : 2018 Certified ISO 9001: 2015 Certified,\n NIRF Rank 90 (2025)\n fnYyh fo'ofo|ky;\n csfuVks gqvkjst jksM] ubZ fnYyh&110021 (bafM;k)\n Tel.No.:011-24112557\n Ram Lal Anand College E-mail : rlac.du@gmail.com\n University of Delhi rlaoffice11@gmail.com\n Benito Juarez Road, New Delhi-110021 (India) Website : www.rlacollege.edu.in\nRLAC/Notice/2026/ 11.12.2026\n NOTICE\nOnline applications are invited for the post of Guest Faculty at the web link\nhttps://docs.google.com/forms/d/e/1FAIpQLSer6l8klfEixOscxPyKc9eMEj3DLy91xOgWewvGv5q9m9n\n84w/viewform in the following department, The last date for receipt of application is\n20.12.2026:\n Department No. of Vacancy\n Microbiology 02 (UR-02)\nRetired teachers up to the age of 70 years may also be considered for the position of Guest Faculty.\nCandidates will only be considered if they do not hold any other teaching assignments\nPlease note that:\n • The college will draw a panel of candidates in order of merit to fill the Guest vacancies.\n • College reserves the right to change or not fill the above notified post.\n • Number of vacancies can change as per the requirement.\n • Qualifications for Guest Faculty shall be the same as those prescribed for appointment of regular Assistant\n Professor in Colleges of University of Delhi in accordance with UGC regulations.\n The appointments made will confirm in accordance with the latest terms and conditions issued by\n the UGC/ University of Delhi.\n PRINCIPAL"
     },
     {
       "source": "FacultyTick",
@@ -2731,7 +2731,7 @@
       "region": "UP-NCR",
       "postedAt": "2026-12-04",
       "lastDate": null,
-      "query": "UPESSC assistant professor",
+      "query": "\"assistant professor\" management recruitment Delhi",
       "subjectMatch": false,
       "preferred": true,
       "matchScore": 64,

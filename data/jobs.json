@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:26:01.300Z",
+  "updatedAt": "2026-12-20T10:03:54.678Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -23,10 +23,52 @@
     },
     "googleNews": {
       "ok": true,
-      "count": 583
+      "count": 544
     }
   },
   "jobs": [
+    {
+      "source": "Google News",
+      "title": "Assistant Professor Recruitment in Controversy Over Reservation Issues",
+      "org": "Udaipur Kiran",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS2dGQ1ZZS1hLT3EzQk9SWnBtUDdHR3lRYkdINmRFRTF4cGdsb0VWWWpHcjlqY20yU3NPRDJYTFZBRWQ4bGNNa2xQMUFMY3RFbGUzVlN1Q2laN2h0aVhWVXJQaS1ZSkJVOTVzUlpGM3Q2MzdGelhfU1k2aUZLRlRNd2pmX0o4RERDNUFxdDVVN1JXU19QMGhkTHFEUXc?oc=5",
+      "region": "Rajasthan",
+      "postedAt": "2026-12-20",
+      "lastDate": null,
+      "query": "\"assistant professor\" management recruitment Delhi",
+      "subjectMatch": false,
+      "preferred": false,
+      "matchScore": 46,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "e5c223f6bb9e",
+      "firstSeen": "2026-12-20",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": null
+    },
     {
       "source": "FacultyPlus",
       "title": "Visiting Faculty Recruitment 2026 at Guru Gobind Singh Indraprastha University",

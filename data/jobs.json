@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:12:12.974Z",
+  "updatedAt": "2026-12-21T03:48:09.879Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -23,7 +23,7 @@
     },
     "googleNews": {
       "ok": true,
-      "count": 546
+      "count": 544
     }
   },
   "jobs": [

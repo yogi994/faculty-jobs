@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T15:39:00.455Z",
+  "updatedAt": "2026-12-23T21:13:22.415Z",
   "sourceStatus": {
     "delhiUniversity": {
-      "ok": false,
-      "error": "https://rec.uod.ac.in/: HTTP 403; curl: curl: (22) The requested URL returned error: 403"
+      "ok": true,
+      "count": 3
     },
     "watchlist": {
       "ok": true,
-      "count": 14
+      "count": 0
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 64
+      "count": 61
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,11 +19,11 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 21
+      "count": 22
     },
     "googleNews": {
       "ok": true,
-      "count": 585
+      "count": 525
     }
   },
   "jobs": [

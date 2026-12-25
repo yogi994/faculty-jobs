@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-25T04:25:54.875Z",
+  "updatedAt": "2026-12-25T15:37:19.902Z",
   "sourceStatus": {
     "delhiUniversity": {
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "error": "https://rec.uod.ac.in/: HTTP 403; curl: curl: (22) The requested URL returned error: 403"
     },
     "watchlist": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "googleNews": {
       "ok": true,
-      "count": 548
+      "count": 556
     }
   },
   "jobs": [
@@ -4726,7 +4726,7 @@
       "region": "Delhi",
       "postedAt": "2026-12-14",
       "lastDate": null,
-      "query": "\"assistant professor\" recruitment Gurugram OR Gurgaon OR Faridabad",
+      "query": "faculty recruitment commerce management university Delhi NCR",
       "subjectMatch": false,
       "preferred": false,
       "matchScore": 63,

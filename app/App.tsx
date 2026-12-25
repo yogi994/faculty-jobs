@@ -331,6 +331,18 @@ function Main() {
     });
   }, [jobs]);
 
+  // Jobs marked applied before the tracker existed have no record in the
+  // Applied tab; add one, since Openings no longer lists them.
+  useEffect(() => {
+    const missing = jobs.filter((j) => statuses[j.id] === 'applied' && !appsRef.current[j.id]);
+    if (!missing.length) return;
+    (async () => {
+      let next = appsRef.current;
+      for (const j of missing) next = await startApplication(next, j);
+      setApps(next);
+    })();
+  }, [jobs, statuses]);
+
   // Fit verdict for every job (cheap rules, recomputed when the list changes).
   const fits = useMemo(() => Object.fromEntries(jobs.map((j) => [j.id, fitOf(j)])) as Record<string, Fit>, [jobs]);
 
@@ -354,7 +366,8 @@ function Main() {
     const q = query.trim().toLowerCase();
     const list = jobs.filter((j) => {
       const st = statuses[j.id];
-      if (tab === 'all' && st === 'hidden') return false;
+      // Applied jobs live in the Applied tab only.
+      if (tab === 'all' && (st === 'hidden' || st === 'applied' || apps[j.id])) return false;
       if (tab === 'saved' && st !== 'saved') return false;
       if (tab === 'applied' && st !== 'applied') return false;
       if (tab === 'hidden' && st !== 'hidden') return false;
@@ -366,9 +379,9 @@ function Main() {
       return true;
     });
     return sort === 'match' ? [...list].sort((a, b) => (b.matchScore ?? 0) - (a.matchScore ?? 0)) : list;
-  }, [jobs, statuses, tab, regions, commerceOnly, topOnly, query, sort, hideIneligible, fits]);
+  }, [jobs, statuses, apps, tab, regions, commerceOnly, topOnly, query, sort, hideIneligible, fits]);
 
-  const newCount = lastOpened ? jobs.filter((j) => j.firstSeen > lastOpened && statuses[j.id] !== 'hidden').length : 0;
+  const newCount = lastOpened ? jobs.filter((j) => j.firstSeen > lastOpened && statuses[j.id] !== 'hidden' && statuses[j.id] !== 'applied' && !apps[j.id]).length : 0;
   const activeCount = regions.length + (commerceOnly ? 1 : 0) + (topOnly ? 1 : 0) + (hideIneligible ? 1 : 0) + (query.trim() ? 1 : 0);
   const toggleRegion = (r: Region) => setRegions((p) => (p.includes(r) ? p.filter((x) => x !== r) : [...p, r]));
 

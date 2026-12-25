@@ -69,7 +69,6 @@ function qualify(job) {
   const enriched = {
     ...job,
     region,
-    subjectMatch: SUBJECT_PATTERN.test(text),
     // Delhi colleges in these listings are almost always DU colleges.
     preferred: PREFERRED_ORGS.test(text) || (region === 'Delhi' && /college|mahavidyalaya/i.test(job.title)),
   };
@@ -90,6 +89,9 @@ function sameInstitution(pdf, website) {
     return false;
   }
 }
+
+// Result notices and out-of-region school ads only show themselves in the text.
+const notAnOpening = (j) => /\bresult notice\b|result of the recruitment process/i.test((j.adText ?? '').slice(0, 900)) || /location: ?tamil ?nadu/i.test((j.adText ?? '').slice(0, 1200));
 
 function isExpired(job) {
   if (job.lastDate) return daysBetween(job.lastDate, today) > KEEP_DAYS_AFTER_DEADLINE;
@@ -183,14 +185,13 @@ async function main() {
     console.warn(`Seats skipped: ${err.message}`);
     return withInfo;
   });
-  // Seats in Commerce/Management confirm the subject even when the title doesn't name it.
+  // Score again now that the full ad and its notice have been read: that is
+  // often the only place the subject is named.
   const jobs = seated.map((job) => {
     let j = job;
-    const subjects = j.seats?.subjects?.map((x) => x.subject) ?? [];
     j = { ...j, notices: (j.notices ?? []).filter((n) => sameInstitution(n.url, j.institution?.website)) };
-    if (!subjects.length) return j;
-    return { ...j, subjectMatch: true, ...scoreJob(j) };
-  }).filter((j) => !isExpired(j)); // the notice may reveal a deadline that has passed
+    return { ...j, ...scoreJob(j) };
+  }).filter((j) => !isExpired(j) && !notAnOpening(j)); // the notice may reveal a deadline that has passed
 
   const newJobs = jobs.filter((j) => !known.has(j.id) && !knownTitles.has(jobKey(j)));
   await writeFile(DATA_FILE, JSON.stringify({ updatedAt: new Date().toISOString(), sourceStatus, jobs }, null, 2) + '\n');
@@ -198,7 +199,8 @@ async function main() {
   console.table(sourceStatus);
 
   // Don't flood the phone with everything on the very first run.
-  if (!firstRun) await notify(newJobs);
+  // Posts in other subjects are kept (the app lists them under Unrelated) but not announced.
+  if (!firstRun) await notify(newJobs.filter((j) => j.field !== 'other'));
 }
 
 main().catch((err) => {

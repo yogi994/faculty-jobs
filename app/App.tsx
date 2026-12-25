@@ -119,9 +119,9 @@ function InstitutionPanel({ inst }: { inst: Institution }) {
 }
 
 function JobCard({
-  job, status, isNew, onStatus, onPdf, onCoverLetter, fit, checked, onToggleDoc, scoreInputs, onError,
+  job, status, unrelated, isNew, onStatus, onPdf, onCoverLetter, fit, checked, onToggleDoc, scoreInputs, onError,
 }: {
-  job: Job; status?: JobStatus; isNew: boolean; onStatus: (st: JobStatus | null) => void; onPdf: (url: string) => void; onCoverLetter: () => void;
+  job: Job; status?: JobStatus; unrelated: boolean; isNew: boolean; onStatus: (st: JobStatus | null) => void; onPdf: (url: string) => void; onCoverLetter: () => void;
   fit: Fit; checked: string[]; onToggleDoc: (key: string) => void; scoreInputs: ScoreInputs; onError: (m: string) => void;
 }) {
   const pdfs = (job.notices?.length ? job.notices : /\.pdf(\?|$)/i.test(job.url) ? [{ url: job.url, inApp: true }] : []).slice(0, 2);
@@ -246,13 +246,18 @@ function JobCard({
         <Pressable onPress={() => onStatus(status === 'applied' ? null : 'applied')} style={s.action} hitSlop={6}>
           <Text style={[s.actionText, status === 'applied' && s.actionOn]}>{status === 'applied' ? '✓ Applied' : 'Mark applied'}</Text>
         </Pressable>
-        <Pressable onPress={() => onStatus(status === 'hidden' ? null : 'hidden')} style={s.action} hitSlop={6}>
-          <Text style={s.actionText}>{status === 'hidden' ? '↩ Back to openings' : 'Unrelated'}</Text>
+        <Pressable onPress={() => onStatus(!unrelated ? 'hidden' : job.field === 'other' ? 'kept' : null)} style={s.action} hitSlop={6}>
+          <Text style={s.actionText}>{unrelated ? '↩ Back to openings' : 'Unrelated'}</Text>
         </Pressable>
       </View>
     </Pressable>
   );
 }
+
+// Posts in other subjects sit under Unrelated unless she saved, applied to or
+// moved one back.
+const autoUnrelated = (j: Job, st: JobStatus | undefined, applied: boolean) => j.field === 'other' && !st && !applied;
+const isUnclear = (j: Job) => j.field === 'unclear';
 
 function Main() {
   const [jobs, setJobs] = useState<Job[]>([]);
@@ -367,10 +372,10 @@ function Main() {
     const list = jobs.filter((j) => {
       const st = statuses[j.id];
       // Applied jobs live in the Applied tab only.
-      if (tab === 'all' && (st === 'hidden' || st === 'applied' || apps[j.id])) return false;
+      if (tab === 'all' && (st === 'hidden' || st === 'applied' || apps[j.id] || autoUnrelated(j, st, false))) return false;
       if (tab === 'saved' && st !== 'saved') return false;
       if (tab === 'applied' && st !== 'applied') return false;
-      if (tab === 'hidden' && st !== 'hidden') return false;
+      if (tab === 'hidden' && st !== 'hidden' && !autoUnrelated(j, st, !!apps[j.id])) return false;
       if (regions.length && !regions.includes(j.region)) return false;
       if (commerceOnly && !j.subjectMatch) return false;
       if (topOnly && !j.preferred) return false;
@@ -378,10 +383,13 @@ function Main() {
       if (q && !`${j.title} ${j.org} ${j.qualification ?? ''}`.toLowerCase().includes(q)) return false;
       return true;
     });
-    return sort === 'match' ? [...list].sort((a, b) => (b.matchScore ?? 0) - (a.matchScore ?? 0)) : list;
+    const sorted = sort === 'match' ? [...list].sort((a, b) => (b.matchScore ?? 0) - (a.matchScore ?? 0)) : list;
+    // Openings: posts in her subject first, then the ones that don't name a subject.
+    return tab === 'all' ? [...sorted.filter((j) => !isUnclear(j)), ...sorted.filter(isUnclear)] : sorted;
   }, [jobs, statuses, apps, tab, regions, commerceOnly, topOnly, query, sort, hideIneligible, fits]);
 
-  const newCount = lastOpened ? jobs.filter((j) => j.firstSeen > lastOpened && statuses[j.id] !== 'hidden' && statuses[j.id] !== 'applied' && !apps[j.id]).length : 0;
+  const newCount = lastOpened ? jobs.filter((j) => j.firstSeen > lastOpened && statuses[j.id] !== 'hidden' && statuses[j.id] !== 'applied' && !apps[j.id] && !autoUnrelated(j, statuses[j.id], false)).length : 0;
+  const firstUnclear = tab === 'all' ? visible.findIndex(isUnclear) : -1;
   const activeCount = regions.length + (commerceOnly ? 1 : 0) + (topOnly ? 1 : 0) + (hideIneligible ? 1 : 0) + (query.trim() ? 1 : 0);
   const toggleRegion = (r: Region) => setRegions((p) => (p.includes(r) ? p.filter((x) => x !== r) : [...p, r]));
 
@@ -482,10 +490,18 @@ function Main() {
         keyExtractor={(j) => j.id}
         contentContainerStyle={s.list}
         refreshControl={<RefreshControl refreshing={loading} onRefresh={refresh} />}
-        renderItem={({ item }) => (
+        renderItem={({ item, index }) => (
+          <>
+          {index === firstUnclear && (
+            <View style={s.group}>
+              <Text style={s.groupTitle}>Subject not clear ({visible.length - firstUnclear})</Text>
+              <Text style={s.groupNote}>These ads don’t name a subject. Check the notice before applying.</Text>
+            </View>
+          )}
           <JobCard
             job={item}
             status={statuses[item.id]}
+            unrelated={tab === 'hidden'}
             isNew={!!lastOpened && item.firstSeen > lastOpened}
             onStatus={(st) => setStatus(item.id, st)}
             onPdf={(url) => setPdf({ url, title: item.org || item.title })}
@@ -496,7 +512,13 @@ function Main() {
             scoreInputs={scoreInputs}
             onError={setError}
           />
+          </>
         )}
+        ListHeaderComponent={
+          tab === 'hidden' && visible.length > 0 ? (
+            <Text style={s.groupNote}>Posts in other subjects are moved here automatically. If one is wrong, tap “Back to openings”.</Text>
+          ) : undefined
+        }
         ListEmptyComponent={
           loading ? undefined : (
             <Text style={s.empty}>
@@ -593,6 +615,9 @@ const s = StyleSheet.create({
   rateBar: { flex: 1, height: 6, borderRadius: 3, backgroundColor: C.line, overflow: 'hidden' },
   rateFill: { height: 6, borderRadius: 3 },
   rateNum: { width: 28, fontSize: 12, fontWeight: '700', textAlign: 'right' },
+  group: { marginTop: 14, gap: 2 },
+  groupTitle: { fontSize: 16, fontWeight: '700', color: C.text },
+  groupNote: { fontSize: 13, color: C.muted, lineHeight: 18 },
   quoteHead: { fontSize: 12, fontWeight: '700', color: C.muted, marginTop: 4, textTransform: 'uppercase' },
   quote: { fontSize: 13, color: C.text, fontStyle: 'italic', lineHeight: 18 },
   filterBar: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginHorizontal: 16, marginTop: 10 },

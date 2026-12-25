@@ -39,6 +39,7 @@ export const EXCLUDE_PATTERN = new RegExp(
     '\\bmarks\\b', 'roll no', 'inspection', 'qualified', 'shortlist', 'proposal', 'publication', 'presentation', 'schedule', 'appointment of', 'engagement of', 'joining',
     // unrelated news
     'workshop', 'webinar', 'seminar', 'conference', 'symposium', '\\bfdp\\b', 'faculty development programme',
+    'controversy', 'crunch', 'data shows', 'directed to', 'high court', 'application closed', 'public school', 'schools invites',
     'harass', 'on leave', 'suspend', 'arrest', 'protest', 'strike', 'iris murdoch',
   ].join('|'),
   'i',

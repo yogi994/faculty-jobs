@@ -32,6 +32,8 @@ export type Job = {
   details?: string;
   advtNo?: string;
   subjectMatch: boolean;
+  // Is the post in her subject? 'other' posts are listed under Unrelated.
+  field?: 'yours' | 'unclear' | 'other';
   preferred: boolean;
   official?: boolean;
   location?: string;

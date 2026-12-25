@@ -4,15 +4,12 @@
 // financial management; researches corporate governance and women's
 // leadership; ~1.5 years post-PhD; wants Delhi NCR, ideally Gurugram.
 
+import { fieldOf } from './field.js';
+
 const has = (re, t) => re.test(t);
 
-const CORE = /commerce|accounting|accountancy|(?<!self[- ])\bfinance\b|financial|corporate governance|company law|corporate law|\bm\.?\s?com\b|\bb\.?\s?com\b|taxation|auditing/i;
-const MGMT = /management|business|\bmba\b|\bbba\b|\bpgdm\b|business administration/i;
-const ADJACENT = /economics|human resource|\bhr\b|organi[sz]ational behaviou?r|strategy|strategic|marketing|operations|business analytics|entrepreneurship|banking|insurance/i;
 const RESEARCH = /corporate governance|\besg\b|women|gender|\bcsr\b|business ethics/i;
 const METHODS = /spss|smartpls|pls-sem|structural equation|nvivo|quantitative research|research methodolog/i;
-const OTHER_SUBJECT = /computer|\bcse\b|\bbca\b|\bmca\b|engineering|mathematics|actuarial|fashion|design|\blaw\b|pharma|nursing|physics|chemistry|biology|english|hindi|psychology|hotel|journalism|data science|artificial intelligence|communication|media|film|cyber|block ?chain|soil|agricultur/i;
-
 const BOTH_LEVELS = /assistant\s*\/\s*associate|assistant\s*(or|&|and)\s*associate|associate\s*\/\s*assistant/i;
 const SENIOR_ONLY = /^(?!.*assistant).*\b(associate professor|professor|dean|director|head)\b/i;
 const GRADE_I = /grade[- ]?i\b(?!i)|3\+?\s*years?[^.]{0,40}post[- ]?(ph\.?\s?d|doctoral)|post[- ]?(ph\.?\s?d|doctoral)[^.]{0,40}(three|3)\s*years?/i;
@@ -23,31 +20,14 @@ const CORE_NCR = /delhi|noida|gautam buddha nagar|faridabad|ghaziabad|dwarka|son
 const PERMANENT_GOVT = /hpsc|uppsc|upessc|rpsc|dsssb|university of delhi|delhi university|\(du\)|mahavidyalaya|central university|\bcuh\b|government (college|university)|\bnit\b|national institute|\biit\b|\biiit\b|\biim\b|niftem|gurugram university|gautam buddha university|\bdtu\b|delhi technological|\bnsut\b|ggsipu|ip university|ambedkar university|maharshi dayanand|\bmdu\b|kurukshetra university|state university/i;
 const NOT_PERMANENT = /guest|visiting|adjunct|contract|ad[- ]?hoc|temporary|part[- ]time|skill assistant|online program/i;
 
-const count = (re, t) => (t.match(new RegExp(re.source, 'gi')) ?? []).length;
-const word = (re, t) => t.match(re)?.[0].toLowerCase();
+// A post in another subject, or one that doesn't name its subject, can't climb
+// the list on location and level alone.
+const CAP = { yours: 100, unclear: 50, other: 25 };
 
-function subject(title, text, seats) {
-  // Seats listed for her subjects settle it.
-  const mine = seats?.subjects ?? [];
-  if (mine.length) {
-    const list = mine.map((x) => `${x.subject} ${x.posts}`).join(', ');
-    return [/commerce|finance|account/i.test(list) ? 40 : 32, true, `Seats in your subject: ${list}`];
-  }
-  // When the title names a subject, the title decides.
-  if (has(CORE, title)) return [40, true, 'Commerce / finance / accounting: your teaching area'];
-  if (has(ADJACENT, title)) return [26, true, `Management area (${word(ADJACENT, title)}): partly your field`];
-  if (has(MGMT, title)) return [32, true, 'Management / business: close to your field'];
-  if (has(OTHER_SUBJECT, title)) return [0, false, `Subject (${word(OTHER_SUBJECT, title)}) is outside commerce/management`];
-  // Otherwise judge from the ad text: whichever field it talks about most.
-  const t = text.slice(0, 2500);
-  const core = count(CORE, t);
-  const mgmt = count(MGMT, t);
-  const other = count(OTHER_SUBJECT, t);
-  if (other > core + mgmt) return [0, false, `Ad is for another subject (${word(OTHER_SUBJECT, t)})`];
-  if (core) return [36, true, 'Ad asks for commerce / finance / accounting'];
-  if (mgmt) return [28, true, 'Ad asks for management / business'];
-  if (has(ADJACENT, t)) return [18, null, `Adjacent subject (${word(ADJACENT, t)})`];
-  return [16, null, 'Subject not stated: check the ad'];
+function subject(job, text) {
+  const { field, core, reason } = fieldOf({ title: job.title, org: job.org, text, seats: job.seats });
+  if (field === 'yours') return { field, part: [core ? 40 : 30, true, reason] };
+  return field === 'other' ? { field, part: [0, false, reason] } : { field, part: [16, null, reason] };
 }
 
 function level(title, text) {
@@ -75,8 +55,9 @@ function institution(job, text) {
 }
 
 export function scoreJob(job) {
-  const text = `${job.qualification ?? ''} ${job.summary ?? ''} ${job.details ?? ''}`;
-  const parts = [subject(job.title, text, job.seats), level(job.title, text), place(job), institution(job, text)];
+  const text = `${job.qualification ?? ''} ${job.summary ?? ''} ${job.details ?? ''} ${job.adText ?? ''}`;
+  const { field, part } = subject(job, text);
+  const parts = [part, level(job.title, text), place(job), institution(job, text)];
   let score = parts.reduce((n, [p]) => n + p, 0);
   const reasons = parts.map(([, ok, text]) => ({ ok, text }));
   const temp = job.title.match(NOT_PERMANENT)?.[0];
@@ -85,15 +66,16 @@ export function scoreJob(job) {
     reasons.push({ ok: false, text: `${temp[0].toUpperCase()}${temp.slice(1).toLowerCase()} post: a step down from your permanent job` });
   }
   // Small bonuses from the full ad text, when there is one.
-  const subjectFits = parts[0][0] > 0;
-  if (subjectFits && job.details && has(RESEARCH, job.details)) {
+  const subjectFits = field === 'yours';
+  const ad = job.details || job.adText;
+  if (subjectFits && ad && has(RESEARCH, ad)) {
     score += 5;
     reasons.push({ ok: true, text: 'Ad mentions governance / leadership / ESG: your research area' });
   }
-  if (subjectFits && job.details && has(METHODS, job.details)) {
+  if (subjectFits && ad && has(METHODS, ad)) {
     score += 3;
     reasons.push({ ok: true, text: 'Wants research-methods skills you have (SPSS / PLS-SEM / NVivo)' });
   }
-  if (!job.details && !job.qualification && (job.summary ?? '').length < 80) reasons.push({ ok: null, text: 'Scored from the title only' });
-  return { matchScore: Math.max(0, Math.min(100, score)), matchReasons: reasons };
+  if (!ad && !job.qualification && (job.summary ?? '').length < 80) reasons.push({ ok: null, text: 'Scored from the title only' });
+  return { field, subjectMatch: field === 'yours', matchScore: Math.max(0, Math.min(CAP[field], score)), matchReasons: reasons };
 }

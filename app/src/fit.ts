@@ -30,7 +30,13 @@ export function fitOf(job: Job, now = new Date()): Fit {
   // Subject
   const top = a.areas[0];
   const subjectText = `${job.title} ${job.summary ?? ''} ${job.adText ?? job.details ?? ''}`;
-  if (top && FIT[top] === 'weak' && !job.subjectMatch) {
+  if (job.field === 'other') {
+    lower('no');
+    reasons.push({ ok: false, text: 'The ad is for another subject, not commerce or management' });
+  } else if (job.field === 'unclear') {
+    lower('unknown');
+    reasons.push({ ok: null, text: 'Subject not stated: check the notice' });
+  } else if (top && FIT[top] === 'weak' && !job.subjectMatch) {
     lower('no');
     reasons.push({ ok: false, text: `Subject is ${AREA_LABEL[top]}, outside her teaching record` });
   } else if (top && FIT[top] === 'partial') {

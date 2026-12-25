@@ -1,7 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { JOBS_URL, JobsFile } from './config';
 
-export type JobStatus = 'saved' | 'applied' | 'hidden';
+export type JobStatus = 'saved' | 'applied' | 'hidden' | 'kept'; // kept = moved back from Unrelated by her
 
 const KEYS = {
   cache: 'jobs-cache',

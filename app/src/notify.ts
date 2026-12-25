@@ -70,7 +70,7 @@ export async function checkForNewJobs(): Promise<number> {
   const statuses = await loadStatuses();
   // Best matches first in the message.
   const fresh = data.jobs
-    .filter((j) => !seen.has(j.id) && statuses[j.id] !== 'hidden')
+    .filter((j) => !seen.has(j.id) && statuses[j.id] !== 'hidden' && j.field !== 'other')
     .sort((a, b) => (b.matchScore ?? 0) - (a.matchScore ?? 0));
   if (fresh.length) {
     await Notifications.scheduleNotificationAsync({

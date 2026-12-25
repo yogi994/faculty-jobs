@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:44:39.517Z",
+  "updatedAt": "2026-12-25T21:14:48.419Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -11,7 +11,7 @@
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 69
+      "count": 66
     },
     "facultyFeeds": {
       "ok": true,
@@ -23,10 +23,102 @@
     },
     "googleNews": {
       "ok": true,
-      "count": 565
+      "count": 551
     }
   },
   "jobs": [
+    {
+      "source": "Google News",
+      "title": "PGIMS Rohtak Faculty Recruitment 2026 - Apply Offline for 154 Posts",
+      "org": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTzhYb0ZGQ0xhSDBDQzNDdlN3aE1SN1czTXBSY2JoLVVJU29Qa0VTRjRLVGcyME9yVkdxNXZnektXT2dqN3ZIU3dZSTV3Nl9KZ21LVHFBNVNEamluY1BzYUNBUy1SY0pnNUx3ZndnMVcyRTB3OGpESHZyaktZTEJiMS1BNFkzU19oR2hJ?oc=5",
+      "region": "Haryana",
+      "postedAt": "2026-12-24",
+      "lastDate": null,
+      "query": "\"assistant professor\" recruitment Haryana",
+      "preferred": false,
+      "field": "unclear",
+      "subjectMatch": false,
+      "matchScore": 50,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": null,
+          "text": "Haryana, outside core NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "93f1692948ed",
+      "firstSeen": "2026-12-25",
+      "openings": 154,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": null
+    },
+    {
+      "source": "Google News",
+      "title": "UPESSC Asked to Clarify Reservation Migration Stage in Assistant Professor Recruitment",
+      "org": "Times Now",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYlZOUDZJaV9JVEtad3ZtYm5zSXhkTTUtOE0yOGJNTzIxMWNGM3dPM2Fab0plSEN4V0VHcFYtYmprTExDVUx2WjVmNnZCRjVfMWYxUmN0ekxNc0tNVFo5MHFSQmVvbVQ4cUt1SmV2a2o4ZnFrSnBUeEhidlZzU1BhX0xnQURjV09LY1JBVGRtc3h0d1NISWtjazN2dGhVLUE2VWprZExKTnpJV3MwMWJEV0c4enh1WjZ2LTNSc29qd0lSMDJXaUJUNDU2QnFDVHltX3AtWFQtZldGdGvSAeABQVVfeXFMUGpfNHo5RGtIcHU4bk1vQUVtUFktWWs5eTF1cnd6R3hPd3BrWlFmWU9YMWYtOFBFN0NDdTh3UkFTYjd6RHd6UmlXY2lObmtHTVB3dEFWME8yTVlsdjBLVTlpMzFZZEVUR3h5Y2ZtSFRVOFJ3OEhabjBadFpWMjV4d2RFV0dweGNWR0VPbDVPZVdyM2xoNDhEUjl2OXpXYTdZSkx1aHloYk1QMzhjaG4teVNCT2pnYWlkWXVuRmxWS1NmRWlobmFiZTZIZXZhTVpQTjl0b2hGNEpEMmpzOXY0QVI?oc=5",
+      "region": "UP-NCR",
+      "postedAt": "2026-12-04",
+      "lastDate": null,
+      "query": "UPESSC assistant professor",
+      "preferred": true,
+      "field": "unclear",
+      "subjectMatch": false,
+      "matchScore": 50,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": null,
+          "text": "UP-NCR, outside core NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "d9435fec22e8",
+      "firstSeen": "2026-12-25",
+      "openings": null,
+      "institution": {
+        "name": "UP Education Service Selection Commission",
+        "website": "https://upessc.up.gov.in",
+        "type": "Government",
+        "note": "Recruits for government and aided colleges in UP; working conditions depend on the college you are posted to.",
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [],
+      "adText": null
+    },
     {
       "source": "FreeJobAlert",
       "title": "SPA: Visiting Faculty – 1 Posts",

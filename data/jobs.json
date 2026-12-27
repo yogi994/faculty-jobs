@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:04:10.705Z",
+  "updatedAt": "2026-12-27T11:06:13.616Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -19,11 +19,11 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 22
+      "count": 24
     },
     "googleNews": {
       "ok": true,
-      "count": 557
+      "count": 555
     }
   },
   "jobs": [
@@ -1551,7 +1551,7 @@
       "region": "Rajasthan",
       "postedAt": "2026-12-17",
       "lastDate": null,
-      "query": "\"assistant professor\" management recruitment Delhi",
+      "query": "\"assistant professor\" recruitment Rajasthan",
       "preferred": false,
       "field": "unclear",
       "subjectMatch": false,

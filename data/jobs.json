@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T23:37:11.328Z",
+  "updatedAt": "2026-12-28T04:29:51.199Z",
   "sourceStatus": {
     "delhiUniversity": {
-      "ok": false,
-      "error": "https://rec.uod.ac.in/: HTTP 403; curl: curl: (22) The requested URL returned error: 403"
+      "ok": true,
+      "count": 3
     },
     "watchlist": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "googleNews": {
       "ok": true,
-      "count": 553
+      "count": 564
     }
   },
   "jobs": [

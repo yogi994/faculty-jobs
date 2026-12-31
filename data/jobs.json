@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:01:31.612Z",
+  "updatedAt": "2026-12-31T11:54:04.884Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": false,
@@ -11,7 +11,7 @@
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 59
+      "count": 62
     },
     "facultyFeeds": {
       "ok": true,
@@ -23,10 +23,95 @@
     },
     "googleNews": {
       "ok": true,
-      "count": 528
+      "count": 492
     }
   },
   "jobs": [
+    {
+      "source": "FreeJobAlert",
+      "title": "DFPD: Assistant Professor – 2 Posts",
+      "org": "DFPD",
+      "url": "https://www.freejobalert.com/articles/dfpd-assistant-professor-recruitment-2026-3095501",
+      "region": "Delhi",
+      "sourceState": "delhi",
+      "postedAt": "2026-12-31",
+      "lastDate": "2027-02-24",
+      "qualification": "Post Graduate",
+      "advtNo": "A-12025/3/2024-SA",
+      "preferred": false,
+      "field": "other",
+      "subjectMatch": false,
+      "matchScore": 25,
+      "matchReasons": [
+        {
+          "ok": false,
+          "text": "Ad is for another subject (food)"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "cdcd07fac936",
+      "firstSeen": "2026-12-31",
+      "openings": 2,
+      "institution": null,
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://nsi.gov.in/storage/files/1/Vacancies/Vacancy_Circular_of_Assistant_Professor(Chemistry).pdf",
+          "inApp": false
+        }
+      ],
+      "adText": "Download Mobile APP\n Two posts of Assistant Professor (Chemistry), General Central Service Group 'A', Gazetted, Non-Ministerial, in Level-11 of the pay matrix (Rs. 67,700 – 2,08,700/-), are to be filled at National Sugar Institute, Kanpur by deputation (including short term contract). The Department of Food & Public Distribution, Ministry of Consumer Affairs, Food & Public Distribution, Government of India, has invited applications only from eligible serving officers, routed through proper channel to Krishi Bhawan, New Delhi. Unemployed and private candidates are not eligible. The vacancy circular says that the complete application should reach within 60 days from the date of the advertisement in the Employment News (dated 26 December 2026 – 01 January 2027), which works out to about 24 February 2027 (60 days from 26 December 2026).\nDFPD Assistant Professor (Chemistry) Overview\nParticularsDetails\nOrganisationDepartment of Food & Public Distribution, Ministry of Consumer Affairs, Food & Public Distribution, Government of India\nPlace of PostingNational Sugar Institute, Kanpur (UP), but liable to be posted anywhere in India\nAdvertisement No.A-12025/3/2024-SA\nPostsAssistant Professor (Chemistry), General Central Service Group 'A', Gazetted, Non-Ministerial\nTotal Vacancies2\nPayLevel-11 (Rs. 67,700 – 2,08,700/-)\nContract TermDeputation (including short term contract); ordinarily not to exceed four years\nAge LimitNot exceeding 56 years as on the closing date of receipt of applications\nApplication ModeOffline, through proper channel\nLast Date to ApplyAbout 24 February 2027 (60 days from 26 December 2026)\nOfficial Websitewww.dfpd.nic.in\nThe official notification does not specify the application fee.\nDepartment-wise Vacancies\nNational Sugar Institute, Kanpur has 2 vacancies for Assistant Professor (Chemistry), a Group 'A' Gazetted post in Level-11, to be filled by deputation including short term contract.\nPostGroup / ClassificationVacancies\nAssistant Professor (Chemistry)General Central Service Group 'A', Gazetted, Non-Ministerial2\nImportant Dates\nThe advertisement appeared in the Employment News dated 26 December 2026 – 01 January 2027, and complete applications should reach within 60 days of that advertisement.\nEventDate\nAdvertisement in Employment News26 December 2026 – 01 January 2027\nLast date for receipt of complete applicationAbout 24 February 2027 (60 days from 26 December 2026)\nQualification and Experience\nServing officers holding an analogous post, or with five years' regular service in Level 10, may apply if they have the listed Master's degree and five years' relevant experience.\nWho Can Apply\nOfficers under the Central Government or the State Governments or Union Territory Administrations or public sector undertakings or Universities or recognized research institutes or autonomous bodies or statutory organizations may apply if they fulfil the following:\n(A)(i) holding analogous post on regular basis in the parent cadre or department; or\n(A)(ii) with five years' service in the grade rendered after appointment thereto on a regular basis in posts in Level 10 (Rs. 56,100 – 1,77,500/-) in the pay matrix in the parent cadre or department; and\n(b) possessing the educational qualifications and experience given below.\nPostQualificationExperience\nAssistant Professor (Chemistry)Master's degree in one of the subjects listed belowFive years working, teaching or research experience as listed below\nEssential Qualifications (A):\n(a) Master's degree in Biochemistry from recognised university or institute; or\n(b) Master's degree in Physical Chemistry or Organic Chemistry or Master's degree in Chemistry with Physical or Organic Chemistry as one of the subjects in final year or semester from a recognised university; or\n(c) Master's degree in Agriculture Chemistry or Agronomy or Plant Breeding with Genetics from a recognised university or institute; or\n(d) Master's degree in Plant Biotechnology from recognised university or institute.\nEssential Experience (B): Five years working experience in sugar factory or distillery or any other related industry or teaching experience at degree level or research work in Biochemistry or Physical Chemistry or Organic Chemistry or Chemistry or Agriculture Chemistry or Agronomy or Plant Breeding and Genetics or Plant Biotechnology (having working experience in Tissue culture).\nDesirable:\n(A) Doctorate degree in Biochemistry or Chemistry or Agriculture Chemistry or Agronomy or Plant Breeding with Genetics or Plant Biotechnology and work in Tissue culture; and\n(B) Experience in guiding research work.\nAge Limit\nThe maximum age limit for appointment by deputation shall be not exceeding fifty-six years as on the closing date of the receipt of applications. The forwarding instructions also refer to candidates in whose case relaxation is likely to be given by UPSC.\nWho Is Not Eligible\nUnemployed and private candidates are not eligible, so they need not apply.\nDepartmental officers in the feeder category who are in the direct line of promotion shall not be eligible for consideration for appointment on deputation.\nDeputationists shall not be eligible for consideration for appointment by promotion.\nCandidates should check the official notification for the full eligibility conditions of the post.\nPay and Terms\nThe Assistant Professor (Chemistry) post carries Level-11 of the pay matrix, Rs. 67,700 – 2,08,700/-, and is filled by deputation including short term contract.\nPostPay Level / Pay\nAssistant Professor (Chemistry)Level-11 (Rs. 67,700 – 2,08,700/-)\nMode of appointment: Deputation (including short term contract).\nTenure: the period of deputation (including short-term contract), including the period of deputation (including short-term contract) in another ex-cadre post held immediately preceding this appointment in the same or other organisation or department of the Central Government, shall ordinarily not exceed four years.\nPlace of posting: National Sugar Institute, Kanpur (UP),"
+    },
+    {
+      "source": "FacultyPlus",
+      "title": "Assistant Professor Jobs 2026 at Jaypee Institute of Information Technology, Noida",
+      "org": "Assistant Professor Jobs 2026 at Jaypee Institute of Information Technology, Noida",
+      "url": "https://www.facultyplus.com/assistant-professor-jobs-2026-at-jaypee-institute-of-information-technology-noida/",
+      "region": "UP-NCR",
+      "postedAt": "2026-12-31",
+      "lastDate": null,
+      "summary": "Jaypee Institute of Information Technology (JIIT), A-10, Sector 62, Noida, Uttar Pradesh, a Deemed to be University, has invited applications for Assistant Professor posts at Sr. Grade, Grade-II and Grade-I levels. Vacancies are open in CSE &#38; IT, Computer Applications, Chemistry, Jaypee Business",
+      "preferred": true,
+      "field": "yours",
+      "subjectMatch": true,
+      "matchScore": 70,
+      "matchReasons": [
+        {
+          "ok": true,
+          "text": "Ad names a management area (business)"
+        },
+        {
+          "ok": false,
+          "text": "Asks for 3+ years post-PhD; you have about 1.5 (Grade II only)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Well-regarded institution"
+        }
+      ],
+      "id": "cab14a5dd034",
+      "firstSeen": "2026-12-31",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": "Jobs by DesignationAssistant Professor JobsArts and ScienceComputer ApplicationEngineering College JobsCSE Faculty JobFaculty PlusUttar PradeshGautam Buddh NagarIT Faculty JobMBA Faculty JobsTeaching jobsJobs by Location Jaypee Institute of Information Technology (JIIT), A-10, Sector 62, Noida, Uttar Pradesh, a Deemed to be University, has invited applications for Assistant Professor posts at Sr. Grade, Grade-II and Grade-I levels. Vacancies are open in CSE & IT, Computer Applications, Chemistry, Jaypee Business School and CDOE. JIIT is approved by UGC and AICTE, accredited by NAAC and NBA, and NIRF ranked. Candidates must apply online within 10 days of the advertisement. If you are looking for Assistant Professor Jobs 2026 in Uttar Pradesh, read the details below and apply at the earliest.     Date Posted: 31st December 2026 Hiring Organization Name: Jaypee Institute of Information Technology (Deemed to be University) Organization Profile: JIIT’s state-of-the-art, environmentally conditioned campus comprises smart buildings with Wi-Fi connectivity covering the Academic Block, Business School cum Research Block, Faculty Residences, Student Hostels and Annapurna. Well equipped modern laboratories and an intellectually stocked Learning Resource Centre with books and E-Resources provide a pleasant and stimulating ambience.. (Source: www.jiit.ac.in) Job Title/Designation: Assistant Professor (Sr. Grade / Grade-II / Grade-I) Vacancy available in departments: CSE & IT Computer Applications Chemistry Jaypee Business School CDOE (Centre for Distance and Online Education) Required Qualifications for Jaypee Institute of Information Technology Recruitment: Qualification as per UGC & AICTE norms Details of the specializations required are on the JIIT website under the Academic Section as Annexure – I Preferred Qualifications: As per norms Candidate Profile: Candidate who meets the UGC and AICTE norms for the post applied Strong subject knowledge in the department and specialization applied for Research guidance and publication record Good teaching, research and mentoring skills Interest in teaching, training, research, innovation and entrepreneurship Willing to work at the Sector 62 campus in Noida Responsibilities: Teach and mentor students in the allotted department Conduct lectures, practicals and internal assessments Guide students on research projects Carry out research and publications Take part in innovation and entrepreneurship activities Contribute to the growth of the department and the institute Salary Details: As per Norms Job Location: Sector 62, Noida, Gautam Buddh Nagar, Uttar Pradesh Important Dates: Activity Date Newspaper Notification Date Not Specified Last Date to Apply Within 10 days from the date of publication of this advertisement Walk-in/Interview Date Shortlisted candidates will be notified via email Apply Mode: Online How to Apply for this Position? Interested candidates can apply online through the “Career Openings” link on the institute website. Application Procedure: Visit www.jiit.ac.in and open “Important Links”, then “Career Openings” Read the specializations required in Annexure – I under the Academic Section Check that you meet the UGC and AICTE norms Attach your CV with your name, date of birth, academic qualifications, research guidance and publications, and current and past job profile with details Submit it within 10 days of the publication of the advertisement. For queries, call 0120-2594137 / 9871848346 Documents Required: Candidates should keep the following documents ready (Kindly read the Notification) CV with name, date of birth, academic qualifications, research guidance & publications, and current and past job profile Educational certificates and mark sheets Experience certificates, if any Research and publication details Recent passport-size photograph Important Links: Official Website www.jiit.ac.in Application Link www.jiit.ac.in (Important Links → Career Openings) Email Address to Apply Not Applicable – apply online only (for queries: [email protected], [email protected]) Disclaimer for Candidates: This job information is based on a recruitment advertisement published in the newspaper and is shared here for information purposes only. Facultyplus.com is not the recruiter and is not involved in the selection process. All recruitment decisions, including eligibility, selection, salary and joining, are handled only by the recruiting institution. Candidates apply at their own discretion. Organization address: A-10, Sector 62, Noida, Gautam Buddh Nagar – 201 309 (U.P.). Reference Source: This job notification is based on the recruitment advertisement published in the newspaper. Benefits of Joining Jaypee Institute of Information Technology: Opportunity to work at a leading Deemed to be University with over 25 years of legacy Approved by UGC and AICTE, and accredited by NAAC and NBA NIRF ranked institute Access to “Ramanujan Universe” super computers of 110 Tera Flops and 500 core processors State-of-the-art laboratories in VLSI, Computing, Biotechnology, Robotics & AI, Apple Lab and AR/VR A strong alumni base of about 23,000+ students across the globe Frequently Asked Questions for Assistant Professor Jobs 2026 1. Which institute has announced these vacancies? Jaypee Institute of Information Technology (JIIT), Noida, has announced them. 2. Which post is open? Assistant Professor at Sr. Grade, Grade-II and Grade-I levels. 3. Which departments have vacancies? CSE & IT, Computer Applications, Chemistry, Jaypee Business School and CDOE. 4. What is the eligibility? Qualification as per UGC & AICTE norms. 5. Where can I find the specializations required? On the JIIT website, under the Academic Section, as Annexure – I. 6. How can I apply? Apply online through “Career Openings” under “Important Links” on www.jiit.ac.in. 7. What should the CV contain? Name, date of birth, academic qualifications, research guidance and publications, and current and past job profil"
+    },
     {
       "source": "FreeJobAlert",
       "title": "Aggarwal College: Professor, Assistant Professor and More – 41 Posts",
@@ -424,7 +509,7 @@
       "region": "UP-NCR",
       "postedAt": "2026-12-04",
       "lastDate": null,
-      "query": "UPESSC assistant professor",
+      "query": "\"assistant professor\" recruitment Noida OR Ghaziabad OR Meerut",
       "preferred": true,
       "field": "unclear",
       "subjectMatch": false,

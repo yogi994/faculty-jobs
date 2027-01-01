@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T12:05:19.831Z",
+  "updatedAt": "2027-01-01T21:56:58.319Z",
   "sourceStatus": {
     "delhiUniversity": {
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "error": "https://rec.uod.ac.in/: HTTP 403; curl: curl: (22) The requested URL returned error: 403"
     },
     "watchlist": {
       "ok": true,
-      "count": 3
+      "count": 0
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 56
+      "count": 57
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,14 +19,64 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 16
+      "count": 18
     },
     "googleNews": {
       "ok": true,
-      "count": 588
+      "count": 580
     }
   },
   "jobs": [
+    {
+      "source": "FreeJobAlert",
+      "title": "SSCBS: Guest Faculty – 1 Posts",
+      "org": "SSCBS",
+      "url": "https://www.freejobalert.com/articles/sscbs-guest-faculty-recruitment-2026-3095903",
+      "region": "Delhi",
+      "sourceState": "delhi",
+      "postedAt": "2027-01-01",
+      "lastDate": "2027-01-06",
+      "qualification": "Post Graduate",
+      "advtNo": "SSCBS/OFFICE/TA/2026",
+      "preferred": false,
+      "field": "yours",
+      "subjectMatch": true,
+      "matchScore": 71,
+      "matchReasons": [
+        {
+          "ok": true,
+          "text": "Ad mentions management / business"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        },
+        {
+          "ok": false,
+          "text": "Guest post: a step down from your permanent job"
+        }
+      ],
+      "id": "d51c066714ba",
+      "firstSeen": "2027-01-01",
+      "openings": 1,
+      "institution": null,
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://www.du.ac.in/uploads/new-web/01012027-shaheed-Advertisement%20for%20Guest%20faculty%20for%20Indigeneous%20Sports%20paper%20Dec%202026.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "SHAHEED SUKHDEV COLLEGE OF BUSINESS STUDIES\n (UNIVERSITY OF DELHI)\n PSP Area - IV, Dr. K.N. Katju Marg,\n Sector 16, Rohini, Delhi - 110089\n (A college 100% funded by Govt. of NCT of Delhi)\n Website: www.sscbs.du.ac.in, Email: cbs@sscbsdu.ac.in\nAdvt. No.: SSCBS/OFFICE/TA/2026/ Dated: 30/12/2026\n INTERVIEW FOR APPOINTMENT OF GUEST FACULTY\nDynamic, committed and academic oriented individuals are invited for Interview for appointment as\nguest faculty as per the rules of the University of Delhi:\n PAPER DATE & TIME FOR THE VENUE\n INTERVIEW\n Indigenous Shaheed Sukhdev College of Business Studies,\n Sports Will be announced later University of Delhi, PSP Area –IV, Dr. K.N.\n (VAC) Katju Marg, Sector – 16, Rohini, Delhi-110089\nEligibility Requirement:\nThe candidates who possess minimum qualification and eligibility requirements as specified in\nUniversity of Delhi / UGC Regulations are eligible for the interview.\nNOTE:\n a) For registration: eligible candidates have to fill the google form. Last date for filling the\n google form is 6th January, 2027 latest by 5:00 pm. Click on the link below to fill the form.\n https://forms.gle/X7PXKDzuXTXRZnix6\n b) The applicants are advised to go through the syllabus of the course as available on the DU\n website/ college website.\n c) College reserves the right to not fill the post advertised.\n d) The superannuated (retired) teachers may also be considered for engagement as Guest faculty\n subject to maximum age limit of 70 years.\n e) Your appointment is subject to verification of your documents.\n f) Please bring a complete set of photocopy (alongwith originals) of all your testimonials on\n the day of interview.\n g) Please follow our college website regularly for any update/ corrigendum.\n h) Honorarium to the guest faculty will be paid as per University of Delhi norms.\n Sd/-\n (Poonam Verma)\n Professor-Principal"
+    },
     {
       "source": "FreeJobAlert",
       "title": "CURAJ: Assistant Professor (Hindi), Assistant Professor (Economics) – 2 Posts",
@@ -638,7 +688,7 @@
       "region": "UP-NCR",
       "postedAt": "2026-12-04",
       "lastDate": null,
-      "query": "\"assistant professor\" recruitment Noida OR Ghaziabad OR Meerut",
+      "query": "UPESSC assistant professor",
       "preferred": true,
       "field": "unclear",
       "subjectMatch": false,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:08:25.721Z",
+  "updatedAt": "2027-01-01T12:05:19.831Z",
   "sourceStatus": {
     "delhiUniversity": {
       "ok": true,
@@ -7,11 +7,11 @@
     },
     "watchlist": {
       "ok": true,
-      "count": 0
+      "count": 3
     },
     "freeJobAlert": {
       "ok": true,
-      "count": 53
+      "count": 56
     },
     "facultyFeeds": {
       "ok": true,
@@ -19,14 +19,361 @@
     },
     "linkedin": {
       "ok": true,
-      "count": 18
+      "count": 16
     },
     "googleNews": {
       "ok": true,
-      "count": 530
+      "count": 588
     }
   },
   "jobs": [
+    {
+      "source": "FreeJobAlert",
+      "title": "CURAJ: Assistant Professor (Hindi), Assistant Professor (Economics) – 2 Posts",
+      "org": "CURAJ",
+      "url": "https://www.freejobalert.com/articles/curaj-recruitment-2026-assistant-professor-3095821",
+      "region": "Rajasthan",
+      "sourceState": "rajasthan",
+      "postedAt": "2027-01-01",
+      "lastDate": "2027-01-19",
+      "qualification": "Post Graduate, M.Phil/Ph.D",
+      "advtNo": "CURAJ/R/F.181/Rectt./2026/8009",
+      "preferred": true,
+      "field": "other",
+      "subjectMatch": false,
+      "matchScore": 25,
+      "matchReasons": [
+        {
+          "ok": false,
+          "text": "Subject (hindi) is outside commerce/management"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": false,
+          "text": "Rajasthan: you want to move to NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        }
+      ],
+      "id": "2f2ee4260131",
+      "firstSeen": "2027-01-01",
+      "openings": 2,
+      "institution": {
+        "name": "Central University of Rajasthan",
+        "website": "https://www.curaj.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://curaj.ac.in/public/uploads/1798793728-3af77f-Advt._8009_dated_31.12.2026_Assistant_Professor_Economics_Hindi_CDOE_1_.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "Advt: CURAJ/R/F.181/Rectt./2026/8009 Date: 31.12.2026\n वाक इन इं टरव्यू / Walk-in-Interview\nराजस्थान केंद्रीय विश्वविद्यालय में दूरस्थ और ऑनलाइन शिक्षा केंद्र (CDOE) में सहायक\nआचायय- हहिंदी और सहायक आचायय- अर्यिास्त्र के ऩदों के शलए यॊग्य उम्मीदिारों कॊ िॉक-\nइन-इंटरव्यू के शलए बुलाया जाता है । इन ऩदों ऩर शनयुक्तियााँ ऩूरी तरह से अनुबंध के आधार ऩर\nऩर एक साल की अिक्तध के शलए या अगले आदेि तक, जॊ भी ऩहले हॊ, की जाएंगी।\nइच्छुक यॊग्य उम्मीदिार शनधायररत तारीख और समय ऩर विश्वविद्यालय में िॉक-इन-इंटरव्यू के\nशलए शनधायररत प्रारूऩ में भरा हुआ आिेदन ऩत्र और सभी ज़रूरी मूल दस्तािेज के सार् आएं ।\nऩद, यॊग्यता, साक्षात्कार का समय, आिेदन ऩत्र आहद के बारे में जानकारी के शलए कृऩया\nwww.curaj.ac.in ऩर जाएाँ ।\nThe eligible candidates are invited for walk-in-interview for the posts of\nAssistant Professor-Hindi and Assistant Professor– Economics for the Centre\nfor Distance & Online Education (CDOE) at Central University of Rajasthan.\nThe appointments on the posts will be made purely on contractual basis for\na period of one year or till further orders, whichever is earlier.\nInterested eligible candidates should report at the University for walk-in-\ninterview on respective date and time with duly filled Application Form in the\nprescribed format alongwith all relevant documents in original. For\ninformation regarding Posts, qualification, Interview Schedule, Application\nForm etc., please visit: www.curaj.ac.in.\n कुलसचिव\n Registrar\n 1\n\f Walk-in-Interview\n Details of Qualifications for the posts of\n Assistant Professor–Hindi and Assistant Professor–Economics\n for the Centre for Distance & Online Education (CDOE)\n (Advt. No. CURAJ/R/F.181/Rectt./2026/8009 dated 31.12.2026)\n Name Post and Schedule and Venue of\n Minimum Eligibility\n Department Walk-in-Interview\n 1. Master Degree in Hindi from an Indian University, or an equivalent degree from\n an accredited foreign University.\n 19.01.2027 (10:00 AM)\n 2. At least 55% marks in Master degree and at least 60% marks in at least two\nAssistant Professor – Administrative\n preceding examinations.\n Hindi Building,\n 3. Qualified UGC-National Eligibility Test (NET) in Hindi.\n [UR-01] Central University of\n 4. Candidates, who have been awarded a Ph.D. Degree in accordance with the\n Rajasthan\n provisions contained in the Para 4.1(I)(A)(ii), UGC Regulations, 2018 are exempted\n from the requirement of the minimum eligibility condition of NET.\n 1. Master Degree in Economics from an Indian University, or an equivalent degree\n from an accredited foreign University.\n 2. At least 55% marks in Master degree and at least 60% marks in at least two\n 18.01.2027 (10:00 AM)\n preceding examinations.\nAssistant Professor – Administrative\n 3. Qualified UGC-National Eligibility Test (NET) in Economics.\n Economics Building,\n 4. Candidates, who have been awarded a Ph.D. Degree in accordance with the\n [UR-01] Central University of\n provisions contained in the Para 4.1(I)(A)(ii), UGC Regulations, 2018 are exempted\n Rajasthan\n from the requirement of the minimum eligibility condition of NET.\n Area of Specialization : 1. All core courses of Economics including knowledge in\n Econometrics and Finance\n 2\n\f TERMS & CONDITIONS\n (Reference: Advertisement No. CURAJ/R/F.181/Rectt./2026/8009 dated 31.12.2026)\n1. The Assistant Professor shall be eligible for consolidated monthly salary of\n ` 60,000/- (Rupee Sixty Thousand) per month only.\n2. The candidate will not be entitled to any other benefits, which are admissible to\n the regular employees of the Central University of Rajasthan.\n3. The relaxation in qualification etc. shall be applicable to the SC/ST/OBC/\n Physically challenged candidates as per the University/ GOI rules.\n4. This engagement will not vest any right to claim for regular appointment in the\n University or for continued services in the University.\n5. The University reserves the right to terminate this engagement any time even\n before the stipulated period in case of unsatisfactory performance, misconduct\n or any other administrative reasons / compulsions.\n6. In case of any dispute/ ambiguity that may occur in the process of selection, the\n decision of the University shall be final.\n7. Candidates are advised to ensure/satisfy themselves that they fulfil all the\n eligibility criteria. It is the responsibility of the candidate to assess his/her\n eligibility for the post for which he/she is applying.\n8. The candidate will have to perform such other duties and work as assigned by\n the Central University of Rajasthan from time to time.\n9. On expiry of the period of this engagement as per the offer of engagement, the\n candidate will not be required to turn up for duties unless further extension is\n given by the University.\n10. If it is detected by the Central University of Rajasthan during the period of\n engagement that academic credentials/age/experience are without standing,\n fake or substandard or your documents are false, fabricated, manufactured,\n tampered with or the candidate is not eligible for the post as per the prescribed\n educational qualifications and experience etc. which could not be detected at the\n time of selection due to whatever circumstances, the engagement shall be terminated\n forthwith and action will be initiated against the candidate as per rules.\n11. To increase/decrease the number of posts at the time of selection and make\n appointments accordingly.\n12. Candidates must report at University for Walk-In-Interview on prescribed date\n and time alongwith application form and all supporting documents in original.\n The Schedule will be uploaded on the University website in due course of time.\n13. All correspondence from the University including interview call shall be sent to\n the e-mail ID as provided by the candidate. Any future amendment/ alteration\n 3\n\f /modification, in the terms of this advertisement, will be notified on University\n website only.\n14. In case of any dispute/ suit or legal proceeding arises against the University, the\n Jurisdiction shall be restricted to the Rajasthan "
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Professor / Associate Professor / Professor at Amrita School of AI, Delhi – Faridabad",
+      "org": "Amrita Vishwa Vidyapeetham",
+      "url": "https://www.linkedin.com/jobs/view/4505787526",
+      "region": "Delhi",
+      "location": "Faridabad, Haryana, India",
+      "postedAt": "2027-01-01",
+      "lastDate": null,
+      "summary": "Faridabad, Haryana, India",
+      "details": "Job Title Assistant Professor / Associate Professor / Professor in Amrita School of AI Location Delhi - Faridabad Required Number 7 Qualification Assistant Professor Ph.D. in CSE / AI with Multi-Disciplinary research project Ph.D. from a highly ranked (top 200) university is desirable. Candidate should have hands-on project/research background. Industry experience is an added plus. Keen interest in mentoring/guiding students. Research scholars who have submitted their PhD thesis can also apply. Associate Professor / Professor Ph.D. in CSE / AI which can be Multi-Disciplinary Ph.D. from a highly ranked (top 200) university is desirable. Candidate should have a strong hands-on project experience/research background Passion for effective teaching. Keen interest in mentoring/guiding students. Industry experience is an added plus Job Description Teaching and mentoring students in undergraduate and graduate programs Collaborating with academia and industry on research projects Conducting research in the field of Computer Science/AI Publishing research findings in reputed conferences and journals Engage in departmental and university service. Taking initiatives to contribute to the academic and research community Job Category Teaching Last Date to Apply January 09, 2027",
+      "applyUrl": null,
+      "applyEmail": null,
+      "preferred": false,
+      "field": "other",
+      "subjectMatch": false,
+      "matchScore": 25,
+      "matchReasons": [
+        {
+          "ok": false,
+          "text": "Ad is for another subject (computer)"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        }
+      ],
+      "id": "2e83635dff71",
+      "firstSeen": "2027-01-01",
+      "openings": null,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": "Job Title Assistant Professor / Associate Professor / Professor in Amrita School of AI Location Delhi - Faridabad Required Number 7 Qualification Assistant Professor Ph.D. in CSE / AI with Multi-Disciplinary research project Ph.D. from a highly ranked (top 200) university is desirable. Candidate should have hands-on project/research background. Industry experience is an added plus. Keen interest in mentoring/guiding students. Research scholars who have submitted their PhD thesis can also apply. Associate Professor / Professor Ph.D. in CSE / AI which can be Multi-Disciplinary Ph.D. from a highly ranked (top 200) university is desirable. Candidate should have a strong hands-on project experience/research background Passion for effective teaching. Keen interest in mentoring/guiding students. Industry experience is an added plus Job Description Teaching and mentoring students in undergraduate and graduate programs Collaborating with academia and industry on research projects Conducting research in the field of Computer Science/AI Publishing research findings in reputed conferences and journals Engage in departmental and university service. Taking initiatives to contribute to the academic and research community Job Category Teaching Last Date to Apply January 09, 2027"
+    },
+    {
+      "source": "Google News",
+      "title": "PGIMS Rohtak Recruitment 2027 Out for 154 Posts, Apply Offline for Assistant Professor and Senior Professor",
+      "org": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGbERJdVZBMEpMVm0zUXlwdVJsdTRCZ0FfeU1SOWFNQWptdno1d2I5YVk2dEVHMnpsN05nczZEblRZUUVzRnZ2T1o4YXRXT18ycFdvVFc3RkVDYndBNTRlMTFBZVhJbHdQMFI4RlF2c1hzSmY4TXV2cThZS2xNUQ?oc=5",
+      "region": "Haryana",
+      "postedAt": "2026-12-31",
+      "lastDate": null,
+      "query": "\"assistant professor\" commerce recruitment",
+      "preferred": false,
+      "field": "unclear",
+      "subjectMatch": false,
+      "matchScore": 50,
+      "matchReasons": [
+        {
+          "ok": null,
+          "text": "Subject not stated: check the ad"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": null,
+          "text": "Haryana, outside core NCR"
+        },
+        {
+          "ok": null,
+          "text": "Private institution: check the pay beats your current salary"
+        },
+        {
+          "ok": null,
+          "text": "Scored from the title only"
+        }
+      ],
+      "id": "50c5f4ef4fb9",
+      "firstSeen": "2027-01-01",
+      "openings": 154,
+      "institution": null,
+      "seats": null,
+      "notices": [],
+      "adText": null
+    },
+    {
+      "source": "FreeJobAlert",
+      "title": "IIT Delhi: Assistant Professor (Grade-I/II) – 2 Posts",
+      "org": "IIT Delhi",
+      "url": "https://www.freejobalert.com/articles/iit-delhi-recruitment-2027-assistant-professor-grade-i-ii-3095083",
+      "region": "Delhi",
+      "sourceState": "delhi",
+      "postedAt": "2026-12-30",
+      "lastDate": "2027-04-30",
+      "qualification": "M.Phil/Ph.D",
+      "advtNo": "IITD/EST-1/01/2027/SRD",
+      "preferred": true,
+      "field": "yours",
+      "subjectMatch": true,
+      "matchScore": 77,
+      "matchReasons": [
+        {
+          "ok": true,
+          "text": "Seats in your subject: Management 11"
+        },
+        {
+          "ok": false,
+          "text": "Asks for 3+ years post-PhD; you have about 1.5 (Grade II only)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        },
+        {
+          "ok": true,
+          "text": "Ad mentions governance / leadership / ESG: your research area"
+        }
+      ],
+      "id": "3c89c5f2a2bb",
+      "firstSeen": "2027-01-01",
+      "openings": 2,
+      "institution": {
+        "name": "IIT Delhi",
+        "website": "https://home.iitd.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": {
+          "source": "AmbitionBox",
+          "url": "https://www.ambitionbox.com/reviews/iit-delhi-reviews",
+          "scope": "all staff",
+          "count": 167,
+          "overall": 4,
+          "culture": 3.8,
+          "workLife": 3.9,
+          "jobSecurity": 3.3,
+          "salary": 3.6,
+          "careerGrowth": 3.3,
+          "skillDevelopment": 3.8,
+          "praised": [],
+          "criticised": [],
+          "likes": [
+            "Infra market is a good company. This company takes good care of its employees, pays on time and is also very concerned about health.",
+            "IIT DELHI'S CULTURE IS VERY IMPORTANT AND YOU ARE AWARE OF THE SIKSHA👍",
+            "The work culture is good. Peers are supportive and there is a work life balance."
+          ],
+          "dislikes": [
+            "Mujhe har chiz pasand hai",
+            "Campus has nothing much inside other than academic buildings and hostels and playgrounds.",
+            "The atmosphere is very good and working atmosphere."
+          ]
+        }
+      },
+      "seats": {
+        "subjects": [
+          {
+            "subject": "Management",
+            "posts": 11,
+            "categories": null
+          }
+        ],
+        "totals": null,
+        "ocr": false
+      },
+      "notices": [
+        {
+          "url": "https://home.iitd.ac.in/jobs-iitd/uploads/MAIN%20SRD%20ADVERTISEMENT_01.01.2027.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "INDIAN INSTITUTE OF TECHNOLOGY DELHI\n HAUZ KHAS, NEW DELHI-110016\n Advertisement No. IITD/EST-1/01/2027/SRD Dated 01.01.2027\n Special Drive for SC/ST/OBC-NCL/PwBD/EWS\nIIT Delhi invites applications from individuals who belong to SC/ST/OBC-NCL/PwBD/EWS\ncategory with an established record of independent, high-quality research and commitment to\nteaching and research for faculty positions at the level of Assistant Professor (Grade-I/II).\nThe various Academic Units (Departments, Centres, and Schools) recruiting Assistant\nProfessors in their areas are given below. Department wise specialization areas are specified\nin Annexure-I.\n S. No. Department/Centre/School S. No. Department/Centre/School\n 1. Applied Mechanics 15. Physics\n 2. Biochemical Engineering & 16. Textile and Fibre Engineering\n Biotechnology\n 3. Chemical Engineering 17. Centre for Applied Research in Electronics\n (CARE)\n 4. Chemistry 18. Centre for Atmospheric Sciences (CAS)\n 5. Civil and Environmental 19. Centre for Automotive Research and\n Engineering Tribology (CART)\n 6. Computer Science & 20. Centre for Biomedical Engineering (CBME)\n Engineering\n 7. Design 21. Centre for Rural Development and\n Technology (CRDT)\n 8. Electrical Engineering 22. Sensors, Instrumentation and Cyber-\n Physical System Engineering (SeNSE)\n 9. Energy Science & Engineering 23. Transportation Research and Injury\n Prevention Centre (TRIP-C)\n 10. Humanities and Social Sciences 24. Optics and Photonics Centre (OPC)\n 11. Management Studies 25. Kusuma School of Biological Sciences\n (KSBS)\n 12. Material Science and 26. School of Public Policy (SOPP)\n Engineering\n 13. Mathematics 27. School of Artificial Intelligence (ScAI)\n 14. Mechanical Engineering 28. Amar Nath and Shashi Khosla School of\n Information Technology (ANSKIT)\nWomen applicants from the reserved categories are specially encouraged to apply. Candidates\nshould upload their valid SC/ST/OBC-NCL/PwBD/EWS certificates issued by the appropriate\nauthority in the prescribed format of Government of India, along with the application. Eligibility\nof Persons with Benchmark Disabilities (PwBD) for recruitment at IIT Delhi is specified in\nAnnexure-II.\n Page 1 of 6\n\fQualification and Experience:\nQualification, experience, and age will be reckoned as on January 01, 2027. Basic qualification and\nexperience for the posts are given below:-\nA. QUALIFICATION & AGE\nPh.D., with first class or equivalent in the preceding degree. Specialization in the appropriate\narea/branch with consistently good academic record throughout. Candidates should have good\ncommunication skills, a commitment to high quality undergraduate and postgraduate education,\nand demonstrated ability to carry out original and creative research.\nMaximum Age Limit for Male Candidates: 35 years\nMaximum Age Limit for Female Candidates: 38 years\nAge relaxation will be applicable as per the Government of India norms:-\n(SC/ST-Upto 5 Years, OBC-NCL- 3 Years, General PwBD- Upto 10 Years, EWS- No age relaxation)\nNote: Female candidates may avail only one applicable age relaxation at a time.\nB. EXPERIENCE\nB.1. ASSISTANT PROFESSOR (Grade I & Grade II)\nB.1.1. Assistant Professor: Candidates with at least three years of industrial/research/teaching\n experience may be considered for the post. The experience gained before and while\n pursuing Ph.D. is excluded for consideration.\nB.1.2. Candidates with PhD but with less than three years of industrial/research/teaching\n experience may be considered for the post of Assistant Professor (Grade II).\nC. APPLICATION SUBMISSION AND DEADLINE:\nC.1. Applications are to be submitted online. The advertisement is available at\n (https://home.iitd.ac.in/jobs-iitd/index.php). As a precaution, after submitting the\n application through the website, please retain a copy of the application. In case of any\n queries regarding the application submission, please contact:\n Faculty Recruitment Cell (E-I)\n MS-207/C-17, 2nd Floor, Main Building,\n Indian Institute of Technology Delhi,\n Hauz Khas, New Delhi-110016, INDIA\n Telephone: +91-11-2654-8733\n E-mail: fac_recruit@admin.iitd.ac.in\n For any technical help regarding the application submission, please contact:\n hodcc@admin.iitd.ac.in or eadminhelp@admin.iitd.ac.in\n Page 2 of 6\n\fC.2. The completed application along with the supporting documents should be submitted on\n or before April 30, 2027, 23:59 (IST)\nC.3. Please login to our site (https://ecampus.iitd.ac.in/IITDFR-0/login) and check the status\n whether the application has been received or not.\nD. INSTRUCTIONS FOR COMPLETING THE APPLICATION FORM\nD.1. The application form/data sheet is a summary sheet mainly for data collection for\n statutory and statistical purposes, and all sections as specified in D.2 of this document\n should be detailed in the Academic Profile as given below.\n Separate online applications must be filled in if a candidate is applying for a faculty position\n in more than one academic unit (Department/Centre/School). Candidates having\n overlapping interests in more than one academic unit can be considered for joint\n appointment, if selected.\nD.2. Upload a detailed Academic Profile which includes the following information:\nD.2.1. Cover Letter.\nD.2.2. Applicant profile with personal details and academic qualifications. All Educational\n qualification certificates including the date of Ph.D. Defense must be submitted/uploaded\n along with the application form.\nD.2.3. Work Experience and detailed teaching plan, indicating core courses from the IITD\n Courses of Study list (available at the IITD website) that you can teach, and an expanded\n statement of your objectives and long-term interests in coursework development.\nD.2.4. Awards and recognition: Name of the prize/award, awarded by, awarded for, year of the\n award.\nD.2.5. Details of journal/conference papers and list of books published.\nD.2.6. A detailed research plan highlighting your current and past research interests and\n achievements. Also, include your short- and long-term research"
+    },
+    {
+      "source": "FreeJobAlert",
+      "title": "AUD Delhi: Guest Faculty – 4 Posts",
+      "org": "AUD Delhi",
+      "url": "https://www.freejobalert.com/articles/aud-delhi-recruitment-2026-walkin-for-4-guest-faculty-and-assistant-professor-posts-3094753",
+      "region": "Delhi",
+      "sourceState": "delhi",
+      "postedAt": "2026-12-29",
+      "lastDate": "2027-01-07",
+      "qualification": "B.Ed, M.Phil/Ph.D",
+      "advtNo": "AUD/Acad./2026/SES/(ii)",
+      "preferred": true,
+      "field": "other",
+      "subjectMatch": false,
+      "matchScore": 25,
+      "matchReasons": [
+        {
+          "ok": false,
+          "text": "Ad is for another subject (english)"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        },
+        {
+          "ok": false,
+          "text": "Guest post: a step down from your permanent job"
+        }
+      ],
+      "id": "c2615578696c",
+      "firstSeen": "2027-01-01",
+      "openings": 4,
+      "institution": {
+        "name": "Ambedkar University Delhi",
+        "website": "https://aud.ac.in",
+        "type": "Government",
+        "note": null,
+        "reviews": null
+      },
+      "seats": null,
+      "notices": [
+        {
+          "url": "https://aud.delhi.gov.in/sites/default/files/2026-12/advt._for_walk-in-interview_guest_faculty_ses_2026_dated_09.12.2026.docx.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "ADVERTISEMENT FOR WALK-IN-INTERVIEW FOR EMPANELMENT OF GUEST FACULTY\nAdvt. No. AUD/Acad./2026/SES/(ii) Date: 28.12.2026\nThe University intends to hold a Walk-in-Interview for empanelment of Guest Faculty on 07.01.2027 at School of Education\nStudies (SES), Dr. B.R. Ambedkar University Delhi, Lodhi Road Campus, Delhi – 110 003.\nInterested eligible candidates are required to register himself/ herself on 07.01.2027 from 09:30 AM to 11:30 AM for English and\nfrom 12:30 PM to 01:30 PM for Geography and Yoga & Understanding Self in the School of Education Studies (SES) with\nall their original certificates/ mark sheets with an attested photo copy of each of it and a recent passport size photograph along\nwith the updated Bio-data. No TA/ DA would be provided for attending interview. The candidates not fulfilling eligibility criteria\nwould not be considered for selection process.\nThe panel will be valid for one year, however, validity of panel may be extended till completion of ongoing Semester, if required.\nThe candidates will be engaged for teaching assignments from the panel as per merit list of the panel after assessing the\nteaching load during the semester to meet the shortfall of teachers in University due to their long leave or due to requirement of\nadditional teachers for introducing a new course etc. The candidate will be engaged from the panel in the following categories:\n Subject/ Discipline Date and Time for Registration Categories\n 07.01.2027 from\n Assistant Professor in Liberal Discipline and Pedagogy—English\n 09:30 AM to 11:30 AM UR–03 & OBC\n Assistant Professor in Liberal Discipline and Pedagogy—Geography 07.01.2027 from (Delhi) NCL–01\n 12:30 PM to 01:30 PM\n Assistant Professor in Yoga and Understanding Self\n A. Qualifications:\n Post &Discipline Essential Qualification and Experience Desirable:\n Assistant Professor in (i) Post-Graduate degree in English with minimum fifty-five percent marks or (i) M.Ed. or M.Ed.\n Liberal Discipline and its equivalent grade. with\n Pedagogy—English (ii) B.Ed. degree with minimum fifty-five percent marks or equivalent grade. Specialization\n (iii) National Eligibility Test or State Level Eligibility Test or Doctor of Philosophy (ii) Ph.D. in\n in Education or in the concerned subject as prescribed by the University Education\n Grants Commission for these categories of posts.\n Assistant Professor in (i) Post-Graduate degree in Geography with minimum fifty-five percent marks (i) M.Ed. or M.Ed.\n Liberal Discipline and or its equivalent grade. with\n Pedagogy— (ii) B.Ed. degree with minimum fifty-five percent marks or equivalent grade. Specialization\n Geography (iii) National Eligibility Test or State Level Eligibility Test or Doctor of Philosophy (ii) Ph.D. in\n in Education or in the concerned subject as prescribed by the University Education\n Grants Commission for these categories of posts.\n Assistant Professor (i) Post-Graduate degree in Yoga Education or relevant discipline with (i) M.Ed. or M.Ed.\n in Yoga and minimum fifty-five percent marks or its equivalent grade. with\n Understanding Self (ii) National Eligibility Test or State Level Eligibility Test or Doctor of Philosophy Specialization\n in Education or in the concerned subject as prescribed by the University (ii) Ph.D. in\n Grants Commission for these categories of posts. Education\n Besides fulfilling the above qualifications, the candidate must have cleared the National Eligibility Test (NET) conducted by the UGC\n or a similar test accredited by the UGC, like SLET/SET or who are or have been awarded a Ph. D. Degree in accordance with the\n University Grants Commission (Minimum Standards and Procedure for Award of M.Phil./Ph.D. Degree) Regulations, 2009 or 2016\n and their amendments from time to time as the case may be exempted from NET/SLET/SET:\n Provided, the candidates registered for the Ph.D. Programme prior to July 11, 2009, shall be governed by the provisions of the then\n existing Ordinances/Bye-laws/Regulations of the Institution awarding the degree and such Ph.D. candidates shall be exempted\n from the requirement of NET/SLET/SET for recruitment and appointment of Assistant Professor or equivalent positions in\n Universities/Colleges/Institutions subject to the fulfillment of the following conditions:\n a) The Ph.D. degree of the candidate has been awarded in a regular mode; b) The Ph.D. thesis has been evaluated by at least two\n external examiners; c) An open Ph.D. viva voce of the candidate has been conducted;\n d) The Candidate has published two research papers from his/her Ph.D. work, out of which at least one is in a refereed journal;\n e) The candidate has presented at least two papers based on his/her Ph.D. work in conferences/seminars\n sponsored/funded/supported by the UGC/ICSSR/CSIR or any other similar agency.\n The fulfillment of these conditions is to be certified by the Registrar or the Dean (Academic Affairs) of the University\n concerned.\n Note: NET/SLET/SET shall also not be required for such Masters Programmes in disciplines for which NET/SLET/SET is not\n conducted by the UGC, or similar test accredited by the UGC, like SLET/SET.\n\f Post &Discipline Essential Qualification and Experience Desirable:\n OR\n The Ph.D. degree has been obtained from a foreign university/institution with a ranking among top 500 in the World University\n Ranking (at any time) by any one of the following: (i) Quacquarelli Symonds (QS) (ii) the Times Higher Education (THE) or (iii) the\n Academic Ranking of World Universities (ARWU) of the Shanghai Jiao Tong University (Shanghai).\n Note: The Academic score as specified in Appendix II (Table 3A) of the UGC Regulations on Minimum Qualifications for\n Appointment of Teachers and other Academic Staff in Universities and Colleges and Measures for the Maintenance of\n Standards in Higher Education, 2018, for Universities shall be considered for short-listing of the candidates for interview\n only, and the selections shall be based only on the performance in the interview.\n "
+    },
+    {
+      "source": "FreeJobAlert",
+      "title": "Deshbandhu College: Assistant Professor (Guest Faculty) – 5 Posts",
+      "org": "Deshbandhu College",
+      "url": "https://www.freejobalert.com/articles/deshbandhu-college-recruitment-2026-assistant-professor-guest-faculty-3094407",
+      "region": "Delhi",
+      "sourceState": "delhi",
+      "postedAt": "2026-12-27",
+      "lastDate": "2027-01-06",
+      "qualification": "Post Graduate",
+      "advtNo": "–",
+      "preferred": true,
+      "field": "yours",
+      "subjectMatch": true,
+      "matchScore": 81,
+      "matchReasons": [
+        {
+          "ok": true,
+          "text": "Seats in your subject: Commerce 2"
+        },
+        {
+          "ok": true,
+          "text": "Assistant Professor: matches your level (PhD + NET-JRF)"
+        },
+        {
+          "ok": true,
+          "text": "Delhi NCR"
+        },
+        {
+          "ok": true,
+          "text": "Government institution: UGC pay scale"
+        },
+        {
+          "ok": false,
+          "text": "Guest post: a step down from your permanent job"
+        }
+      ],
+      "id": "486743d4b557",
+      "firstSeen": "2027-01-01",
+      "openings": 5,
+      "institution": null,
+      "seats": {
+        "subjects": [
+          {
+            "subject": "Commerce",
+            "posts": 2,
+            "categories": {
+              "SC": 1,
+              "UR": 1
+            }
+          }
+        ],
+        "totals": null,
+        "ocr": false
+      },
+      "notices": [
+        {
+          "url": "https://www.deshbandhucollege.ac.in/pdf/Walk-in-interview%20for%20appointment%20of%20guest%20faculty%20advetisement.pdf",
+          "inApp": true
+        }
+      ],
+      "adText": "Deshbandhu College\n (University of Delhi)\n Kalkaji, New Delhi-110019\n December 26, 2026\n Notice\n Walk-in-Interview for Appointment of Assistant Professors in Various\n Departments as GUEST FACULTY\nWalk-in-Interview for appointment of guest faculty will be held as per details mentioned\nbelow:\nS.No. Name of Department Date Reporting No. of Posts\n Time\n1 Bengali 04.01.2027 09.00 A.M. UR-01\n2 Commerce 04.01.2027 11.00 A.M. SC-01, UR-01\n3 Bio-Chemistry 06.01.2027 02.00 P.M. SC-01, UR-01\nNOTE:-\n 1. Guest Faculty to be considered for appointment should not hold any other teaching\n assignment.\n 2. Retired teachers may also be considered for appointment as Guest Faculty subject to a\n maximum age limit of 70 years.\n 3. Qualifications for guest faculty shall be the same as those prescribed for appointment\n of regular Assistant Professor of Universities/Colleges under UGC regulations.\n 4. No TA/DA will be paid to the candidates.\n 5. The candidates are advised to bring their CV.\n 6. The College reserves the right to alter the number/nature of vacancy.\n Sd/-\n (Principal)"
+    },
     {
       "source": "FreeJobAlert",
       "title": "DFPD: Assistant Professor – 2 Posts",
